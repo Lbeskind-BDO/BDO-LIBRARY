@@ -16003,6 +16003,12 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
+          },
+          {
+            "id": "theme_1795924407_앙가부 전초기지의 모험일지",
+            "name": "앙가부 전초기지의 모험일지",
+            "energy": "1",
+            "items": []
           }
         ]
       },
