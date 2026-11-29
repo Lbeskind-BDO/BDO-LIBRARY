@@ -494,7 +494,7 @@
               {
                 "id": "npc_auto_2_1773150050268",
                 "name": "그루샤의 행방",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%B0%9C%EB%A0%88%EB%85%B8%EC%8A%A4%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%B0%9C%EB%A0%88%EB%85%B8%EC%8A%A4%20%EB%AA%A8%ED%97%98%20%EC%9D%BC%EC%A7%80%20II/%EA%B7%B8%EB%A3%A8%EC%83%A4%EC%9D%98%20%ED%96%89%EB%B0%A9.png",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
