@@ -396,8 +396,8 @@
               {
                 "id": "npc_auto_13_1773150047292",
                 "name": "산토 만지의 편지",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char40018,rdate=1795927983972",
+                "desc": "[모험가 카나트님] 벨리아 <작업감독관> 산토 만지 NPC \"그녀가 좋아하는 것\" 연속 의뢰 진행 [조건] 46렙 이상 \"고블린은 왜 도망갔을까\" 의뢰 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
