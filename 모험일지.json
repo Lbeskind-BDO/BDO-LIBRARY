@@ -109,7 +109,7 @@
               {
                 "id": "npc_auto_13_1773150033569",
                 "name": "슬픈 꼬마 임프, 빨간코",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%B0%9C%EB%A0%88%EB%85%B8%EC%8A%A4%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%B2%A8%EB%A6%AC%EC%95%84%20%EB%A7%88%EC%9D%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%8A%AC%ED%94%88%20%EA%BC%AC%EB%A7%88%20%EC%9E%84%ED%94%84%2C%20%EB%B9%A8%EA%B0%84%EC%BD%94.png",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
