@@ -620,7 +620,7 @@
               {
                 "id": "npc_auto_9_1773372551601",
                 "name": "돈의 달인, 상인의 농간",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%ED%95%99%EB%AC%B8%20%3E%20%EA%B2%BD%EC%A0%9C%20I/%EA%B2%BD%EC%A0%9C%20I/%EB%8F%88%EC%9D%98%20%EB%8B%AC%EC%9D%B8%2C%20%EC%83%81%EC%9D%B8%EC%9D%98%20%EB%86%8D%EA%B0%84.png",
                 "desc": "[대화] 하이델 3-3 번지 건물 앞 꼬마에게 획득_밤에는 퇴근합니당.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
