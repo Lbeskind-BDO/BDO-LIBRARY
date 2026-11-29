@@ -571,22 +571,22 @@
               {
                 "id": "npc_auto_13_1773150050268",
                 "name": "클로린스의 대답",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char40014,rdate=1795928563521",
+                "desc": "[모험가 카나트님] 벨리아 <연금술사>알루스틴 NPC 대화 [조건] 발레노스 메인 의뢰 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773150050268",
                 "name": "금지된 연금술에 대한 기록",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] \"[발레노스] 작은 선물\" 의뢰",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773150050268",
                 "name": "권력의 끝에 있는 것",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] \"[발레노스] 분노를 품은 원혼\" 의뢰",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
