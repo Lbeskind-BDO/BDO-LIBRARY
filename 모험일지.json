@@ -1285,7 +1285,7 @@
               {
                 "id": "npc_auto_0_1773150069981",
                 "name": "자렛의 응석",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%E2%85%A3/%EC%9E%90%EB%A0%9B%EC%9D%98%20%EC%9D%91%EC%84%9D.png",
                 "desc": "[모험가 카나트님] 서부 경비 캠프 <대장> 클리프 NPC 대화 / [조건] \"[발레노스] 적을 알고 나를 알면\" 의뢰 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
