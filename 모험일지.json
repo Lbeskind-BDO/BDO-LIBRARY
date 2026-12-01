@@ -16008,37 +16008,1653 @@
             "id": "theme_1795924407_앙가부 전초기지의 모험일지",
             "name": "앙가부 전초기지의 모험일지",
             "energy": "1",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_ll9jn",
+                "name": "짚 저장소",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_v8eag",
+                "name": "균형의 학회 서적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_67j89",
+                "name": "흑정령 그루의 일기 I",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_vpx9v",
+                "name": "통발",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_sdl45",
+                "name": "전초기지로 흐르는 물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_67p5g",
+                "name": "보급 약초들",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_watl9",
+                "name": "저장중인 식량",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_hb83r",
+                "name": "전초기지의 저장식",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_fkf48",
+                "name": "에일린의 연구 일지",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_gxwsd",
+                "name": "불꽃이 타오르는 제단",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_1bnxu",
+                "name": "흑정령 아다파의 모험 I - 외귀",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ns7sv",
+                "name": "마르타 키옌의 연구 도구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_fvayf",
+                "name": "전초기지의 식량",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xa671",
+                "name": "시안 상단의 보급 마차",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_byw8k",
+                "name": "망가진 수레",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_hti41",
+                "name": "흑정령 니사바의 연구 I - 에크레타의 시작",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_0yb1y",
+                "name": "실패는 성공의 어머니",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_we40e",
+                "name": "깨진 항아리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_gucb4",
+                "name": "건설이 중단된 등대",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_0v6l9",
+                "name": "건축 도구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_1ye95",
+                "name": "중간 보급 창고",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4qe9s",
+                "name": "낚시 도구 창고",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_x0hpj",
+                "name": "비상용 약초",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ca6hx",
+                "name": "건축 중인 거주지",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ptsup",
+                "name": "직접 만든 어선",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_rhn2t",
+                "name": "주홍빛 꽃밭",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_biz0e",
+                "name": "앙가부 전초기지의 보초탑",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_boy4q",
+                "name": "건조 중인 물고기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_w95me",
+                "name": "선박의 잔해",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_8i6s1",
+                "name": "성전에 있던 화로",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1795924420_아프로돈 모험일지",
             "name": "아프로돈 모험일지",
             "energy": "2",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_wyjlo",
+                "name": "흑정령 아다파의 모험 II - 맹세",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_vpgmj",
+                "name": "햇빛이 스미는 들판",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_v15vv",
+                "name": "물길에 깎여나간 절벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_invw0",
+                "name": "흑정령 니사바의 연구 II - 백화병",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7ga8f",
+                "name": "수확을 부르는 바람",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_uv617",
+                "name": "강으로 둘러싸인 작은 섬",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_w48lo",
+                "name": "아프로돈의 바람개비",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_1lfg8",
+                "name": "거목이 만든 관문",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_50b6r",
+                "name": "아프로돈의 제단",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_49qvr",
+                "name": "다리를 타고 자란 줄기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9oowc",
+                "name": "아프로돈의 줄기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kwedf",
+                "name": "신전으로 향하는 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_x0gdv",
+                "name": "건물을 타고 오르는 줄기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_obcb8",
+                "name": "축복의 샘",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9euu2",
+                "name": "아그리스의 세 번째 멸망",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_3ih5q",
+                "name": "아그리스의 두 번째 멸망",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_rnn8b",
+                "name": "아프로돈을 흐르는 물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_q0euj",
+                "name": "강인한 생명력",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4dadl",
+                "name": "아프로돈에 남은 조사 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_5itil",
+                "name": "흑정령 아다파의 모험 III - 동행",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_z3obt",
+                "name": "달콤한 냄새가 나는 샘물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lc8gw",
+                "name": "신전과 이어진 폭포",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ievby",
+                "name": "표시가 새겨진 나무",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_x9hpr",
+                "name": "뿌리에 감싸진 문",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_sy32d",
+                "name": "아그리스의 첫 번째 멸망",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_dkmnk",
+                "name": "거대 뿌리 문",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kt2wd",
+                "name": "만들어지고 있는 작은 돌섬",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6b8jp",
+                "name": "물소리만 들리는 호수",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_8w1b5",
+                "name": "잠기고 있는 다리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7kkvd",
+                "name": "땅의 경계선",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_wo9j5",
+                "name": "작고 위험한 강",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ghg60",
+                "name": "낙석 주의",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_aeqns",
+                "name": "세월이 만든 바다 동굴",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_44djc",
+                "name": "오래된 돌다리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_foq59",
+                "name": "붕괴한 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6e3xo",
+                "name": "무너진 건물의 입구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_mjx95",
+                "name": "강한 생명력의 상징",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_nzajt",
+                "name": "작은 생태계",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lydw3",
+                "name": "아프로돈 신전 입구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ke4dj",
+                "name": "바다까지 내린 뿌리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1795924466_에메시아 모험일지",
             "name": "에메시아 모험일지",
             "energy": "2",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_alcwi",
+                "name": "피아식별",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_2p7z3",
+                "name": "야외 회의장",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_il245",
+                "name": "내부 훈련장",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_yah2i",
+                "name": "막아 놓은 입구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_nwf18",
+                "name": "용도를 잃어버린 탑",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_l5xyv",
+                "name": "내성의 감시탑",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ypxvz",
+                "name": "비어있는 보급 창고",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_mwoej",
+                "name": "닳은 성벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_v0uxl",
+                "name": "용모양 석상",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_2zh11",
+                "name": "소음이 큰 성문",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_z57n4",
+                "name": "안개 자욱한 동굴",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9xxin",
+                "name": "아치형 다리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xdwbq",
+                "name": "흑결정 동굴 내부의 동굴 폭포",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_n77d8",
+                "name": "용이 내려앉은 자리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_tnqux",
+                "name": "성 아래의 절벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_sfaz7",
+                "name": "외진 경계근무",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lcbe6",
+                "name": "뾰족한 철창",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_njgk4",
+                "name": "못 마시는 강물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_eeta5",
+                "name": "불가사리 산",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_d81t0",
+                "name": "방심할 수 없는 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_wpnd7",
+                "name": "성의 중심지로 향하는 문",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_p2u6x",
+                "name": "의미가 담긴 아치",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_blzyf",
+                "name": "철제 장식",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7xm5j",
+                "name": "손톱 자국이 있는 벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_43r5k",
+                "name": "과시의 상징",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_zafc1",
+                "name": "예상 못한 피해",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_i5frc",
+                "name": "날씨 측정 계단",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4g7zd",
+                "name": "햇빛만 통과되는 유리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_qvoq5",
+                "name": "안개 속 요새",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lggs3",
+                "name": "동굴로 이어진 구멍",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_yrl7m",
+                "name": "떨어지는 빛",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_fwdz2",
+                "name": "흑결정 광맥",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lqp8h",
+                "name": "안개 속에 자라나는 나무",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_wo037",
+                "name": "용들의 쉼터",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_weic7",
+                "name": "흑정령 니사바의 연구 III - 결정",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_hiz37",
+                "name": "방랑의 입구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4zd34",
+                "name": "바람이 고인 길목",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_mnxqp",
+                "name": "성의 상처",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_l0obq",
+                "name": "흑정령 아다파의 모험 V - 혈전",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_r1tnn",
+                "name": "흑정령 아다파의 모험 IV - 조우",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1795924478_마가이아 모험일지",
             "name": "마가이아 모험일지",
             "energy": "2",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_nrfdl",
+                "name": "시대를 가르는 동굴",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jeyno",
+                "name": "푸른빛이 감도는 식물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_0ak6z",
+                "name": "흑정령 니사바의 연구 IV - 방주",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_wffbt",
+                "name": "섬이 되는 땅",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_zdphl",
+                "name": "빛이 드는 협곡",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_393vo",
+                "name": "바위벽의 물길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_rlk17",
+                "name": "급히 만든 경계",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_rvwi6",
+                "name": "상비된 무기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_vvsej",
+                "name": "속삭이는 동굴",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_3tp87",
+                "name": "신성이 고이는 곳",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4gxhc",
+                "name": "심판의 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_o7jdg",
+                "name": "여신상의 시선",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9l2zr",
+                "name": "고해하는 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_cmoeh",
+                "name": "야외 제단",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_w1j4i",
+                "name": "신전에 드리운 침묵",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kdt8o",
+                "name": "신전의 입구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6p47n",
+                "name": "무너진 회랑",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9kugt",
+                "name": "닳아버린 순례길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_w6y96",
+                "name": "신성한 땅의 약초",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_b4i1v",
+                "name": "흑정령 아다파의 모험 IX - 배신",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ymm71",
+                "name": "물에 잠기는 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_95gxs",
+                "name": "길손의 샘터",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_k73br",
+                "name": "어느 왕녀의 이야기 IV",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_8jjz6",
+                "name": "어느 왕녀의 이야기 III",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_hne3y",
+                "name": "어느 왕녀의 이야기 II",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_n9p22",
+                "name": "어느 왕녀의 이야기 I",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_e5i3e",
+                "name": "바다로 스민 신성",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_l8nq3",
+                "name": "황금빛 뿌리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_htm8k",
+                "name": "아그리스의 숨결",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4w1ba",
+                "name": "과거의 잔재",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6g16h",
+                "name": "부서진 여신상",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_2artn",
+                "name": "녹슨 기둥",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_r8rtl",
+                "name": "엘리언교의 문양",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xqqav",
+                "name": "낙타를 위한 먹이",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ztuup",
+                "name": "건축 자재 보급 마차",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jrp1b",
+                "name": "비상시를 위한 무기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_zxskk",
+                "name": "흑정령 아다파의 모험 VIII - 유혹",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4iyfr",
+                "name": "흑정령 아다파의 모험 VII - 가면",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jnhnu",
+                "name": "흑정령 아다파의 모험 VI - 석림",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_yimaa",
+                "name": "침묵하는 정의",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1795924486_보이데케아 모험일지",
             "name": "아레시온 모험일지",
             "energy": "2",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_ie8x8",
+                "name": "외부와 내부의 경계",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_3sqjm",
+                "name": "바닥에 새겨진 글귀",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6petz",
+                "name": "신성과 불의 갈림길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_i7dtn",
+                "name": "신의 요새",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_fo13k",
+                "name": "용암이 만든 길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xrsii",
+                "name": "망설임의 문턱",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_gmvr2",
+                "name": "해풍이 부는 훈련장",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_bt6x7",
+                "name": "아이갈의 세 발톱",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_38tk3",
+                "name": "조사단원의 기록 III",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kgf5y",
+                "name": "조사단원의 기록 II",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xgx7v",
+                "name": "조사단원의 기록 I",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_hmxbu",
+                "name": "아레시온의 붉은 장벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_v9xrz",
+                "name": "하사신들의 순례 - 순종",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jeiml",
+                "name": "미완으로 남은 초소",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6rgaf",
+                "name": "바위매 초소의 서류들",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_j6sfz",
+                "name": "낡은 공구",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_znx38",
+                "name": "비린내가 남은 항아리",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_1nns0",
+                "name": "에일린의 물약",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_r0jsy",
+                "name": "약초를 돌보는 손길",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_121d5",
+                "name": "아레시온의 나무들",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ksj4w",
+                "name": "흑정령 니사바의 연구 VI - 실행",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7h8fb",
+                "name": "흑정령 니사바의 연구 V - 작별",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_v6r9h",
+                "name": "흑정령 아다파의 모험 XI - 진실",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_lm2l3",
+                "name": "흑정령 아다파의 모험 X - 노장",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7wfon",
+                "name": "아레시온의 절벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6iwh8",
+                "name": "아이갈 산맥의 푸른 나무",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xwe81",
+                "name": "관리되지 않는 화로",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_nt6px",
+                "name": "열기에 말라버린 나무",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_h5fe5",
+                "name": "용암이 피워낸 꽃밭",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_sh7cp",
+                "name": "용암 조심",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_eyuyr",
+                "name": "디르피단 산의 주황빛 암석",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_z4aoy",
+                "name": "믿음의 미로",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_txifb",
+                "name": "훈련의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_0iq2u",
+                "name": "발렌시아식 기하학 문양",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_qjens",
+                "name": "하사신들의 순례 - 금식",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6aml8",
+                "name": "하사신들의 순례 - 순결",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kzh4p",
+                "name": "하사신들의 순례 - 겸손",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_q8m3x",
+                "name": "하사신들의 순례 - 성실",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_q6a4d",
+                "name": "하사신들의 순례 - 분배",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jftqr",
+                "name": "하사신들의 순례 - 절제",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1795924534_보이데케아 모험일지",
             "name": "보이데케아 모험일지",
             "energy": "2",
-            "items": []
+            "items": [
+              {
+                "id": "item_1796124749_hlwco",
+                "name": "강착의 요람",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_x14y3",
+                "name": "흑정령의 성장 - 죽음",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_zm6bn",
+                "name": "흑정령의 성장 - 노체",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_eouif",
+                "name": "흑정령의 성장 - 성체",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6ovae",
+                "name": "흑정령의 성장 - 관절 형성기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ohc98",
+                "name": "흑정령의 성장 - 응결 유생기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_h7hbg",
+                "name": "흑정령의 성장 - 유생기",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_f1d0f",
+                "name": "암석이 만든 짧은 통로",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_cyvnn",
+                "name": "빛을 삼키는 검은 기운",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_m6ms4",
+                "name": "흐느끼는 절벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_vkn1a",
+                "name": "파고드는 절망",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jbpcz",
+                "name": "망자의 머리카락",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_eh6vn",
+                "name": "비명이 박제된 고목",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_pw53m",
+                "name": "갈망하는 절벽",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_3sphw",
+                "name": "무성한 꽃밭",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_080fn",
+                "name": "절망에 잠식된 해적의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_9g6jx",
+                "name": "비밀수호단의 기록",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_7yuoo",
+                "name": "흑정령 그루의 일기 III",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_leula",
+                "name": "흑정령 그루의 일기 II",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_8oryw",
+                "name": "서막의 박동",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_6hzs3",
+                "name": "흑정령 아다파의 모험 XIII - 탄생",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_3z8df",
+                "name": "흑정령 아다파의 모험 XII - 탈환",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_p25fh",
+                "name": "흑정령 니사바의 연구 VIII - 출항",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_gyew4",
+                "name": "흑정령 니사바의 연구 VII - 오우무아무아",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_tfxd4",
+                "name": "절망에 잠식된 인어의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_tm1wi",
+                "name": "절망에 잠식된 후예의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_kvnf3",
+                "name": "절망에 잠식된 소서러의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_spmqo",
+                "name": "절망에 잠식된 아처의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_imn4a",
+                "name": "절망에 잠식된 용병의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_t5zg3",
+                "name": "절망에 잠식된 검사의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_o4f0d",
+                "name": "절망에 잠식된 발키리의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xd801",
+                "name": "절망에 잠식된 기사의 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_e0036",
+                "name": "혼돈의 부름",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_4qh3b",
+                "name": "절망 앞의 지표",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_ak7yl",
+                "name": "황금빛 신기루",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_jb42q",
+                "name": "흑정령의 은신처",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_txm2s",
+                "name": "절망이 깃든 대지의 눈물",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_xqks8",
+                "name": "비밀수호단의 철수 흔적",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_8hfii",
+                "name": "외면된 암석 더미",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124749_nb0a6",
+                "name": "남겨진 창고",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           }
         ]
       },
