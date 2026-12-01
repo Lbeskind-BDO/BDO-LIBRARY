@@ -8993,70 +8993,70 @@
                 "id": "npc_auto_0_1796129267501",
                 "name": "하니푸",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "아레하자 마을 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1796129267501",
                 "name": "강달포",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "달래나루 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1796129267501",
                 "name": "강남포",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "해모 섬 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1796129267501",
                 "name": "안바니오",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "성전 해안 정찰지 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1796129267501",
                 "name": "오르키오",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "깊은 밤의 항구 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1796129267501",
                 "name": "사브니푸",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "그란디하 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1796129267501",
                 "name": "네디오",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "소산 주둔지 선착장의 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1796129267501",
                 "name": "카르푸",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "에페리아 초소 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1796129267501",
                 "name": "브리오",
                 "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "desc": "올비아 해안 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1796129267501",
                 "name": "카미",
-                "detailImg": "",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char58983",
+                "desc": "까마귀의 둥지 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
