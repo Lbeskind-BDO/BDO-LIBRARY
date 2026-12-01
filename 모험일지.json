@@ -1327,7 +1327,7 @@
               {
                 "id": "npc_auto_6_1773150069981",
                 "name": "세렌디아의 부랑자",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%E2%85%A3/%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%EC%9D%98%20%EB%B6%80%EB%9E%91%EC%9E%90.png",
                 "desc": "[모험가 카나트님] 하이델 마을 <길드 관리> NPC 옆 주민 NPC 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
