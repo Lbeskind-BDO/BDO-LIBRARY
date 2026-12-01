@@ -1460,8 +1460,8 @@
               {
                 "id": "npc_auto_7_1773150072484",
                 "name": "찢겨진 연금 일지",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char42323,rdate=1796127283878",
+                "desc": "[모험가 카나트님] [친밀도 601] 글리시 마을 <연금술사> 프레하라우 NPC 친밀도 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
