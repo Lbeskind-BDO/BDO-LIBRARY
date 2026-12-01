@@ -1131,7 +1131,7 @@
               {
                 "id": "npc_auto_0_1773150067239",
                 "name": "추출장 부품 배달",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%84%B8%EB%A0%8C%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20III/%EC%B6%94%EC%B6%9C%EC%9E%A5%20%EB%B6%80%ED%92%88%20%EB%B0%B0%EB%8B%AC.png",
                 "desc": "[모험가 카나트님] 글리시 추출장 추출장 정비사 NPC \"추출장 수리\" 의뢰 진행 중 추출장 인부 관리인 NPC 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
