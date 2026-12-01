@@ -1005,7 +1005,7 @@
               {
                 "id": "npc_auto_1_1773150065083",
                 "name": "고장난 대포",
-                "detailImg": "",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char41002,rdate=1796124682770",
                 "desc": "[모험가 카나트님] 하이델 마을 <무기상인> 오르넬라 NPC \"기도로 시작하는 하루\" 연속 의뢰 / [조건]채집 초급 2렙 이상 \"못 미더운 일꾼들\" 의뢰 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
