@@ -7609,6 +7609,13 @@
                 "detailImg": "",
                 "desc": "발렌시아 과일 상인",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124214_i1l30",
+                "name": "타르쿤",
+                "detailImg": "",
+                "desc": "발렌시아 버섯상인",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
