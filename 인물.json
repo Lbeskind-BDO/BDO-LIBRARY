@@ -8992,63 +8992,63 @@
               {
                 "id": "npc_auto_0_1796129267501",
                 "name": "하니푸",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%ED%95%98%EB%8B%88%ED%91%B8.webp",
                 "desc": "아레하자 마을 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1796129267501",
                 "name": "강달포",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EA%B0%95%EB%8B%AC%ED%8F%AC.webp",
                 "desc": "달래나루 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1796129267501",
                 "name": "강남포",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EA%B0%95%EB%82%A8%ED%8F%AC.webp",
                 "desc": "해모 섬 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1796129267501",
                 "name": "안바니오",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EC%95%88%EB%B0%94%EB%8B%88%EC%98%A4.webp",
                 "desc": "성전 해안 정찰지 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1796129267501",
                 "name": "오르키오",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EC%98%A4%EB%A5%B4%ED%82%A4%EC%98%A4.webp",
                 "desc": "깊은 밤의 항구 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1796129267501",
                 "name": "사브니푸",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EC%82%AC%EB%B8%8C%EB%8B%88%ED%91%B8.webp",
                 "desc": "그란디하 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1796129267501",
                 "name": "네디오",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EB%84%A4%EB%94%94%EC%98%A4.webp",
                 "desc": "소산 주둔지 선착장의 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1796129267501",
                 "name": "카르푸",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EC%B9%B4%EB%A5%B4%ED%91%B8.webp",
                 "desc": "에페리아 초소 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1796129267501",
                 "name": "브리오",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%9D%B8%EB%AC%BC%20%EC%9C%84%EC%B9%98/%EB%B8%8C%EB%A6%AC%EC%98%A4.webp",
                 "desc": "올비아 해안 물물교환원",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
