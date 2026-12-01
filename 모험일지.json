@@ -1411,8 +1411,8 @@
               {
                 "id": "npc_auto_0_1773150072484",
                 "name": "발로티에 유랑단의 노래",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char41004,rdate=1796126918903",
+                "desc": "[모험가 카나트님] [친밀도 101] 하이델 마을 <잡화상인> 라라 NPC \"폐 마구간 소동의 정체는?\" 연속 의뢰 / [조건] 게임 시간 밤 시간, 55렙 이상, \"영원을 갈구하던 옛 왕\" 의뢰 보상",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
