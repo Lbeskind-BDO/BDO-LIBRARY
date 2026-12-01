@@ -7602,6 +7602,13 @@
                 "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char45001",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796124196_vi4wa",
+                "name": "샤리",
+                "detailImg": "",
+                "desc": "발렌시아 과일 상인",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
