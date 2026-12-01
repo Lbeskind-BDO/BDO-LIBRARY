@@ -16902,14 +16902,14 @@
                 "id": "item_1796124749_lqp8h",
                 "name": "안개 속에 자라나는 나무",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%97%90%EB%A9%94%EC%8B%9C%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%95%88%EA%B0%9C%20%EC%86%8D%EC%97%90%20%EC%9E%90%EB%9D%BC%EB%82%98%EB%8A%94%20%EB%82%98%EB%AC%B4.webp|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%97%90%EB%A9%94%EC%8B%9C%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%95%88%EA%B0%9C%20%EC%86%8D%EC%97%90%20%EC%9E%90%EB%9D%BC%EB%82%98%EB%8A%94%20%EB%82%98%EB%AC%B4_1.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 상호작용으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796124749_wo037",
                 "name": "용들의 쉼터",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 상호작용으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
