@@ -10092,28 +10092,28 @@
                 "id": "npc_auto_0_1773150437703",
                 "name": "무언가의 둥지",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%AC%B4%EC%96%B8%EA%B0%80%EC%9D%98%20%EB%91%A5%EC%A7%80.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%AC%B4%EC%96%B8%EA%B0%80%EC%9D%98%20%EB%91%A5%EC%A7%80_1.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%AC%B4%EC%96%B8%EA%B0%80%EC%9D%98%20%EB%91%A5%EC%A7%80_2.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%AC%B4%EC%96%B8%EA%B0%80%EC%9D%98%20%EB%91%A5%EC%A7%80_3.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[DY & OY의 소소한 행복] 지워진 산 거점 기준 3시 방향의 동굴 안쪽인데, 산을 등반해서 위로 간 다음에 해당 위치로 떨어지거나 점프로 들어가는 게 편할 거예요. 영상 첨부하니 참고해주세요.상호 작용 시 기운 5 소모돼요.||정상쪽의 동굴안으로 들어와줍니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773150437703",
                 "name": "조슈아의 서",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%A1%B0%EC%8A%88%EC%95%84%EC%9D%98%20%EC%84%9C.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%A1%B0%EC%8A%88%EC%95%84%EC%9D%98%20%EC%84%9C_1.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%A1%B0%EC%8A%88%EC%95%84%EC%9D%98%20%EC%84%9C_2.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[DY & OY의 소소한 행복] 올룬의 계곡 거점 기준 1시 방향 <칠흑의 잿더미> 아레델이 있는 건물안에서 아레델 오른편 다크나이트 NPC쪽 책장, 해당 건물안에서 3번 타락자에 대한 연구, 4번 바히트람 주민의 서적 획득 가능 상호 작용 시 기운 20 소모돼요.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773150437703",
                 "name": "타락자에 대한 연구",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%ED%83%80%EB%9D%BD%EC%9E%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%ED%83%80%EB%9D%BD%EC%9E%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC_1.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[DY & OY의 소소한 행복] <칠흑의 잿더미> 아레델 앞 책장, 해당 건물안에서 2번 조슈아의 서, 4번 바히트람 주민의 서적 획득 가능 상호 작용 시 기운 20 소모돼요.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773150437703",
                 "name": "바히트람 주민의 서적",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%B0%94%ED%9E%88%ED%8A%B8%EB%9E%8C%20%EC%A3%BC%EB%AF%BC%EC%9D%98%20%EC%84%9C%EC%A0%81.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%98%A4%EB%94%9C%EB%A6%AC%ED%83%80%20%EC%88%B2%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%B0%94%ED%9E%88%ED%8A%B8%EB%9E%8C%20%EC%A3%BC%EB%AF%BC%EC%9D%98%20%EC%84%9C%EC%A0%81_1.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[DY & OY의 소소한 행복] <칠흑의 잿더미> 아레델 왼쪽 책장, 해당 건물안에서 2번 조슈아의 서, 3번 타락자에 대한 연구 획득 가능 <칠흑의 잿더미> 아레델 왼쪽 책장, 해당 건물안에서 2번 조슈아의 서, 3번 타락자에 대한 연구 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -17307,7 +17307,7 @@
               {
                 "id": "item_1796124749_2artn",
                 "name": "녹슨 기둥",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%85%B9%EC%8A%A8%20%EA%B8%B0%EB%91%A5.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%85%B9%EC%8A%A8%20%EA%B8%B0%EB%91%A5.webp",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%85%B9%EC%8A%A8%20%EA%B8%B0%EB%91%A5.webp|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%85%B9%EC%8A%A8%20%EA%B8%B0%EB%91%A5.png",
                 "desc": "[모험가 카나트님] 상호작용으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -17364,7 +17364,7 @@
                 "id": "item_1796124749_yimaa",
                 "name": "침묵하는 정의",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%B9%A8%EB%AC%B5%ED%95%98%EB%8A%94%20%EC%A0%95%EC%9D%98.webp|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A7%88%EA%B0%80%EC%9D%B4%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%B9%A8%EB%AC%B5%ED%95%98%EB%8A%94%20%EC%A0%95%EC%9D%98_1.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 상호작용으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
