@@ -1082,7 +1082,7 @@
               {
                 "id": "npc_auto_12_1773150065083",
                 "name": "게으른 병사들",
-                "detailImg": "",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char41009,rdate=1796125052465",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
