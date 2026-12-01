@@ -1509,8 +1509,8 @@
               {
                 "id": "npc_auto_14_1773150072484",
                 "name": "세렌디아 군인과 토끼발",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=char41024,rdate=1796127450289",
+                "desc": "[모험가 카나트님] [친밀도 301] 하이델 마을 <가구상인>러비오스 NPC 친밀도 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
