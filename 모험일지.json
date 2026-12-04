@@ -17742,7 +17742,7 @@
                 "id": "item_1796124749_jftqr",
                 "name": "하사신들의 순례 - 절제",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%95%84%EB%A0%88%EC%8B%9C%EC%98%A8%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%ED%95%98%EC%82%AC%EC%8B%A0%EB%93%A4%EC%9D%98%20%EC%88%9C%EB%A1%80%20-%20%EC%A0%88%EC%A0%9C.webp|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%95%84%EB%A0%88%EC%8B%9C%EC%98%A8%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%ED%95%98%EC%82%AC%EC%8B%A0%EB%93%A4%EC%9D%98%20%EC%88%9C%EB%A1%80%20-%20%EC%A0%88%EC%A0%9C_1.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 상호작용으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -17756,98 +17756,98 @@
                 "id": "item_1796125878_9lawv",
                 "name": "방랑자의 열쇠",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_yq0ab",
                 "name": "로드 그레이의 흔적",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_cd3pu",
                 "name": "과거의 시간",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_lte0v",
                 "name": "빼앗긴 이닉스",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_kikwx",
                 "name": "새로운 시대",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_r6or8",
                 "name": "망각의 작전",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_68qep",
                 "name": "영혼의 계약",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_lnei9",
                 "name": "흑정령의 진실 III",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_24dwb",
                 "name": "흑정령의 진실 II",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_096kw",
                 "name": "흑정령의 진실 I",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_tt11z",
                 "name": "그리운 땅",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_xfgra",
                 "name": "멸신의 의지",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_9eld8",
                 "name": "불꽃의 진실",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "item_1796125878_ecqyw",
                 "name": "다시 나타난 다후만",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "에다니아-보이데케아 메인퀘스트를 통해 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
