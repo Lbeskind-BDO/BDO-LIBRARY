@@ -3070,7 +3070,7 @@
               {
                 "id": "npc_auto_5_1773150130391",
                 "name": "유적 발굴지 지도",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44136",
                 "desc": "[레오파드육지거북님] 메인의뢰 메디아 분기1 선택 → [메디아]유적 발굴지 * 고대 유적 발굴지 <비밀 수호단>에단 수주 → 핑 찍히는 곳 대화 * 메디아 분기 2 획득불가",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
