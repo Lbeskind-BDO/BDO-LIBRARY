@@ -2965,7 +2965,7 @@
               {
                 "id": "npc_auto_14_1773150127481",
                 "name": "바우트 결계",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50547",
                 "desc": "메인의뢰 메디아 분기 1 선택 → [메디아]불완전한 바우트 석판 * 투구족 주둔지 <탐험거점관리>바라탕 란서 * 메디아 분기 2 획득불가",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
