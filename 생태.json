@@ -557,7 +557,7 @@
               {
                 "id": "npc_auto_10_14715",
                 "name": "얼렁뚱땅 여전사",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/h107",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": ""
               },
