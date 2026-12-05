@@ -3168,7 +3168,7 @@
               {
                 "id": "npc_auto_19_1773150130391",
                 "name": "아분 마을의 위기",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44205",
                 "desc": "아분 마을 NPC 주민(<가구상인>디노 라하 11시 위치) [대화]아분 마을을 떠나는 피단민들(기운 3 소모)",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
