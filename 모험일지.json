@@ -2175,14 +2175,14 @@
                 "id": "npc_auto_1_1773150101434",
                 "name": "승리를 만드는 전술, 전략",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%EA%B3%BC%20%EB%B0%9C%ED%82%A4%EB%A6%AC/%EC%8A%B9%EB%A6%AC%EB%A5%BC%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%A0%84%EC%88%A0%2C%20%EC%A0%84%EB%9E%B5.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 칼페온 신성대학에서 해당 위치에서 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773150101434",
                 "name": "전쟁의 명분",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%EA%B3%BC%20%EB%B0%9C%ED%82%A4%EB%A6%AC/%EC%A0%84%EC%9F%81%EC%9D%98%20%EB%AA%85%EB%B6%84.png",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 칼페온 신성대학에서 해당 위치에서 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
