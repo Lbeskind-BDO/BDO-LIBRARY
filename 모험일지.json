@@ -2090,7 +2090,7 @@
               {
                 "id": "npc_auto_4_1773150097381",
                 "name": "베토르, 칼슈타인",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42016",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
