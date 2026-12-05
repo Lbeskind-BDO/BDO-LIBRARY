@@ -3147,8 +3147,8 @@
               {
                 "id": "npc_auto_16_1773150130391",
                 "name": "검투사 슐츠의 시신",
-                "detailImg": "",
-                "desc": "- 사르마 전진 기지의 NPC 나라바 라쿰 \"[연속의뢰]소산족에게 당한 정찰대\" 중 / 소산 주둔지 선착장 <탐험 거점 관리>공클러드에게 \"[의뢰]슐츠의 관\" 완료 시 획득 * 조건 : 58렙 이상 (출처: 공식 포럼 [지식작] 메디아 모험일지 2장 · 레오파드육지거북)",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50568",
+                "desc": "사르마 전진 기지의 NPC 나라바 라쿰 \"[연속의뢰]소산족에게 당한 정찰대\" 중 소산 주둔지 선착장 <탐험 거점 관리>공클러드에게 \"[의뢰]슐츠의 관\" 완료 시 획득 * 조건 : 58렙 이상",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
