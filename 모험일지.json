@@ -2448,21 +2448,21 @@
                 "id": "npc_auto_40_1773150101434",
                 "name": "영웅이란 무엇인가?",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 칼페온 신성대학에서 해당 위치에서 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_41_1773150101434",
                 "name": "발키리가 알아야할 101가지 이야기",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 칼페온 신성대학에서 해당 위치에서 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_42_1773150101434",
                 "name": "발키리의 기본 소양 - 명상",
                 "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "desc": "[모험가 카나트님] 칼페온 신성대학에서 해당 위치에서 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
