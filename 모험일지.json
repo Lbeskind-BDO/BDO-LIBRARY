@@ -2027,7 +2027,7 @@
               {
                 "id": "npc_auto_6_1773150094441",
                 "name": "도미닉의 아들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char59088",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char59088|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%20%EB%8F%84%EC%8B%9C%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20I/%EB%8F%84%EB%AF%B8%EB%8B%89%EC%9D%98%20%EC%95%84%EB%93%A4_1.png",
                 "desc": "[모험가 카나트님] 칼페온 분수대 합창단장 NPC \"합창단 후원 요청\" 연속 의뢰",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
