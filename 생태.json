@@ -1768,7 +1768,7 @@
               {
                 "id": "npc_auto_0_1773149512010",
                 "name": "피의 제단",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p39646_-164221?n=%ED%94%BC%EC%9D%98+%EC%A0%9C%EB%8B%A8",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
