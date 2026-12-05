@@ -3161,7 +3161,7 @@
               {
                 "id": "npc_auto_18_1773150130391",
                 "name": "메디아 유적지 일꾼 교육",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%A9%94%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A9%94%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20II/%EB%A9%94%EB%94%94%EC%95%84%20%EC%9C%A0%EC%A0%81%EC%A7%80%20%EC%9D%BC%EA%BE%BC%20%EA%B5%90%EC%9C%A1.png",
                 "desc": "[레오파드육지거북님] 메인의뢰 메디아 분기1 선택 → [메디아]유적 발굴지 또는 - 메인의뢰 메디아 분기2 선택 → [메디아]다시 보는 얼굴",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
