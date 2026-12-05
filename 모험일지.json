@@ -2265,7 +2265,7 @@
               {
                 "id": "npc_auto_14_1773150101434",
                 "name": "발키리 병법의 정석",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%EA%B3%BC%20%EB%B0%9C%ED%82%A4%EB%A6%AC/%EB%B0%9C%ED%82%A4%EB%A6%AC%20%EB%B3%91%EB%B2%95%EC%9D%98%20%EC%A0%95%EC%84%9D.png",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
