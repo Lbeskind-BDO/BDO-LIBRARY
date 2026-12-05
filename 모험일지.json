@@ -3126,7 +3126,7 @@
               {
                 "id": "npc_auto_13_1773150130391",
                 "name": "유적지에서 하는 일",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%A9%94%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A9%94%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20II/%EC%9C%A0%EC%A0%81%EC%A7%80%EC%97%90%EC%84%9C%20%ED%95%98%EB%8A%94%20%EC%9D%BC.png",
                 "desc": "[레오파드육지거북님] 고대 유적 발굴지 일꾼 [대화] 기운 10 소모",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
