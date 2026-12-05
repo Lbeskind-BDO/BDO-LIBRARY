@@ -9028,7 +9028,7 @@
               {
                 "id": "npc_auto_7_1773149814326",
                 "name": "어둠에 물든 뿌리 정령",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p556896_625754?n=%EC%96%B4%EB%91%A0%EC%97%90+%EB%AC%BC%EB%93%A0+%EB%BF%8C%EB%A6%AC+%EC%A0%95%EB%A0%B9",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
