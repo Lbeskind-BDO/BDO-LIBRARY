@@ -1824,7 +1824,7 @@
               {
                 "id": "npc_auto_0_1773150088949",
                 "name": "흐뭇한 바투에타",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50438",
                 "desc": "[모험가 카나트님] 세렌디아 서부 관문 <탐험 거점 관리> 바투에타 NPC \"개방된 서부 관문\" 연속 의뢰, \"새로운 교역길\" 의뢰 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
