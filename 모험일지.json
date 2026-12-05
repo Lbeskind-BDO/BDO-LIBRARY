@@ -3329,22 +3329,22 @@
               {
                 "id": "npc_auto_20_1773150133172",
                 "name": "형상화된 흑정령",
-                "detailImg": "",
-                "desc": "- 타리프 마을 <타리프 마을 지도자>아혼 키루스 [대화] 기운 10 소모 (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44117",
+                "desc": "타리프 마을 <타리프 마을 지도자>아혼 키루스 [대화] 기운 10 소모",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_21_1773150133172",
                 "name": "금기된 주술",
-                "detailImg": "",
-                "desc": "- 메인의뢰 메디아 분기1 선택 → [메디아]어둠을 휘감은 아이 * 타리프 마을 <타리프 마을 지도자>아혼 키루스 수주 → 핑 \"양피지\" 대화 * 메디아 분기 2 획득불가 (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44117",
+                "desc": "메인의뢰 메디아 분기1 선택 → [메디아]어둠을 휘감은 아이 * 타리프 마을 <타리프 마을 지도자>아혼 키루스 수주 → \"양피지\" 대화 * 메디아 분기 2 획득불가",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_22_1773150133172",
                 "name": "타리프 마을의 이상현상",
-                "detailImg": "",
-                "desc": "- 메인의뢰 메디아 분기1 선택 → [메디아]어둠을 휘감은 아이 * 타리프 마을 <타리프 마을 지도자>아혼 키루스 수주 → 핑 \"금기된 서적\" 대화 / * 메디아 분기 2 획득불가 (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44117",
+                "desc": "메인의뢰 메디아 분기1 선택 → [메디아]어둠을 휘감은 아이 * 타리프 마을 <타리프 마을 지도자>아혼 키루스 수주 → \"금기된 서적\" 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
