@@ -8818,7 +8818,7 @@
               {
                 "id": "npc_auto_1_1794658017686",
                 "name": "징벌의 어둠 추종자",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p446474_-301515?n=%EC%A7%95%EB%B2%8C%EC%9D%98+%EC%96%B4%EB%91%A0+%EC%B6%94%EC%A2%85%EC%9E%90",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
