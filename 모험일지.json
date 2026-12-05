@@ -2335,7 +2335,7 @@
               {
                 "id": "npc_auto_24_1773150101434",
                 "name": "발키리의 기본 소양 - 예절",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%EA%B3%BC%20%EB%B0%9C%ED%82%A4%EB%A6%AC/%EB%B0%9C%ED%82%A4%EB%A6%AC%EC%9D%98%20%EA%B8%B0%EB%B3%B8%20%EC%86%8C%EC%96%91%20-%20%EC%98%88%EC%A0%88.png",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
