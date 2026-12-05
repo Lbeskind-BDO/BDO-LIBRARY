@@ -8734,7 +8734,7 @@
               {
                 "id": "npc_auto_0_1794658017684",
                 "name": "테흐므린 전령",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p265035_-279082?n=%ED%85%8C%ED%9D%90%EB%AF%80%EB%A6%B0+%EC%A0%84%EB%A0%B9",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
