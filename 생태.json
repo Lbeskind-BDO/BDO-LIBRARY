@@ -9091,7 +9091,7 @@
               {
                 "id": "npc_auto_6_1773149816529",
                 "name": "타락한 발키리",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p610343_535707?n=%ED%83%80%EB%9D%BD%ED%95%9C+%EB%B0%9C%ED%82%A4%EB%A6%AC",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
