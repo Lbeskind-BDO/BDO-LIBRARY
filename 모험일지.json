@@ -3084,7 +3084,7 @@
               {
                 "id": "npc_auto_7_1773150130391",
                 "name": "통곡의 비석",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50492",
                 "desc": "[레오파드육지거북님] 병사의 무덤 <거점 관리인>스레이시 \"[연속의뢰]광기의 흔적\" 진행 중 \"[의뢰]비참한 죽음\" \"바스라진 갑옷 파편\" [대화] → 9.검붉은 수정 지식 획득(기운 10 소모) / 병사의 무덤 <거점 관리인>스레이시 \"[의뢰]메디아 왕가의 흔적\" \"손질되지 않은 비석\" [대화] → 8.통곡의 비석 지식 획득(기운 5 소모) 조건 : 메디아 \"[메인의뢰]망자의 원혼\" 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
