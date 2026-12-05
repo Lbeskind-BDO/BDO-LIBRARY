@@ -3021,8 +3021,8 @@
               {
                 "id": "npc_auto_22_1773150127481",
                 "name": "메디아 왕가의 인장",
-                "detailImg": "",
-                "desc": "- 메인의뢰 메디아 분기1 선택 → 메인의뢰 [메디아]섭정 * 알티노바 <메디아 왕자>바리즈 3세 수주 (출처: 공식 포럼 [지식작] 메디아 모험일지 1장 · 레오파드육지거북)",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44037",
+                "desc": "[레오파드육지거북님] 메인의뢰 메디아 분기1 선택 → 메인의뢰 [메디아]섭정 * 알티노바 <메디아 왕자>바리즈 3세 수주",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
