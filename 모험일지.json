@@ -1887,7 +1887,7 @@
               {
                 "id": "npc_auto_0_1773150091411",
                 "name": "잊혀진 탄환",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43305",
                 "desc": "[모험가 카나트님] 트렌트 마을 달리안 NPC 대화 / [조건] 달리안 NPC \"최신식 화약 무기\" 의뢰 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
