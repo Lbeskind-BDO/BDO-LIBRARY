@@ -2839,7 +2839,7 @@
               {
                 "id": "npc_auto_0_1773150112003",
                 "name": "페드로 잭의 암어 #1~21",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%ED%8E%98%EB%93%9C%EB%A1%9C%20%EC%9E%AD%EC%9D%98%20%EB%B3%B4%EB%AC%BC/%ED%8E%98%EB%93%9C%EB%A1%9C%20%EC%9E%AD%EC%9D%98%20%EC%95%94%EC%96%B4%20%231~21.png",
                 "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
