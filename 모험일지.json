@@ -1628,8 +1628,8 @@
               {
                 "id": "npc_auto_0_1773150087224",
                 "name": "의문의 석함",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/",
+                "desc": "[모험가 카나트님] 칼페온 <외침꾼> 루빈 NPC \"돈이 되는 정보\" 연속 의뢰 중 \"의문의 석함\" 의뢰 보상",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
