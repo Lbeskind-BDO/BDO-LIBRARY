@@ -1943,7 +1943,7 @@
               {
                 "id": "npc_auto_8_1773150091411",
                 "name": "오우거의 피눈물",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%20%EC%84%9C%EB%82%A8%EB%B6%80%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EC%98%A4%EC%9A%B0%EA%B1%B0%EC%9D%98%20%ED%94%BC%EB%88%88%EB%AC%BC.png",
                 "desc": "[모험가 카나트님] 트렌트 마을 주민 NPC 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
