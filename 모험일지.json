@@ -1894,7 +1894,7 @@
               {
                 "id": "npc_auto_1_1773150091411",
                 "name": "만샤족의 오두막",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%20%EC%84%9C%EB%82%A8%EB%B6%80%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EB%A7%8C%EC%83%A4%EC%A1%B1%EC%9D%98%20%EC%98%A4%EB%91%90%EB%A7%89.png",
                 "desc": "[모험가 카나트님] 벌목장 쉼터 근처 버려진 오두막 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
