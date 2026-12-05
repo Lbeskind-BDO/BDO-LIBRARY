@@ -1691,7 +1691,7 @@
               {
                 "id": "npc_auto_9_1773150087224",
                 "name": "고대 건축물의 파편",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EC%B9%BC%ED%8E%98%EC%98%A8%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EC%B9%BC%ED%8E%98%EC%98%A8%20%EB%B6%81%EB%B6%80%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80/%EA%B3%A0%EB%8C%80%20%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%9D%98%20%ED%8C%8C%ED%8E%B8.png",
                 "desc": "[모험가 카나트님] 브리 나무 유적지 유적 탐험가 NPC 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
