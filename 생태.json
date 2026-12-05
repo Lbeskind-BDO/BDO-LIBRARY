@@ -1733,7 +1733,7 @@
               {
                 "id": "npc_auto_4_1773149510417",
                 "name": "광신도 암살자",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p-32579_-170846?n=%EA%B4%91%EC%8B%A0%EB%8F%84+%EC%95%94%EC%82%B4%EC%9E%90",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
