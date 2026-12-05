@@ -3267,28 +3267,28 @@
                 "id": "npc_auto_11_1773150133172",
                 "name": "마탄의 사수",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%A9%94%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A9%94%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20III/%EB%A7%88%ED%83%84%EC%9D%98%20%EC%82%AC%EC%88%98.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%A9%94%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A9%94%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20III/%EB%A7%88%ED%83%84%EC%9D%98%20%EC%82%AC%EC%88%98_1.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20%3E%20%EB%A9%94%EB%94%94%EC%95%84%EC%9D%98%20%EC%9D%BC%EC%A7%80/%EB%A9%94%EB%94%94%EC%95%84%20%EB%AA%A8%ED%97%98%EC%9D%BC%EC%A7%80%20III/%EB%A7%88%ED%83%84%EC%9D%98%20%EC%82%AC%EC%88%98_2.png",
-                "desc": "타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료",
+                "desc": "[레오파드육지거북님] 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773150133172",
                 "name": "마녀의 사념",
                 "detailImg": "",
-                "desc": "- 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료 / (9) 마르니 제 2 실험터 NPC 조사관 테즈 \"[의뢰]엄지의 성물\", \"[의뢰]무능한 조사관\" → <재료상인>핀린 \"[의뢰]도적 처단\" / → <무역관리>브로룸 \"[의뢰]살아있는 전설의 약점\" → 칼페온 <엘리언교 사제>레오나 대화 / → 칼페온 <대사제>레하드 모테논 한테 정화수 받기→ 13.마녀의 사념 지식 * 조건 : 레하드 NPC 지식(조건 : 비파체 NPC 친밀도 200) (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "desc": "[레오파드육지거북님] 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773150133172",
                 "name": "베이아의 서신",
                 "detailImg": "",
-                "desc": "- 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료 / (12) 부패의 협곡 NPC 핀린 \"[의뢰]핀린\" → <기술교관>엘라 세르빈 \"[의뢰]소중한 물건\" / → 연속의뢰 모두 완료 후 <재료상인>핀린 뒤에서 훔치기(F6) 몇 번 시도 → 14.베이아의 서신 지식 (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "desc": "[레오파드육지거북님] 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773150133172",
                 "name": "불 꺼진 페리드",
                 "detailImg": "",
-                "desc": "- 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료 / (4) 폐철광산 NPC 조사관 테즈 \"[의뢰]거친 정보 수집\", \"[의뢰]약지의 성물\" → 핑(맨 오른쪽 주민)(아래 위치 참고) 대화하면 네비 찍힘 / → 핑(타리프 마을 날리는 문서) [대화]로 획득 → 15.불 꺼진 페리드 지식 (출처: 공식 포럼 [지식작] 메디아 모험일지 3장 · 레오파드육지거북)",
+                "desc": "[레오파드육지거북님] 타리프 마을 창고지기 뒷편 건물 2층 도서한테 연속의뢰 수주 * 조건 : 메디아 메인퀘 완료",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
