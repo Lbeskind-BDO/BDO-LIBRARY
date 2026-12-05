@@ -8874,7 +8874,7 @@
               {
                 "id": "npc_auto_1_1773149793233",
                 "name": "시커리온",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p291781_-379181?n=%EC%8B%9C%EC%BB%A4%EB%A6%AC%EC%98%A8",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
