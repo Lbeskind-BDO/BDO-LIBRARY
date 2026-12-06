@@ -3638,7 +3638,7 @@
                 "id": "npc_auto_3_1773150148535",
                 "name": "아투이 발락스의 선물",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45206",
-                "desc": "모래알 바자르 <가구상인> 제르제스 특별한 부탁 의뢰 수행 후 획득",
+                "desc": "[친밀도 1,001] 모래알 바자르 <가구상인> 제르제스 특별한 부탁 의뢰 수행 후 획득. 가구 배달 의뢰를 하면 친밀도 250씩 줍니다. 순례자의 성소 분배 - 사마야 / 이벨랍오아시스 - 마르자나 / 샤카투 - 아렌다 / 바윗돌초소 - 샤르마아닌",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
