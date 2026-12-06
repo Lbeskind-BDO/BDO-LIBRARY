@@ -18,91 +18,91 @@
               {
                 "id": "npc_auto_0_17731489361321",
                 "name": "시크라이아 유적 하층부",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41254",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5weulW16v36Oko1QC5Nu8Xt7zes2eN82NdkCRZKBIeh6QUaBkFR1taGhibG6uY2JkYm5kHhuro1QOlAZKZoMkkU3KK83JiY2tBQA",
                 "desc": "[대화] 고르민과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_0_17731489361322",
                 "name": "시크라이아 유적 상층부",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41251",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZupLa-XbnndskRJR6kEKGTzZt7CtzOnvGlufDN3hx1QMBkomJ4HZBQoWUVHGxobGZqb65gYGJtbWMbG6iiVA6WBktkgSTTz8kpzcmJjawE",
                 "desc": "[대화] 루아르네와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_0_1773148936132",
                 "name": "해안 절벽에 숨겨진 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50002",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO14_XkOa8XdLyZu0VJR6kEKGTztnnC2-kzFF5t3PBmwQSFV1saXi9bYweUTAZK5qUAGQVKVtHRuqaWRmaWOpYGpoYGsbE6SuUg01rmvN7WoPBq097XO1sU3uxa8HZKC1B9Nkg9mlV5pTk5sbG1AA",
                 "desc": "[대화] 안드레이와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773148936132",
                 "name": "고블린 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50012",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5wesdU14v26DwpmXu25lTlHSUSoDCNm-bJ7ydPkPh1cYNbxZMUHi1peH1sjV2QMlkoGReCpBRoGQVHW1qYW5spGNiYG5gEasTbWppamiuY2JoaGEQG6ujVA5U-nrTCqDGN1NbFF4v73gztwWoMRukEYu9eaU5ObGxtQA",
                 "desc": "[대화, 탐험] 고블린 석화와 대화 또는 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148936132",
                 "name": "델루치 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40031",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc4xCsJAEAXQqyxTb7ExRoOIFwlbaSNKUFAsRBCNEpSAhWIKI0GjprCIwSJeKbO5g6NgZzfM-8z8MdhQA1xHxdZBJ2LoZXiO1csHDgOSejHfFHuf5Y9EhRuWP6d4vTcIm4R2i4Ye1CxLF6Yo83KlKkwpOYw-N9OYomrnMLy5KnAo2vlE_z-zh92u5IS_FcOlp44X4LoQX0gOGLq4yNQqYmqW4I3M-GduClwTJFSk__2oAh9PCcPULfyMkWlUpk0pQ3DB9ZKUkzc",
                 "desc": "[대화] 다프네 델루치와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148936132",
                 "name": "마리노 농장 창고",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40101",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wzusNM9527VB4vbzj9bI1r1t3KOkolQBlbF5vmPJ26ozXS7covNmw99XmBQqvtjQAVdgB5ZOB8vlAukDJKjpa18jY3ETHxNzIwiw2VkepHGTqphVAlW-mtoBMfTO3Bag0G6QUu3V5pTk5sTpASZiQwuu23jfzlkLtVdIxMjUAmVwINuLN3BmvF21QeL2p4-2MHQqGBgaGQNMzlXQMgNDQJDa2FgA",
                 "desc": "[친밀도 251] 로반트 마리노_마티나 핀토 - 세베로 로기아 - 다프네 델루치 - 봉골",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773148936132",
                 "name": "마리노 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40101",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wzusNM9527VB4vbzj9bI1r1t3KOkolQBlbF5vmPJ26ozXS7covNmw99XmBQqvtjQAVdgB5ZOB8vlAukDJKjpa18jY3ETHxNzIwiw2VkepHGTqphVAlW-mtoBMfTO3Bag0G6QUu3V5pTk5sTpASZiQwuu23jfzlkLtVdIxMjUAmVwINuLN3BmvF21QeL2p4-2MHQqGBgaGQNMzlXQMgNDQJDa2FgA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773148936132",
                 "name": "고대인의 석실",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50009",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetMy9033EoXXG-a82rpF4XVPw5t5S5V0lEqAUjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR2ta2JsaG6qo2tuahEbq6NUDjZ0zuttDQqvNu19vbNF4c2uBW-ntACVZ4OU47AxrzQnJza2FgA",
                 "desc": "[탐험] 검사인들이 세상에 눈을 뜨면 얻는 지식",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773148936132",
                 "name": "토스카니 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyeudLa-nTAEyFN62LXjTteTNzi2vuzuUdJRKgPI2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZAyWSgZF4KkFGgZBUdrWtkaWpprGNkZmRiEhuro1QOMrplzuttDQqvNu0F2qDwZteCt1NagOqzQerx2ZtXmpMTqxOthCyq8Lqt9828pUo6hgYGYLkpPa8XdLxeOUXhzbQdr3unKukYmRrExtYCAA",
                 "desc": "[대화] 오비디오 토스카니와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773148936132",
                 "name": "해안 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40128",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wqvtO14v26Cko1QC5Nu8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2AElk4GSeSlARoGSVXS0rqGJiYGZjoWliYVxbKyOUjlQ9vWmFUC1b6a2KLxe3vFmbgtQbTZILbIdeaU5ObE60Upvp255M7VD4XX_zFdbtyjpGBoYxMbWAgA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773148936132",
                 "name": "아그리스 제단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40047",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejOv883OLW-6lijpKJUA-TZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR2ta2phbmqpY2ZubGAeG6ujVA4yqmXO620NCq827X29s0Xhza4Fb6e0ANVng9Qj25NXmpMTqwMUmtryavsOoPFAUYU3WzrezJ6gpGNkaoApt2DO6-4VSjomQLnYWgA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773148936132",
                 "name": "임프 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50001",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv4pu5DW_2TlHSUSoB8m3eNk94O32GwquNG94smKDwakvD62Vr7ICSyUDJvBQgo0DJKjpa19jY0txAx9TCwtIgNlZHqRxkVMuc19saFF5t2vt6Z4vCm10L3k5pAarPBqlHtievNCcnNrYWAA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148936132",
                 "name": "로기아 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40026",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy4_WmBa8XzlEA4lc7NryZ2qKko1QClLF52zzh7fQZCq82bnizYILCqy0Nr5etsQNKJgMl81KAjAIlq-hoXUMjCzMLHXNTc0OT2FgdpXKg7OtNK4BqgUYpvF7e8WYuyMRskFrstuWV5uSAdBZClMyd8XrRBoXXmzreztihYGhgYAjUnamkY2SgY6BjaBqrg1sJSIWRaWxsLQA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3994,7 +3994,7 @@
               {
                 "id": "npc_auto_35_1773149112431",
                 "name": "하킨자 성전",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char61265",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2849X2Ha87Wt50LVF4M6_1zbylClYKb2ZteL1mj5KOUglQCZBKBlKFQLpAySo62tTU0MLURMfEwsTcwjA2VkepHCj7duqMt00r3syboPCmZeObBS1AxdkgxVgk8kpzcmJ1opVe97e8md3wZu4Mhdc9Da82NEBlYmsB",
                 "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
