@@ -46,8 +46,8 @@
               {
                 "id": "npc_auto_2_1773148936132",
                 "name": "델루치 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295O2UltctSxRe9-54vXjFm50zlHSUSoAyNm-bJ7ydPkPh1cYNbxZMUHi1peH1sjV2QMlkoGReCpBRoGQVHW1sYGFgomNiZm5gERuro1QOMnPTCqDSN1NbFF4v73gztwWoNFPJysTAwNhQRykbpAm7tXmlOTmxOkBJmJDC67beN_OWKukYGxiAJTbMeb2g43XrjjddSxTeNG14vRwoZ4pNrmOTko6hAVAmthYA",
-                "desc": "[대화] 다프네 델루치와 대화로 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY6_asJQGMVf5XLmb_huk6hcxBcJd6qLKKGFlg6lIDaW0CI4KM1QRdr4Z3BIg0P6Sn4371CSwcn1_Djnd54RwUA-smoRS5wpmZXyc3B_KQgPMOhWr_PqM1Xn39xt5up8Gsvu2APhFgZRH4Q7mDD0uMM--a02d6wlPNWbxUF2R7eMlewTt4pBGMD4zJ4mDOvSdW30OBpZCnGJlLzN3HoL8pgbkH_JJpFp6d4z5Sa57Leg4BpLCpBm5vrSfWN0q1S-cyVFUqWl0sy6uUU6YGLybqx9-Qc",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -74,35 +74,35 @@
               {
                 "id": "npc_auto_6_1773148936132",
                 "name": "토스카니 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyeudLa-nTAEyFN62LXjTteTNzi2vuzuUdJRKgPI2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZAyWSgZF4KkFGgZBUdrWtkaWpprGNkZmRiEhuro1QOMrplzuttDQqvNu0F2qDwZteCt1NagOozlaxMDAyMDXSUskE68bkgrzQnJ1YnWglZVOF1W--beUuVdAwNDMByU3peL-h4vXKKwptpO173TlXSMTI1iI2tBQA",
-                "desc": "[대화] 오비디오 토스카니와 대화로 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=fY7NCgFRGIZv5fSuP3WMoZzkRqazYiOaLMhCSpkkP2VxMAtpFkMpCyQZ5YbmO3MPYmVl-z49T28fPhRsGHMSsDE2jEU2juw0tsmNZxMQOlCoZKNltglFejnbaCnS25APpyoINSj4dRDaUJ6Xc8rFcoGckuO6WhN6n3Sw5ftQpNcXJ4GwzygzAQgNKFfKgiQ0P-a_B3631dLk4XcVPF7Y3R6Ul_LLzJyjCR-NsOsHL1Ygpyi1HrwB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773148936132",
                 "name": "해안 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wqvtO14v26Cko1QC5Nu8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2AElk4GSeSlARoGSVXS0rqGJiYGZjoWliYVxbKyOUjlQ9vWmFUC1b6a2KLxe3vFmbgtQbaaSlYmBoZGFjlI2SBeybXmlOTmxOtFKb6dueTO1Q-F1_8xXW7co6RgaGMTG1gIA",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc0xCsIwGAbQq4Rv_oVEg9QgXiRk0kUsxUFxEEGwQze7hOogOFWHDlUieqYkvYO4eYDH2yKDQqxK__6EugVhBYVxdyi76sT8o43Xknm3D3UzAWEKhWwGwhJK656Qkg8pGclkYAxhA4XwvIe6iTZn4VbESw7CHEpy0U8Ii5_637J1mhrS6KyLtmDhePYvBxKcG7P7Ag",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773148936132",
                 "name": "아그리스 제단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejOv883OLW-6lijpKJUA-TZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR2ta2phbmqpY2ZubGAeG6ujVA4yqmXO620NCq827X29s0Xhza4Fb6e0ANVnKlmZGBiYmOsoZYN0ItuYV5qTE6sDFJra8mr7DqBFQFGFN1s63syeoKRjZGqAKbdgzuvuFUo6JkC52FoA",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=ZY09CsJAFAavsnz1ExZNjC7iRcJW2ogSLBQLEQRTaGxSKAoGSRHEIoVK8A-8UPblDpJOsB5mZgoPCnxc8SvjIAFhBIVWsQiL3V7k1wvHocizuTmlbRA6UPC6IAyhXLdiNxy7SXWnJh2tCZMy5UfmPhf57WNevuB3XGx8EHpQlpSWQ-iX5u_RGw8Gmlzw1s8fT3NKOUgEZ0s-hKCqLf9ZHJn1GWTZUuvZFw",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773148936132",
                 "name": "임프 동굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv4pu5DW_2TlHSUSoB8m3eNk94O32GwquNG94smKDwakvD62Vr7ICSyUDJvBQgo0DJKjpa19jY0txAx9TCwtIgNlZHqRxkVMuc19saFF5t2vt6Z4vCm10L3k5pAarPVLIyNTAwMNRRygbpRLYxrzQnJza2FgA",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv4pu5DW_2TlHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NrY0N9AxtbCwNIiN1VEqBxnVMuf1tgaFV5v2vt7ZovBm14K3U1qUdJQylaxMDQwMDHWUskE6kW3MK83JiY2tBQA",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148936132",
                 "name": "로기아 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy4_WmBa8XzlEA4lc7NryZ2qKko1QClLF52zzh7fQZCq82bnizYILCqy0Nr5etsQNKJgMl81KAjAIlq-hoXUMjCzMLHXNTc0OT2FgdpXKg7OtNK4BqgUYpvF7e8WYuyMRMJSsTAwMjMx2lbJAu7PbmlebkxMbWAgA",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc0xCsJAFIThqyxTP2F3MSqLeBHZShtRgoJiIYJgipRpgikSiBZqYRGDRc6Ut7mDRFvtv_lnBx8GLqi4zPmcCj6ndVW4OABhDYNhc4yaUyLqZ-HySNSvA18fIxAmMPCnICxhxuOO0oPegPpeX3WtJWxhwOWdrw8XB4Jvocva4gymK6XuEebt6vevv1ks2sbqS7KEL4XgMmySSigp1adDWpIk5Vn6T1qhPWv3bw",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -116,14 +116,14 @@
               {
                 "id": "npc_auto_12_1773148936132",
                 "name": "바탈리 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wevlHQqvN0x529zxetkaJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoQ0MTQwsdUzMDA-PYWB2lciUrJSUdpUwlKxMDAyNTHaVskCIsduSV5uTE6kQrwYUUXrf1vpm3VEnH0NQgNrYWAA",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc2xCsIwFEbhVwn_fIdEW5EgvkjJpItYioPiIILQUroIHZS6KF1sHTJU8al6k3cQFyfXAx9nhwQarqq5LQR3J58W3FgQ1tCY-LT01UX0z87VpejfB27sFIQZNJI5CCvoKFIqUGMKR1IOjSFsocGvBzfWnTPBbeGuGQgL6EDKQUhYftGfZ7KJY0MRfklwfnS3O0iF0pj9Bw",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773148936132",
                 "name": "핀토 농장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY0xCsJAFAWvsrz6Fz8xIXERLxK20kYMQUGxECEohIAIacRtlCCojUUUC8-Uzd5BjK3lg5l5SySQMLfcbiuz1sLuU5uVIMwg0bObwh60qB9VUxaifqXmeu-DMIBEMgRhAhlFnTBwQgq6fsBKERaQAGEE6TG7HmH8hf58JPM4VhTht4XJds3pAvLbyrSVmqM250qYZ271WzjscFsml5mYHKVWHw",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc0xCsIwGMXxq4Q3f0OildYgXqRk0kUsRUFxEKGoSEEEF7GLUgRbhw5VHDxTk9xBWlfHN_x_b4kQEjqP7b7U64TZU2R3KQgzSPTs5mjPCauepUmPrHpHOiv6IAwgEQ5BmED6fttzhUdut-NypQiLGnw9dFaY05bpPDaXLQgjSIfzlkMY19Gfz3AeBIp8_DbTu4O53kGdRp02kbkk-lYy_Ypt8mGCC97I1OKcOAmlVl8",
                 "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -151,8 +151,8 @@
               {
                 "id": "npc_auto_17_1773148936132",
                 "name": "서부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5M3cLW-6VijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-taGBqaGuqYGpqaGcXG6iiVK1kpvWmZ83pbg8KrTXtf72xReLNrwdspLUo6SplKVqYGBoYGOkrZIJ3INuaV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -165,8 +165,8 @@
               {
                 "id": "npc_auto_19_1773148936132",
                 "name": "발레노스 산맥",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY6_asJQGMVf5XLmb_huk6hcxBcJd6qLKKGFlg6lIDaW0CI4KM1QRdr4Z3BIg0P6Sn4371CSwcn1_Djnd54RwUA-smoRS5wpmZXyc3B_KQgPMOhWr_PqM1Xn39xt5up8Gsvu2APhFgZRH4Q7mDD0uMM--a02d6wlPNWbxUF2R7eMlewTt4pBGMD4zJ4mDOvSdW30OBpZCnGJlLzN3HoL8pgbkH_JJpFp6d4z5Sa57Leg4BpLCpBm5vrSfWN0q1S-cyVFUqWl0sy6uUU6YGLybqx9-Qc",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -193,8 +193,8 @@
               {
                 "id": "npc_auto_23_1773148936132",
                 "name": "크론 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vXCBW9aNiq8WTDndfcKJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoE0MDIx1DQ0sjI8vYWB2lciUrpdebVrxetubN1BaF18s73sxtUdJRylSyMjUwMDDRUcoGaYLaqYBsaV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -207,15 +207,15 @@
               {
                 "id": "npc_auto_25_1773148936132",
                 "name": "발레노스 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY6_asJQGMVf5XLmb_huk6hcxBcJd6qLKKGFlg6lIDaW0CI4KM1QRdr4Z3BIg0P6Sn4371CSwcn1_Djnd54RwUA-smoRS5wpmZXyc3B_KQgPMOhWr_PqM1Xn39xt5up8Gsvu2APhFgZRH4Q7mDD0uMM--a02d6wlPNWbxUF2R7eMlewTt4pBGMD4zJ4mDOvSdW30OBpZCnGJlLzN3HoL8pgbkH_JJpFp6d4z5Sa57Leg4BpLCpBm5vrSfWN0q1S-cyVFUqWl0sy6uUU6YGLybqx9-Qc",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_26_1773148936132",
                 "name": "플레메 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=fY7NCgFRGIZv5fSuP3WMoZzkRqazYiOaLMhCSpkkP2VxMAtpFkMpCyQZ5YbmO3MPYmVl-z49T28fPhRsGHMSsDE2jEU2juw0tsmNZxMQOlCoZKNltglFejnbaCnS25APpyoINSj4dRDaUJ6Xc8rFcoGckuO6WhN6n3Sw5ftQpNcXJ4GwzygzAQgNKFfKgiQ0P-a_B3631dLk4XcVPF7Y3R6Ul_LLzJyjCR-NsOsHL1Ygpyi1HrwB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -235,15 +235,15 @@
               {
                 "id": "npc_auto_29_1773148936132",
                 "name": "해안 절벽",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO14_XkOa8XdLyZu0VJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX1NLIzFLH0sDU0CA2VkepHGRay5zX2xoUXm3a-3pni8KbXQveTmlR0lHKVLIyNTAwMNJRygbpRLM0rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_30_1773148936132",
                 "name": "아그리스 초원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=ZY09CsJAFAavsnz1ExZNjC7iRcJW2ogSLBQLEQRTaGxSKAoGSRHEIoVK8A-8UPblDpJOsB5mZgoPCnxc8SvjIAFhBIVWsQiL3V7k1wvHocizuTmlbRA6UPC6IAyhXLdiNxy7SXWnJh2tCZMy5UfmPhf57WNevuB3XGx8EHpQlpSWQ-iX5u_RGw8Gmlzw1s8fT3NKOUgEZ0s-hKCqLf9ZHJn1GWTZUuvZFw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -270,15 +270,15 @@
               {
                 "id": "npc_auto_1_1773148939716",
                 "name": "에페리아 고개",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNhw5uuJUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0brGxhYWZoY65uYW5kaxsTpK5SCDpk942zfj9bI1b6a2KLyduvbV1jUKr5d3vJnboqSjlKlkZWpgamako5QNMgBua15pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148939716",
                 "name": "올비아 해안",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyptZO14vnKOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raWJoYaFjaGxpaGQUG6ujVK5kpfRmxprXO1veTG1ReDO15c3OLa97N7xev0NJRylTycrUwNTMUEcpG6QZ2dK80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -291,8 +291,8 @@
               {
                 "id": "npc_auto_4_1773148939716",
                 "name": "테르미안 절벽",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjzZuuFUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqGFkbmJpY6hiYGBuYWsbE6SuUQk17vbHkztUXh9fKON3NblHSUMpWsTA1MTS11lLJB-uCW5ZXm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -305,8 +305,8 @@
               {
                 "id": "npc_auto_6_1773148939716",
                 "name": "늑대 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274e30FUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqGhiaGxkY6FpYGZpaxsTpK5UpWSm9mrHm9s-XN1BaF18s73sxtUdJRylSyMjUwNTXXUcoGaYPblVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -326,15 +326,15 @@
               {
                 "id": "npc_auto_9_1773148939716",
                 "name": "노인의 다리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy482OBW8b1yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-samZkYWBrpGBoaGlmaxsbqKJUrWSkp6ShlKlmZGpiamugoZYPUIZufV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148939716",
                 "name": "플로린 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt9yZu5e17P3aOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raGlpbGqkY2hsbGRgHhuro1SuZKX0Zsaa1ztb3kxtUXi9vOPN3BYlHaVMJStTA1NTYx2lbJA-ZPvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -368,15 +368,15 @@
               {
                 "id": "npc_auto_1_1773148953528",
                 "name": "린치 목장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc0xS8NQFAXgv3I58y28F9KKD_GPhDfVRSxBQXEQobQZCg52qPiGRoJgdcgQQ5FW9A_l3vcfJJ1dz-Gc7w45HKTeSvkjs0CyaXQfwLiGw0mcL-NzoO6z0WpJ3XYqm_oUjDEc8jMwLuGybJAmxloejI5GQ-8Zt3DQYi1fU-raX9kXpN9VXBVgnMOl1iTHjIt--Q-c30wmnjPI-0LaJ53VWgbSai0PH-ChMX0XH-s4L0hf3rTc9WmvXh0OtQzy2pC0ixh2lBhjDypbw4ZT7-__AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148953528",
                 "name": "린치 농장 폐허",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Xc9LSsNQFAbgrRz-8a2kxGoTxBW4g3BHOhFLUfAxECG1GShWzCAht9iUFLF0UCFiLS10RTnn7kFqQdH5x_-4Rhs-ZBhzviIel7I0UDiHjz3bjW1mqHovpYipmoU8nu5D4RA-2kdQOIUfBLX6rue5quY2666rtcIVfNjUSD7jxwUUjuFv1x3PVThZ-_9d7YtWS6sAEi246HGSSBoRzzs8D8k-3ctzDNVwnDWpypSLV5sOSIoBP0xIhpFNIpJRycVEbqdQzYaz3nC2aboz8rKCQlB9fNqsp4ODy60dR5NkhpeRpBEUuBfafsKjAf3wb0WSz6Tb-bWSGxLTkeyN_lyQfkibEGh98wU",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -410,15 +410,15 @@
               {
                 "id": "npc_auto_7_1773148953528",
                 "name": "산양 마루",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=hc3NasJAFMXxVxnO-iqTGiwO0hcJs7KbooQuKi6kEPwA8YNadGwKESyKunCRigufKffmHco8Qffn_zt9xDAQN-LThBe5pAclbs67SekyXmX8k4HwBoNmOVyWX6kqfnPZLVVxS_h4eQKhBYP4GYRXmChq1GshVYKwETxaS-jBoHSpbG-8uIPwAhMGuqYJbb_-5zjudjqWIvD4zh_f3jklStyUp2tVXIeyTZTsR-LG3p8dqqAHrX0gg1w2n8rT-zMo0Na-_wE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773148953528",
                 "name": "마법사의 제단",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc0xS8NQFAXgv3I58y28F9KKD_GPhDfVRSxBQXEQobQZCg52qPiGRoJgdcgQQ5FW9A_l3vcfJJ1dz-Gc7w45HKTeSvkjs0CyaXQfwLiGw0mcL-NzoO6z0WpJ3XYqm_oUjDEc8jMwLuGybJAmxloejI5GQ-8Zt3DQYi1fU-raX9kXpN9VXBVgnMOl1iTHjIt--Q-c30wmnjPI-0LaJ53VWgbSai0PH-ChMX0XH-s4L0hf3rTc9WmvXh0OtQzy2pC0ixh2lBhjDypbw4ZT7-__AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -431,8 +431,8 @@
               {
                 "id": "npc_auto_10_1773148953528",
                 "name": "알레한드로 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=hc3NasJAFMXxVxnO-iqTGiwO0hcJs7KbooQuKi6kEPwA8YNadGwKESyKunCRigufKffmHco8Qffn_zt9xDAQN-LThBe5pAclbs67SekyXmX8k4HwBoNmOVyWX6kqfnPZLVVxS_h4eQKhBYP4GYRXmChq1GshVYKwETxaS-jBoHSpbG-8uIPwAhMGuqYJbb_-5zjudjqWIvD4zh_f3jklStyUp2tVXIeyTZTsR-LG3p8dqqAHrX0gg1w2n8rT-zMo0Na-_wE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -445,8 +445,8 @@
               {
                 "id": "npc_auto_12_1773148953528",
                 "name": "하이델 북부 채석장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc3NCgFRGMbxWzk961cd8yFOciPTWbERTRRZSBELKWUjU4wkrCxmNIlyRXPeuQcNCyv75_n_hvChwPsXPxNenARvd7w4mduBwwcIPShUs-kq2wQijSM-rESajM3lWgOhDgW_AUIHyvPskutYVKjYTklrwgAK2TrgMDHLvNSEcorSlYRWvv5L-v12W5P3-wpzn5j7WHA841nI-zPIlbnQ_XbCwBwjYW7zLHgIS0r3g5EtSVJZ69Eb",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -473,36 +473,36 @@
               {
                 "id": "npc_auto_0_1773148956604",
                 "name": "북쪽 늪지대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5weueBoXXTTNebWhQeLNww6sNjW-aG5V0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio03MjE1NdHTNDSwsLGNjdZTKlayU3k6d8Wbulte9O5R0lDKVrEwNjAyMdJSyQcpxW5pXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773148956604",
                 "name": "중부 경비 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15_XiFa-273i9bIOSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSRkYWJkY6upYG5iUlsrI5SuZKV0qsdILVvuucovF7e8WZui5KOUqaSlYmhgYWJjlI2SBeahXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148956604",
                 "name": "남부 경비 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Pc0xCsIwGMXxq4Q3f0LSVCtBvEjJpItYioLiIIJUh4JLN4tYEEHr4FBFpGdq0jtIO7j_3--tEULB5LE9lSAsoDCod0l9TFn1KuwlYdVna-7PIQgjKIRjEGZQvi_7judRR8ie25VaE1ZQqMomtocza8hsD8IEyhXcdQnTZvb_CpdBoMmHiR7mu2U2Kkx-AwnOG2zetjZLzbVg5h3XackczkULkuDESQip9eYH",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148956604",
                 "name": "남쪽 늪지대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXOBQpv-9e82rhFSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjra0NDU1FxH19DYxNDSMDZWR6lcyUrp1Q6Q4jfdcxReL-94M7dFSUcpU8nK1MDIwERHKRukDd3KvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773148956604",
                 "name": "글리시 폐허",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-vFK5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio43NTcwtdXQNDcwtzCxiY3WUypWslF7tACl-0z1H4fXyjjdzW5R0lDKVrEwMDSzMdJSyQdrgduWV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -522,8 +522,8 @@
               {
                 "id": "npc_auto_7_1773148956604",
                 "name": "글리시 늪지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=RY09isJQGEW38nHrpyT-BHmIK3AH4VXaiBIcGMdChEgsBC1SKHlCAoow0zigjMIIrijvyx4kBrS9nHPPBB4keBebIITAJySaWRBmkab0fOJdSOnFN9_HFgQ6kPC6EBhCum6pWnPqDVGyrYZddZQSGEMi_c9pXsZkfhaczCHQg6xbFcsW6OfeK-aNBoNc-yjWhebDHQJu-nfNopVy219lx1LEkTa3OW_yK7Pys-3a7GN64U-KOLlwMHuznGhiPePol4ocb30qbCg1fQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -564,8 +564,8 @@
               {
                 "id": "npc_auto_13_1773148956604",
                 "name": "서북부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=fc07CsJAFEbhrQx_fYXERKODuJEwlTaiBAvFQgTFCGJAUgixSMCAaCP4QGQKV5Q72YNkA_bn48wRQILzlK9b3mhRHkLOU7M7l_sj5ykIE0h0ynVcJkdRPB_mFIviveTLrQtCDxJBH4QxpO_XHK_VtKnmtRuurRRhBolCV7GJUsHXrclCEAaQrm05LmFYsX_7YDoaKfLBr5PJviaJhYm0ybTguy4-K1DdspRa_AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -578,15 +578,15 @@
               {
                 "id": "npc_auto_15_1773148956604",
                 "name": "모레티 거대 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=fc3NCgFRGMbxWzk961edMRhOciPTWbERTRRZSCmlyUfNgswCSRGyGJqFa_Kecw8aC0vbp3_Pb4gACnxd8Sk1861ZhzyLBN8ufAjtPAGhB4WqnUR2E4v3IzGHSLzTMZ_vNRDqUAgaIHSgfN9zvXyBcp6sSFdrwgAKdh2bXcrLFwhNqIIjy0VCK8v_sUG_3dbk4zdlNi_GgqdLsz-BHCkzovs9MruYj4ngZ2jjl8hL6Xy1LCJJJVfr0Qc",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773148956604",
                 "name": "코스타 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284830GQpv9k5507XkbXODko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0qamxiY6umamZmUVsrI5SuZKV0tupM97M3fK6d4eSjlKmkpWJoYGJqY5SNkg1FsvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -606,15 +606,15 @@
               {
                 "id": "npc_auto_0_1773148960707",
                 "name": "베일에 싸인 미궁",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=fc07CsJAFEbhrQx_fYXERKODuJEwlTaiBAvFQgTFCGJAUgixSMCAaCP4QGQKV5Q72YNkA_bn48wRQILzlK9b3mhRHkLOU7M7l_sj5ykIE0h0ynVcJkdRPB_mFIviveTLrQtCDxJBH4QxpO_XHK_VtKnmtRuurRRhBolCV7GJUsHXrclCEAaQrm05LmFYsX_7YDoaKfLBr5PJviaJhYm0ybTguy4-K1DdspRa_AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773148960707",
                 "name": "감시탑",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1yzuv-ltdLtyjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-uamVkamOjoGhqYWZoaxcbqKJUrWSm92gFS_aZ7jsLr5R1v5rYo6ShlKlmZGhgZGusoZYP0IduXV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -627,8 +627,8 @@
               {
                 "id": "npc_auto_3_1773148960707",
                 "name": "비라기 산채",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY3NSsNAGEVf5eOupxJS-uNQfIK-QZiV3YghKKhdiJC2WXTRRRaVmUIDkdKuIvgThYp9ocw37yCx0Irre-4594ggwTp108KOjV2XELiBRM9NUqcNVa8vnKdUlbHdFGcQOIdENIDAFWQQNE6bLb8tGn6n2fWVEhjWumRpP2Oq3nZ2mxB_5W6eQOACsuX5Xkfgsr7-q0a3YVgLrvfb1PDqGwJB9f7h9EwF_buTtqeItbHbhB9roZ3FbjG3T0s64L8UcVbyZHRkOTPEZsT6mf5GeRHT3gGlHn4A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -641,8 +641,8 @@
               {
                 "id": "npc_auto_5_1773148960707",
                 "name": "세렌디아 신전",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274-2UPa-7O97MWKKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1kZGFgqqNraGZubG4aG6ujVK5kpfRqB0jxm-45Cq-Xd7yZ26Kko5SpZGVqYGRgoaOUDdKGZmNeaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -662,8 +662,8 @@
               {
                 "id": "npc_auto_8_1773148960707",
                 "name": "오크 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc3NSsNAGIXhW_k466k0DUo7iFfgHYRZ6aa0hApaF0VITBaFdtFFJFNoQNHWTQT7BwrFC5r55h5KLOiq--e8Z4AQEqzfXFwSP5Y2mZufHdlVarMMAreQOHfJxOWazPKTnydkNpFdlBcQuIJEeA2BHmQQ1Jq-73ui1mr6LU8pgXtImK8K82hG9n3IRQqBNuRpveE1BDrV7Ph5eNftVp2bAxtqft1BIDDrrcvHKrjsn5zVFXGu7XfKT1XbjiM3zezLjP74ryIuNpzE_5YLTaxjzj_oyD9PIzrkoNTDHg",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -690,22 +690,22 @@
               {
                 "id": "npc_auto_12_1773148960707",
                 "name": "서남부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc2xCoJQGIbhWzl88x8optAhuhE5Uy2RSEPREIGUUVCDQWCDSULU0lDUoEM3dM7vPYQX0P4-vHOEkOA8MVXMaWKKTJgqrtdHU2QgTCDRrVdJnZ6Efj35kgj9iczt0QOhD4lwAMIY0vdbbafj2NSyHcvzXKUIM0josql5lwlz3_I5BmEI2bYtxyWMGvd3Hk6DQJEPvh7M7cv3yOwjod-xfheClw_ON7osQa6l1OIH",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773148960707",
                 "name": "브레디 요새",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5sZS15PXKCko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raWJkYaaja25gYWEcG6ujVK5kpaSko5SpZGVqYGRgpqOUDVKGbHxeaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773148960707",
                 "name": "중립지대 계곡 사잇길",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc2xCoJQGIbhWzl88x8optAhuhE5Uy2RSEPREIGUUVCDQWCDSULU0lDUoEM3dM7vPYQX0P4-vHOEkOA8MVXMaWKKTJgqrtdHU2QgTCDRrVdJnZ6Efj35kgj9iczt0QOhD4lwAMIY0vdbbafj2NSyHcvzXKUIM0josql5lwlz3_I5BmEI2bYtxyWMGvd3Hk6DQJEPvh7M7cv3yOwjod-xfheClw_ON7osQa6l1OIH",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -718,8 +718,8 @@
               {
                 "id": "npc_auto_16_1773148960707",
                 "name": "남부 산맥",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Pc0xCsIwGMXxq4Q3f0LSVCtBvEjJpItYioLiIIJUh4JLN4tYEEHr4FBFpGdq0jtIO7j_3--tEULB5LE9lSAsoDCod0l9TFn1KuwlYdVna-7PIQgjKIRjEGZQvi_7judRR8ie25VaE1ZQqMomtocza8hsD8IEyhXcdQnTZvb_CpdBoMmHiR7mu2U2Kkx-AwnOG2zetjZLzbVg5h3XackczkULkuDESQip9eYH",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -739,8 +739,8 @@
               {
                 "id": "npc_auto_19_1773148960707",
                 "name": "동부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wuulW15vmPK6dYfC2-4Nb9sWKOkolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVHm1kYmZvq6FqYmhgYxMbqKJUrWSm9nTrjzdwtr3t3KOkoZSpZmRgaGJvpKGWDlGO3MK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -816,8 +816,8 @@
               {
                 "id": "npc_auto_6_1773148976029",
                 "name": "마르니 동굴길",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt9xZvlDQqvN0x527ZASUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjpa19DS1NDMREfX0NDAwsIkNlZHqVzJSunNnoa3U3pez2tQ0lHKVLIyNTAxtNBRygbpQLctrzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -844,43 +844,43 @@
               {
                 "id": "npc_auto_10_1773148976029",
                 "name": "노인의 다리 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu14_XCJQpvWua-nTlFSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjpa18jM0MLAXMfU0sLSJDZWR6lcyUrp9bbG19saFF5vaFB43db7Zt5SJR2lTCUrUwMTQzMdpWyQPnQ780pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773148976029",
                 "name": "코헨 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNgzpu5W97sXaqko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGhqaGSmo2tiZGZpFhuro1QOMmznnrd9M97MWKGko5SpZGVqYGJoqqOUDdKAbFFeaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773148976029",
                 "name": "에페리아 계곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1q5ev-mQqvFy5Q0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio7WNTYxtzQ11jEyNzCMjdVRKleyUnozfcLbvhmvl615M7VF4e3Uta-2rlF4vbzjzdwWJR2lTCUrUwMTQxMdpWyQfhSL80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773148976029",
                 "name": "에페리아 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT86atR-HN1I43O7co6SiVKFkp2bxtnvB2-gyFVxs3vFkwQeHVlobXy9bYKekoJStZKeWlKOkoFShZRUfrGpsbGBqa6BhZmJkbxsbqKJUrWSm9mT7hbd-M18vWvJnaovB26tpXW9covF7e8WZui5KOUqaSlamBiaGxjlI2yAB0y_NKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773148976029",
                 "name": "디아스 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9ypuFG5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3WNDI1MjQx1dI2NDQwsYmN1lMqVrJReb2t8va1B4fWGBoXXbb1v5i1V0lHKVLIyMTYxsdBRygZphNuWV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773148976029",
                 "name": "고립된 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1583OLQpvpna87VjzekGHko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rpGFubmRoY6uoYmRaWysjlI5yMide972zXgzY4WSjlKmkpWpgYmhoY5SNkg9FuvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -893,8 +893,8 @@
               {
                 "id": "npc_auto_17_1773148976029",
                 "name": "오염된 농장지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szetNC14vnKOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rZGJsamimo2tkbGBiEhuro1SuZKX0Zueet30z3sxYoaSjlKlkZWJsYmKmo5QN0oBsUV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -907,15 +907,15 @@
               {
                 "id": "npc_auto_19_1773148976029",
                 "name": "카란다 능선",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45fXcvW-6lrxt2aCko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raGRqZm6mY2xiYGwRG6ujVA4ybkrP64VzXi_boPB6ecebuS1KOkqZSlamBiYGpjpK2SBtaDbmlebkxOpEK73ZueX1vIbX3UuUdEwMDGJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773148976029",
                 "name": "에페리아 항구 마을",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc49CsJAEAbQqyxfPUL-LFzEi4SttBFDsFAsRBBMERAkTUgKA9pEi4gKESw8UWb2DuIBvMDjrRFDg6sP3998PiqpWskT3l-lTkFYQGNod5ktStU9H3LKVNduuW5GIIyhEU9AmEOHYc_vu4E7oMBzHM8YwgoaUmT2UHLdSJ4om9-6V6P4kkqVgDCFDjzfdQizH_B3ES-jyJjNFw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -935,8 +935,8 @@
               {
                 "id": "npc_auto_23_1773148976029",
                 "name": "브리 나무 유적지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2j5_WyNQqvm2a8XrNF4dXmBa97GhTezFnwZkGjko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rpGRoYG5gY6pkZmxWWysjlK5kpXS2yk9rxfOeb1sg8Lr5R1v5rYo6ShlKlmZGpgYmOgoZYO04XdAXmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -963,15 +963,15 @@
               {
                 "id": "npc_auto_27_1773148976029",
                 "name": "트롤 방어 기지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO14_XkOa8XdCi83tnyunuNko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rpGZgYGhhY6FoZF5bKyOUrmSldLrbY2vtzUovN7QoPC6rffNvKVKOkqZSlamBiYGxjpK2SBtWGzNK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_28_1773148976029",
                 "name": "귄트 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuv-lteLVyjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-saWZobmVnoGBuampjFxuoolStZKb2ZPuFt34zXy9a8mdqi8Hbq2ldb1yi8Xt7xZm6Lko5SppKVqYGJgZGOUjbIAGSL80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -998,36 +998,36 @@
               {
                 "id": "npc_auto_1_1773148980611",
                 "name": "타트 바위 삼거리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerOx5c3yia_27VF429PzekfP62Vr3nQtUdJRKlGyUrJ52zzh7fQZCq82bnizYILCqy0Nr5etsVPSUUpWslLKS1HSUSpQsoqO1jW0NDA1MdXRNTQzMjY2iY3VUSoHGb2n4e2UntfzGpR0lDKVrEwNTExMdJSyQTpwWptXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148980611",
                 "name": "데인 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5wetle19PmKPwevPEN01rFN4s3KKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raGFpbmiuo2tkYGRubBobq6NUrmSl9GZPw9spPa_nNSjpKGUqWZkamJgY6yhlg3TgsDSvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148980611",
                 "name": "오제의 집",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNww5umNW9mT1B4M2PNq40b3nbtUNJRKlGyUrJ52zzh7fQZCq82bnizYILCqy0Nr5etsVPSUUpWslLKS1HSUSpQsoqO1jU0sTC0MNHRNTQwNTO3jI3VUSoHmbun4e2UntfzGpR0lDKVrEwNTEyMdJSyQTqw25lXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773148980611",
                 "name": "케플란 채굴장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh5e2MHW-a1ii8nbLn9YKON1NblHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjdQ1NTY1NDXV0DY2NjEwMYmN1lMqVrJTe7Gl4O6Xn9bwGJR2lTCUrUwMTE0MdpWyQDux25pXm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773148980611",
                 "name": "채굴장 사잇길",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1ypuWuQpvFm5407TmzewJCm-mT3m9eMWbnVuUdJRKlKyUbN42T3g7fYbCq40b3iyYoPBqS8PrZWvslHSUkpWslPJSlHSUCpSsoqN1DY2MLM0tdXQNDQ2NTU1iY3WUykHG72l4O6Xn9bwGJR2lTCUrUwMTEwMdpWyQDrxW55Xm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1040,64 +1040,64 @@
               {
                 "id": "npc_auto_7_1773148980611",
                 "name": "세렌디아 서부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytuONW-mT3jb3KCko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raWZibqyja2huZmZgGBuro1SuZKX0Zk_D2yk9r-eBDMtUsjI1MDG20FHKBmlAsyuvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773148980611",
                 "name": "지아닌 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV1y-tlaxTeLG94M7XldXePko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rqGRgYGhoY6uobm5hZlxbKyOUrmSldKbPQ1vp_S8ntegpKOUqWRlamBibK6jlA3SgcXCvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773148980611",
                 "name": "케플란 길목",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05nXz0lf79ii83jDl9byJb7t2KOkolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH6xoaGVoYm-roGhpbGJiax8bqKJWDzN3T8HZKz-t5DUo6SplKVqYGJsZmOkrZIB3Y7cwrzcmJja0FAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148980611",
                 "name": "게아쿠 평원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerVxw5u5O94s3KjwZuHGN_OWKrxpmft25hQlHaUSJSslm7fNE95On6EAUrVggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio7WNTQ2NbI00dE1MjAzMLWMjdVRKleyUnqzp-HtlJ7X8xqUdJQylaxMDUyMTXWUskE6cNubV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773148980611",
                 "name": "폐채굴장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSets_4c3Glldbt7yZt1ThzYKpbzZseL15osKb7jlvZixR0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio7WNTS1MDIz1dE1tDAxMzCLjdVRKleyUnqzp-HtlJ7X8xqUdJQylaxMDUyMTXSUskE6CNmeV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773148980611",
                 "name": "봉화대 입구 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wwetNC95M26Kko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rZGhiZmKuo2tobGhqYhgbq6NUrmSl9GZPw9spPa_nNSjpKGUqWZkamBgb6yhlg3Qg25RXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773148980611",
                 "name": "사우닐 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=jY7BSsNAFEV_5XHXU2ljjWUQv8A_CLPSjViCgtqFCGmbhdgsIqTMVFqJCKGLCJFWqNIvyrz5B2kF3XZ_zr3nDiEk3OPKFqUdGKpXFQ9KO5oT52OuKrt4IqfntighcA2JIzdMnTZUf1Scp1QvI1uUxxA4hUR4BoFLyCBoeC3Pb3ui0ep0_P1DpQR6kOB15LLEvkQQOIc8aLY9T-BiY-wYEd50u5u1q63DD4bf1hAI6sWn04kKTm73_KYi1sZ-xTyOIWCTyE0y-zqlP3xLEc-WPOyLf5hnhtj0Wb-zTjmeEg9Kfq7sKCX-zl0W0y6RPIno9xNK3f8A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773148980611",
                 "name": "케플란 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerOn4e2UntfzGhTeLJj6ZsOG15snKrxpnqGko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1raGJpammuo2toZm5gbhgbq6NUjmy2ko5SppKVqYGJkaGOUjZIB25780pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773148980611",
                 "name": "마르니 농장 폐허",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t483MljcLWt5OnaPwZnnL27kzX_dOeb1-h5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tK6hmamxpZGOroWxoaFBbKyOUrmSldKbPQ1vp_S8ntegpKOUqWRlamBiZKCjlA3SgM_ivNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1110,8 +1110,8 @@
               {
                 "id": "npc_auto_17_1773148980611",
                 "name": "오베렌 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28421rz5sZSxTezFjyetOC1wt6lHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjdY2MDUwtjXR0DQ2NjA2NY2N1lMqVrJTe7Nzztm_GmxkrlHSUMpWsTA1MjI10lLJBOrDbmVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1124,22 +1124,22 @@
               {
                 "id": "npc_auto_19_1773148980611",
                 "name": "바인 농장지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1iZKOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tK6RibmFiaGOrqGxubmhaWysjlI5yJyde972zXgzY4WSjlKmkpWpgYmxgY5SNkgHxI680pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773148980611",
                 "name": "헥세 돌담",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyZsZa17v3PN6_Q4lHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhdQ3NjczNDHV0jE1NjE4vYWB2lciUrJSUdpUwlK1MDEyNLHaVskEI0O_JKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_21_1773148980611",
                 "name": "팔르스 소농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNgzpt5LQpve6a8XrrlTdcSJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoXUNLS0Nzcx1dM0MTY4vYWB2lcpCZO_e87ZvxZsYKJR2lTCUrUwMTIwsdpWyQBiz25ZXm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1152,8 +1152,8 @@
               {
                 "id": "npc_auto_23_1773148980611",
                 "name": "트리나 봉화대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2l8-3MKa97Gt5Mn6Dwum3ym7k7FF5tXvC6p0HhzZwFr9fsUdJRKlGyUrJ52zzh7fQZCq82bnizYILCqy0Nr5etsVPSUUpWslLKS1HSUSpQsoqO1jUyMjc3MNbRNTQxtDA1iI3VUSpXslJ6s6fh7ZSe1_MalHSUMpWsTA1MjMx0lLJBOohxQV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1166,15 +1166,15 @@
               {
                 "id": "npc_auto_25_1773148980611",
                 "name": "사우닐 전장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=jc6xCoJAHAfgVzl-8wlqSnpELyI31RKJNBQNEcTVELbYUi6BQ2nDDVYOPpP_8x2iN-gBPvg2SCDQpy2VmlTOurY2StPpyehzNkozqh4mvYNjCYFRv8_6a866V22KjHXNjko9BscEAskUHAuIKLJc3x0MQ245QWA7oZQcawjQuzCXhlF1NLcDOGYQvu25Hsf8p_5ZJKs4lnL7BQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_26_1773148980611",
                 "name": "거인족 주둔지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY9PSsNAGMWv8vHWU2lT09JBPIE3CLPSjViCgtqFCFObhWAWESIzhUZaKrpRsFjBQsD7ZL65gySCouv3e_8uEEPCXVn-nJO7eXCbBAKnkNjxk8wbS9XqlecZVWvtHp93IbAPifgAAseQUdTqBGGv3xetoBsOOgOlBEaQ4FL7PHX3GgKHkGF7O-gKHNWO_23x2XBY204aka8tL0sIRNXbuzepivbOt3ptRWys2yR8V-9zqfbT3C1m9IM3FHGx5slY_MJcWGI7ZvPCJuNk1twpPnixIl6W7jbnJ01_BvFU03c-lLr8Ag",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -1194,50 +1194,50 @@
               {
                 "id": "npc_auto_1_1773148984696",
                 "name": "북 카이아산 정상",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNr5Zu5MxTeTO1R0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio7WNTK3MDcy0tE1NDC1NDSOjdVRKgcZt3PP274Zb2asUNJRylSyMjUwMTfQUcoG6UCxKq80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148984696",
                 "name": "포니엘 산장 입구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerOn4e2UntfzGhTedMx4M3fGm6Y1Cq8XznnTtOZ19wQlHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhdI3NTEwNjHV1DM0sLI-PYWB2lciUrpdebFryZtkXh9fKON3NblHSUMpWsTA1MzCx1lLJBugi5IK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148984696",
                 "name": "헥세 성역",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05vW8njdzZyi8nTvlzYJGJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoXSNjQ0MzSx1dI1NDMwPz2FgdpXIlK6XXmxa8mbZF4fXyjjdzW5R0lDKVrEwNTMwsdJSyQbqwWJpXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773148984696",
                 "name": "베어 강 하류",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y5tpDW92blHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1Mjc2NDTR0TUyMDC3NIqN1VEqB5m2acGbaVsUXi_veDO3RUlHKVPJytTAxMxcRykbpAvZtrzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773148984696",
                 "name": "포니엘 산장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer255c28pQpvFu95M3eHwtv-Na-7O95Mn6Gko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGBqamyho2toYmZsZhobq6NUrmSlpKSjlKlkZWpgYmamo5QNUojburzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773148984696",
                 "name": "마녀의 예배당",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2843Vrw5u5MxTeLGh4s3iPko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rqGlpYWJiY6ukbmpuaFxbKyOUrmSlZKSjlKmkpWpgYmZqY5SNkghFnvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773148984696",
                 "name": "긴잎나무 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3xtupM9_Mm6DwekfP64VzXu3Y8GZqi5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tK6xgZmhpamOrpGZkamBRWysjlK5kpXS600L3kzbovB6ecebuSATM5WsTA1MzEx0lLJBunBanVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1250,15 +1250,15 @@
               {
                 "id": "npc_auto_9_1773148984696",
                 "name": "엔트 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9ytuuHW_mzlB4s2Dqm-4FSjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRuiYG5oYGBjq6hubGlpZmsbE6SuVKVkpvu3a8XtDztmuHwuvlHW_mtijpKGUqWZkamJiY6yhlgzRisTevNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148984696",
                 "name": "칼페온 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzz9u-GW9mrHgzd4bC6_7WNx0zXi9bo6SjVKJkpWTztnnC2-kzFF5t3PBmwQSFV1saXi9bY6eko5SsZKWUl6Kko1SgZBUdrWtsYmFmYKyja2psbGkRG6ujVA4yefqEt30gw95MbVF4O3Xtq61rFF4v73gzt0VJRylTycrUwMTETEcpG2QCTmfklebkxMbWAgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1285,29 +1285,29 @@
               {
                 "id": "npc_auto_14_1773148984696",
                 "name": "벌목장 쉼터",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15dX2Ha-XrXkztUXhzYIFb7qWKOkolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH6xpbGpiameroGhlYmJmaxMbqKJUrWSm97drxekHP264dCq-Xd7yZ26Kko5SpZGVqYGJmpKOUDdKI3eq80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773148984696",
                 "name": "토바레 오두막",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc0_CsIwGIfhq4Tf_BX6T61BvEjJpIsoxUFxEEGoSikdOhR0EaJIuzi06NAzNckdpJsHeJ93jwgc5iJVXSiZgLABx8TEubneWNfUWuas-x5V-Z6CMANHNAdhDR6Glhc4rueS5fijceAKQdj1WtoqmZm0ZapK9P0EwgJ8YPtDh7Dsw_9htF2tBIVQVabjF-s-UrWFKmumn2f9aEC2EIcf",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773148984696",
                 "name": "마리 동굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=VY7NSsNAFIVf5XLWU4haaxzEFwmz0o1YgoLiQgoBuwj9oV2k2EAqSnG6mUWECBXyRHPvvINUoej6fOec7xEpNNg63hZsHRTuoHEWnubheUn-o5bXOfkmY-vOoXABjfQSCjfQSdI5iOOj6FR1Drtx3DsxRuEBGlC4gj6Our1I4XoH_j1I7_v9HXn7E0i-lHULhUTGldgJybr19dAQTwvy9SIsGtlkPCoo5I7rilctycs7fw2hwJMslAW_VbSf4U3O1hHPSv_Z_PeX1Zb2HlJm9FuHMYNv",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773148984696",
                 "name": "만샤 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28503zEiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaF1jczMDQ3MdXUMjY2Nji9hYHaVyJSslJR2lTCUrUwMTU0sdpWyQQrjpeaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1327,22 +1327,22 @@
               {
                 "id": "npc_auto_20_1773148984696",
                 "name": "가비노 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hqcKbqUte905507VCSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjpa18jS0NDYVEfXzMLQyCI2VkepXMlK6c3OPW_7ZryZATIsU8nK1MDE1ExHKRukAd2yvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_21_1773148984696",
                 "name": "남 카이아 나루",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyusNU97MWKKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGRqYGamo2toYGJiYBYbq6NUrmSlpKSjlKlkZWpgYmqqo5QNUohsQV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_22_1773148984696",
                 "name": "루아 나무 둥치",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-vlHW-6l7ze0aPwpmnNmwVzFF4vXvG6u-PN1BYlHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhdI1NDM0sDHV0jAwszC8PYWB2lciUrpdebFryZtkUBZMtckImZSlamBiamJjpK2SBdhFyQV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1362,15 +1362,15 @@
               {
                 "id": "npc_auto_25_1773148984696",
                 "name": "루툼 감시 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9xutlG97saVB4vbPlTdOa1-v3KOkolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH6xobWVhaWujoGhobGRiaxMbqKJUrWSkp6ShlKlmZGpiYGuooZYMUYrcqrzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_26_1773148984696",
                 "name": "루툼족 주둔지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtny5vuuQpvlkx8M3eHwuvFK9527FHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NjK3MDXW0TU0MTWwsIiN1VEqV7JSUtJRylSyMjUwMTXQUcoGKcRhV15pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1383,8 +1383,8 @@
               {
                 "id": "npc_auto_28_1773148984696",
                 "name": "북 카이아 나루",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT87Zrx-sFHW9mLFHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NrQwMjfS0bUwMzUxjo3VUSpXslJ6s3PP274Zb2asUNJRylSyMjUwMbHQUcoGaUCzK680Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -1397,29 +1397,29 @@
               {
                 "id": "npc_auto_0_1773148986733",
                 "name": "전진 기지 보급항",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wztupc143zVDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MbE0tLDQMTYwMDaMjdVRKleyUlLSUcpUsjI1MDc301HKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773148986733",
                 "name": "브렐린 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc2_CoJAHAfwVzm-8y-wyNQjehG5qZZIpKFoiOBAg4aIW0SXwiVdDIrspe7PO0R7L_D57JGCw9ykO56ZbaV-1-beg7ABx9RlypUV06-nrRXTvTRNNwNhDo50AcIaPI4HYy8M_QmNhl4UCUHYgcOWyl0q03S2yJkrHvrTMdOe7DUHYQnue0HgE1Y_4M-fbpNEiMMX",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148986733",
                 "name": "별무덤",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nr53Dc75yi82rLl9Zo9SjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRuiYWlibmFjq6pibGxiaxsTpK5UpWSko6SplKVqYG5ubmOkrZIHVYrMkrzcmJja0FAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148986733",
                 "name": "칼페온 서북부 전진 기지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pweumGW_bFii87ZvxeumWN91zlHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjdU1MLM0tDXWMjUwMY2N1lMqVrJSUdJQylaxMDczNTXSUskGqsNuTV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -1446,43 +1446,43 @@
               {
                 "id": "npc_auto_1_1773148999544",
                 "name": "투구족 주둔지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuu5e942T1V4Pa_hTcscJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoQ0NjYwMTHVNTS3OT2FgdpXIlKyUlHaVMJStTA1MTcx2lbJAqLJbklebkxMbWAgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773148999544",
                 "name": "고대 유적 발굴지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwutVKxTeTp3xpmmNko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0oZmFgbmBjpGphWlsrI5SuZKVkpKOUqaSlamBqYmZjlI2SBG6BXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773148999544",
                 "name": "엘릭 사원",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=node1155,rdate=1794640885534",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05nXTjLdT5yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxtaGJoYm-iYmVmaWcTG6iiVg4zav-BN8xKF18s73sxtUdJRylSyMjUwNTHVUcoGaUG2Kq80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773148999544",
                 "name": "부패의 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtjx5upLW-bVii8Xt7xpmuJko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0obmlhYmJjqmBiYFFbKyOUrmSldKb_QveNC8BGze3RUlHKVPJytTA1MRERykbpAWLjXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773148999544",
                 "name": "쿠샤 마을",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZupLQqvN0x527VDSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjrayMjMwthEx9zE0NwgNlZHqVzJSunN_gVvmpcovF7e8WZui5KOUqaSlamBqYmxjlI2SAu6dXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773148999544",
                 "name": "사르마 기지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet004_XcPa83TFF4PXfPm_0blHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjjUxMTcwNdSxMjUwMYmN1lMqVrJTe7F_wpnmJwuvlHW_mtijpKGUqWZkamJoY6ihlg7RgsTGvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1502,29 +1502,29 @@
               {
                 "id": "npc_auto_9_1773148999544",
                 "name": "슈리 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XTDIXXyzteL-hQ0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio42tDS1MDPWMTIxMTeJjdVRKgcZt3_Bm-YlIOPezG1R0lHKVLIyNTA1NdBRygZpQbcurzQnJ1YHJNzyZmrPm-kTXm3qUXi9Zvfr7iVKOkamBrGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773148999544",
                 "name": "메디아 북부 고원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295PXCBQqvN0x529ygpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1taGZiYG6hY2hkZG5sERuro1SuZKX0Zv-CN81LFF4v73gzt0VJRylTycrUwMTcQkcpG6QH3b680pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773148999544",
                 "name": "돌꼬리 황무지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5sZKxReL1vzenmHko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0oYWJmampjqGhoamJZWysjlK5kpXSm_0L3jQvUXi9vOPN3BYlHaVMJStTAxNzcx2lbJAedPvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773148999544",
                 "name": "메디아 북부 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetMx43XTDIXXy9a8admhpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1taGBsamisY2hoZmJhERuro1SuZKWkpKOUqWRlamBibqqjlA1Shm5FXmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -1544,36 +1544,36 @@
               {
                 "id": "npc_auto_1_1773149002112",
                 "name": "경각의 종",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pweulW15PnqOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1kaWhiZqmja2RqamoRG6ujVK5kpfRmas_b7g2vW3e83jBFSUcpU8nK1MDU3EhHKRukBdmqvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149002112",
                 "name": "폐철광산 입구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-tNC143zXi1Y4OSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSRhaGZmZmOrqGhkbGBeWysjlK5kpXS22aQ6rdTWhReL-94M7dFSUcpU8nK1MDU3FBHKRukD83KvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149002112",
                 "name": "폐철광산 사우닐 지구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerVly9vGNUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0camhiYGRjq6hmbmRhbmsbE6SuVKVkpvpra83tai8Hp5x5u5LUo6SplKVqYGpuYGOkrZIE1wm_JKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149002112",
                 "name": "오마르 용암 동굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt1xpudOxRe9254vXTL28Y1SjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRRiZmpqbmOrqGRpamJrGxOkrlICObQYrfTmlReL28483cFiUdpUwlK1MDE0tjHaVskDYstuaV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149002112",
                 "name": "아분 마을",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet26483UFoU3U1ve7GpR0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio42tjC2MDPR0TU0MTA0MYmN1VEqV7JSejO15fW2FoXXyzvezAUZmKlkZWpgYmGpo5QN0oRuYV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1593,22 +1593,22 @@
               {
                 "id": "npc_auto_8_1773149002112",
                 "name": "고원 삼거리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetva82bGEoXX3StebV6gpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1tZG5oZGyho2tubmpiFBuro1QOMq8ZpPjtlBaF18s73sxtUdJRylSyMjUwNTPTUcoGaUO3Mq80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149002112",
                 "name": "카술라 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dY0xCsJAFAWvsrz6CzHJElzEi4SttBFDsFAsRAiYImgTQdFmJYVoY6GQRsiJsn_vICksrefNmzVSKPC1tKaxj4J3N8GfmovKmgaEBRSGblu680W07xdXpWjrzN6fIxDGUEgnIMyh4tgPAxkMqBdF0ve0Jqyg4Lbd2B1z0Z2bHIQplPSk7BNmnfa3nS6TRFPHD2wywfuKBJ_yHw4DT-vNFw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149002112",
                 "name": "아토 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Xc0xCsIwGIbhq4Rv_oU0NYNBvEjJpItYioPiIEKhQQSXCmq7FDqIgnSw4uqFmuQO0tX9fXi3SKBgn43PUuYuxu9rEFZQGPss90XJuvbl6px1n9TemwkIUygkMxCWUFEkuJQipIHgQRhoTdhAwWd97M-G2cfBVQaEOZTkcjgiLHr2v0zWcawpQvf--qJ0Vcns8eauJ2dakJBc690P",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1621,8 +1621,8 @@
               {
                 "id": "npc_auto_12_1773149002112",
                 "name": "알티노바 입구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejOj503XkrctW5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio42NjE0MzHR0zQ2MzI1iY3WUykFmTe15273hdeuO1xumKOkoZSpZmRqYWJjoKGWDtCBblVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1635,15 +1635,15 @@
               {
                 "id": "npc_auto_14_1773149002112",
                 "name": "아술라 고원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer10y9upcxTetOx4vbPldXeHko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0kYmhoZmRjq6xmbmZaWysjlK5kpXS22aQ4rdTWhReL-94M7dFSUcpU8nK1MDEwkhHKRukDYuteaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149002112",
                 "name": "갈기족 소굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx5uFGxReb1qhpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1tZGBmYGqio2tsYmlpHBuro1QOMqwZpPjtlBaF18s73sxtUdJRylSyMjUwsTDUUcoGaUOxL680Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1663,36 +1663,36 @@
               {
                 "id": "npc_auto_0_1773149004674",
                 "name": "하스라 절벽",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3z-sFPUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0YYWJoYmpjq6hiYWhoYWsbE6SuVKVkpvm0Gq305pUXi9vOPN3BYlHaVMJStTA1MLEx2lbJA-qGUKrxd0vJm75c3yBiWdvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149004674",
                 "name": "툰그라드 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNgzuuFa15v3qKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1oZmJobqmja2luamYRG6ujVK5kpfS2GaT47ZQWhdfLO97MbVHSUcpUsjI1MLUw1lHKBmlDti6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149004674",
                 "name": "메디아 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15_XcPa83TFF4vXLKm7YeJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoI0sLCwszHXNDU0OL2FgdpXKQifsXvGleovB6ecebuS1KOkqZSlamBqYmRjpK2SAtWGzMK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149004674",
                 "name": "병사의 무덤",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO15PWCjjdzt7zpnqOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1obGFuaaKja25ubmQcG6ujVK5kpfS2GaT47ZQWhdfLO97MbVHSUcpUsjI1MLE00lHKBmlDszGvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149004674",
                 "name": "돌부리 해안",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3R8nrZmjczlijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsbGhmYGOqYmVtYxsbqKJUrWSm9mdrztnvD69YdrzdMUdJRylSyMjUwsTTUUcoGaUC2KK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1705,8 +1705,8 @@
               {
                 "id": "npc_auto_6_1773149004674",
                 "name": "알룸바위 계곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNg6psNG15vnqjweu6eN60blHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjjQ0sLcyMdXQNTS1MDU1jY3WUykFmTm1507Xkbd-M10u3vNm5Q0lHKVPJytTAxMJcRykbpA2LrXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1719,8 +1719,8 @@
               {
                 "id": "npc_auto_8_1773149004674",
                 "name": "메디아 해안",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fWUKW-6OpR0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio41MLE1NzXVMDE1MjWJjdZTKQUbtX_CmeYnC6-Udb-a2KOkoZSpZmRqYmpnqKGWDtCBblVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1733,15 +1733,15 @@
               {
                 "id": "npc_auto_10_1773149004674",
                 "name": "울림의 땅",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295vXCOW-mtrxumvF62QYlHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhDI3NTS0MdIwsjy9hYHaVyJSslJR2lTCUrUwMTc0sdpWyQIkwr8kpzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149004674",
                 "name": "소산 주둔지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z9vpaxTeTO1427ZESUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjrayNDcwNhEx9DIwMLcIjZWR6lcyUrpzf4Fb5qXKLxe3vFmbouSjlKmkpWpgYm5mY5SNkgPun15pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -1761,8 +1761,8 @@
               {
                 "id": "npc_auto_0_1773149016980",
                 "name": "샤카투 폐 나루터",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-vJcxRez93zpnmJko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0qYGJkYWRjpGZiaGFQWysjlK5kpXSm-Ylb3ZueduxRklHKVPJytTA1NJcRykbpB7drrzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1775,50 +1775,50 @@
               {
                 "id": "npc_auto_2_1773149016980",
                 "name": "발렌시아 대농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1qxetVK5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyioy0tjQxMDXUMLY2MzUxjY3WUypWslN50zHjd36LwesOc1wt63nTPeTO1RUlHKVPJytTAzMRIRykbpBNuXV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149016980",
                 "name": "에르달 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet00482sHa8XdCjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1tamhhbWOoYGZkaGZnGxuoolStZKb3pmPG6v0Xh9YY5rxf0vOme82Zqi5KOUqaSlamBmYmhjlI2SCeyjXmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149016980",
                 "name": "바윗돌 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8HreTIU30xreLG9Q0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio42MTK0MDTSMTSwMLeIjdVRKleyUlLSUcpUsjIxNTQ00VHKBqlCtyGvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149016980",
                 "name": "알티노바 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15_WyNa83TFHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjja2MDI1MdXRNTQwtTSLjdVRKoeY9bZ7w-vWHRDjMpWsTA1MLcx0lLJBWpCtyivNyYmNrQUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149016980",
                 "name": "알타스 경작지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1521zw5uuJUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0ZaW5oYGpjrGxsYmluaxsTpK5WCzOt7s3PK6v0XhddOWt1PXKukoZSpZmRqYmRjoKGWDtCFbl1eakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149016980",
                 "name": "샤카투 경작지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu15M3OLUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0aZmlqZmpjpGFqYmJpaxsTpK5UpWSm-aQQa97VijpKOUqWRlamBmbKmjlA1SD7ckrzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149016980",
                 "name": "바자르 경작지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet004_WqFW-blijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR5taGBmaWOgYGVqaG8XG6iiVg4xateL1vBlvpvYovN4w5c28Ca-XblHSUcpUsjI1MDO20FHKBmlEtjCvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1831,22 +1831,22 @@
               {
                 "id": "npc_auto_10_1773149016980",
                 "name": "필라 페",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt1xpsFc14v3aKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1iZmRkYKFjbmFoaBQbq6NUrmSlpKSjlKlkZWpgZmCgo5QNUoVsel5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149016980",
                 "name": "쿠니드의 쉼터",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_wevujteT5yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxtbmpgZGuhYmpkZWMbG6iiVK1kpKekoZSpZmRqYWhrqKGWDVCGbnleakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149016980",
                 "name": "와라곤 둥지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1qxetla95MbVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY1M7QwttDRtbS0MDaLjdVRKleyUlLSUcpUsjI1MLU00VHKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1859,43 +1859,43 @@
               {
                 "id": "npc_auto_14_1773149016980",
                 "name": "카드리 폐허",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/00050590",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dY_LSsNgEEZfZfjWPxJqIjWIT-AbhKx0I5ag4GUhQjRBglYMmJAWUqn04iaLqBEs5oky87-DlIJaL-v5OOfMKTzYkHRMPIxkUMn7GAqHsLGhg1hnPWqeShnG1FQ-T4tNKGzDhrcDhX3YjmOaLWPVUu12y7RcV-EENqCwC9syrHVDYW---mnwjjqd-fpgcYx6Mqqh4Mh1LtMuyahuytAlvkmoKVOdVvLo81VCOiq4zHlQk9xPeBZCgbu-7if8kNMnRmYV3-U8LUjfxjqLln-QwRst5UjfpwUFrvpe07y86uyrRi4KDiY6LElfDvm5-7d863jFWqM5OTinXyX_it2zDw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149016980",
                 "name": "타프타르 평야",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=VY-9SsRAFIVf5XLqKVQy_gzii4SptBGXoKBYiDCQFNFdMUWCuxCDsuzabBEhjZAnyr33HSQsLFqfj--c84AEDtIUPM2l6mFwC4dTTQt9m9Pw3cpHQUMXeL05g8E5HJILGFzDxXFk7VEUmf0De2i9N7iHAwwu4eyePTk2uBqpv_bkbjIZyZttkM9lOXbGMq1lPSNZ9kObeeKXkoa20qqTr8DPJWm-4bbm956kWfFPBgOeBV2U_FnTTqNp0DLTNPCqI319kqr_f0GagnZrZBFoK4H3j78",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773149016980",
                 "name": "모래알 바자르",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fX6Ha-XblHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjja1NLcwNtIxNjc1toyN1VEqV7JSer1qxet5M95M7VF4vWHKm3kTIIZmKlmZGpgZGugoZYM0IluYV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773149016980",
                 "name": "바르한 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15z-sdPUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0aZGxoYW5jrGhqYmlrGxOkrlIHNWrXg9b8abqT0KrzdMeTNvwuulW5R0lDKVrEwNzAyNdJSyQRrhtuWV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149016980",
                 "name": "바실리스크 소굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z9t5M5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio40tDY1MzHWMLE2MDGNjdZTKlayUlHSUMpWsTA3MDCx1lLJBquBG55Xm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149016980",
                 "name": "카포티아",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284_XSLW-bGxTeNi15M6NHSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjra1MTUwshQx9jC3MQ8NlZHqRxk4qoVr-fNeDO1R-H1hilv5k14vXSLko5SppKVqYGZobGOUjZIIxZ780pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1908,15 +1908,15 @@
               {
                 "id": "npc_auto_21_1773149016980",
                 "name": "룬 관문 삼거리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet0043X3FiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaBMLM3MLUx1DSzMDC4PYWB2lciUrJSUdpUwlK1MDU0szHaVskDK42XmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_22_1773149016980",
                 "name": "희망나루",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my-umGUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0abGxiZmFjpGlhbGFpaxsTpK5UpWSm-al7zZueVtxxolHaVMJStTAzMDcx2lbJB6uCV5pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -1936,99 +1936,99 @@
               {
                 "id": "npc_auto_0_1773149020055",
                 "name": "티티움 계곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05vXyToXXTTNebWhQeNMx401z5-uehjfzlirpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1taGJsZGOvoGpqaGhqbx8bqKJUrWSkp6ShlKlmZGpgZG-goZYPU4bUwrzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149020055",
                 "name": "크마흐 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5upe5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio81NDI1MDXSMzcxNDCxjY3WUypWslJR0lDKVrEwNzAyMdZSyQcrgZueV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149020055",
                 "name": "발렌시아 서부 고원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my9vmFiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaFMzQ3NLAx1dIyNTg9hYHaVykDmrVryeN-PN1B6F1xumvJk34fXSLUo6SplKVqYGppaWOkrZII1w2_JKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149020055",
                 "name": "얄트 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejOj4-3UOUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0WZmBqYWljrGBmaGZqaxsTpK5SCDmpe82bnlbccaJR2lTCUrUwMzAyMdpWyQergleaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149020055",
                 "name": "키슬리브 암석 지대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284-3UGW8b1yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxubGRuYGugYGpiYmFnExuoolStZKSnpKGUqWZkamFoa6yhlg5QhG59XmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149020055",
                 "name": "노병의 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuuFa5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio00MLYzMzHRMLMyMzWNjdZTKlayUlHSUMpWsTA1MLSx1lLJBquBG55Xm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149020055",
                 "name": "고르고 암석 지대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM95_XcPW-WdSjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxtbGhsYm-oYWxqZm8XG6iiVK1kpKekoZSpZmRqYWljoKGWDVCGbnleakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149020055",
                 "name": "초승달 산맥",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY9BasJQFEW38rjjX0hrtPIpbiT8UTuRSmihpQMRAmYQjAUHCSokJUWqkwxSyKBCVpT3_h5KFKR0fA-Hc6fwocGHSPJa0hAKL9C4s_OVXW-o_a6kWFFbB7wvR1C4h4b_AIUnaM-7dQZ9d6iurl235wyNUXiDBhTG0H1n0LtReOy4v37_dTLpyOfTINFGdg0UPIkz2S9Jdk1bhYb4PaG2Sm1ayyHgRUI2KrnKOG9IPr742JXyMrDbhD8zumikjmRx5LgkiQspQsn_nZD8hy41sg3oLIExs18",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149020055",
                 "name": "초승달 신전",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXSLa82L3jTtURJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrcyMzCwFRH19DSzNTENDZWR6lcyUpJSUcpU8nK1MDMyFJHKRukDs2KvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149020055",
                 "name": "푸지야 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZtNW5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio00sjC3MLXV0zYwtDExjY3WUypWslJR0lDKVrEwNTC3MdZSyQcrgZueV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149020055",
                 "name": "밤부 골짜기",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyZudO5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio82NLM1NzHWMLY0tjE1iY3WUypWslJR0lDKVrEwNzIzNdZSyQcrgZueV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149020055",
                 "name": "아이리스 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt1xuvlHa-XblHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY3NTI0MtQxMTAzNzOLjdVRKleyUlLSUcpUsjI1MDM21lHKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149020055",
                 "name": "가하즈 도적단 소굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY-xSsNQGIVf5efMdyiNTfUivkjIpItYgoLiIEJKgwQbMUOCKSSlUo0OGSLEoZAnuv9_30HaQgfXw8d3znlAAA2uepskULiFxqmdpfatIPPTyiol04VcN2dQOIdGcAGFa2jPcx3nxB0rxxkejYe-r3APDZl9yKazcQOFS-jRwB0cK1xt-UNJcDeZbPmbXSpxIeseCp7MS6kTknVv2sgnfsnItLnNO_kK-TkjGzfcllz1JMtP3kRQ4CS0i4zfSzpoTBvavJA6Jn6NZDXl-TfJU2J-O6n-fZJlSvtRsghp74LvP_4B",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149020055",
                 "name": "라이칼 폭포",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet0043X3EhC5dIuSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSxhamlpaGOobGhqalxbKyOUrmSlZKSjlKmkpWpgamlkY5SNkgZmg15pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2062,15 +2062,15 @@
               {
                 "id": "npc_auto_3_1773149022609",
                 "name": "발렌시아 성터",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15c3cLW_mTVDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0NDA3NzfQMTKyMDaxiI3VUSoHGdYx43V_i8LrDXNeL-h50z3nzdQWJR2lTCUrUwMzUxMdpWyQVmQr80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149022609",
                 "name": "안카도 해안",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyZuuJa-X9yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1samhkYmOoYmxobGRnHxuoolYPMmtrxZueW1_0tCq-btrydulZJRylTycrUwMzETEcpG6QN2bq80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2083,22 +2083,22 @@
               {
                 "id": "npc_auto_6_1773149022609",
                 "name": "라크샨 천문대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15W3jmtfzepR0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyioy1NLIyMLHSMTI0NjCxjY3WUysFmdbzZueV1f4vC66Ytb6euVdJRylSyMjUwMzLRUcoGaUO2Lq80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149022609",
                 "name": "안카도 내항",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-umGW-nzlDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrY0N7YwMtAxNra0NDCIjdVRKgeZNbXjzc4tr_tbFF43bXk7da2SjlKmkpWpgZmRuY5SNkgbsnV5pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149022609",
                 "name": "발렌시아 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1qxdupM143zVDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0NLEwNjPQMbI0NDI1i43VUSpXslJS0lHKVLIyNTAzMtVRygapQzY_rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2111,78 +2111,78 @@
               {
                 "id": "npc_auto_10_1773149022609",
                 "name": "아크만",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15W3bgjdNa5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyioy0MjY1NLHV0DQ0NjEyMYmN1lMqVrJSUdJQylaxMDcyMzHSUskHqkM3PK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149022609",
                 "name": "순례자의 성소 - 금식",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g4_X6HQpvmxtez92jpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1taWJuZGmhY2hmYGZiGBuro1SuZKWkpKOUqWRlamBmZKSjlA1Shm5FXmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149022609",
                 "name": "순례자의 성소 - 순결",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295M3cLW-mdijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1uaGxoZGugYW5jHxuoolStZKSnpKGUqWZkamBkZ6yhlg9Qgm51XmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149022609",
                 "name": "순례자의 성소 - 겸손",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8HrZmreNa5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GoLSNpOSUcpWclKKS9FSUepQMkqOtrC0tjA0FxH18zQ1MAiNlZHqVzJSklJRylTycrUwMzIUEcpG6QM2fi80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149022609",
                 "name": "순교자의 안식처",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1R-Ht1Bmv1-94PXmOko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0mYWRobm5jqGBsbmBRWysjlK5kpWSko5SppKVqYGZgYmOUjZIGboVeaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149022609",
                 "name": "사막 나가 성전",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc49CsIwGAbgq4R3_gZrTWyCeJGQSRexFAfFQQTRSRCsYLFT6eIP0iHFnqpJ7yAewAs8PBskUPD7yj2P3blq64b5MvPWus8FhCUURt0h7W45a2vry5S1zc49qjEIEygkUxAWUFrzUEbDkCIpuTCk-YCHok8Bl0IExhDWUHDvlytyn52Ys1dfpO7egDCD4j0RcML8B_3dJKs4Nmb7BQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773149022609",
                 "name": "순례자의 성소 - 성실",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05s3cLa-Xd7xeukVJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrCyMjcwlRH19DAxNwoNlZHqVzJSklJRylTycrUwMzQXEcpG6QMzYa80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773149022609",
                 "name": "순례자의 성소 - 분배",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05vXyjjdT9yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1tYGhkaW-qYGViamsTG6iiVK1kpKekoZSpZmRqYGVrqKGWDVCGbnleakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149022609",
                 "name": "순례자의 성소 - 절제",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy4_X6HW92blHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY3MTaxMNYxNDExsTSJjdVRKleyUlLSUcpUsjI1MDO00FHKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149022609",
                 "name": "순례자의 성소 - 순종",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM95_WyNW-m7lF4vX6Pko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0haGpsYmRjpG5hYGZcWysjlK5kpWSko5SppKVqYGZkYGOUjZIGboVeaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773149022609",
                 "name": "이벨랍 오아시스",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05vXKKUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0ebGJoamljqGluamRuaxsTpK5UpWSko6SplKVqYGZoZmOkrZIGVws_NKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2195,15 +2195,15 @@
               {
                 "id": "npc_auto_0_1773149024657",
                 "name": "하코번 섬",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPW82Zqi8LrDTPetPUo6SiVKFkp2bxtnvB2-gyFVxs3vFkwQeHVlobXy9bYKekoJStZKeWlKOkoFShZRUcbGpkaGxsY6JiamBqYGsbG6iiVK1kpKekoZSpZmRqYmRvrKGWD1KHbkVeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149024657",
                 "name": "도나 바위산",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT86Zryev1e5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyiow0NzUwNzQ10zExMDWNjdZTKlayUlHSUMpWsTA3MzI10lLJBqpBNzyvNyYmNrQUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2216,22 +2216,22 @@
               {
                 "id": "npc_auto_3_1773149024657",
                 "name": "이베로 절벽",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu24M20BiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaEtTQ3MTYx0TE3NDY6PYWB2lciUrJSUdpUwlK1MDMzNzHaVskDK42XmlOTmxsbUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149024657",
                 "name": "상아 황무지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y-vNe14v26Cko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1oYGRmaGKgY2JpZGJgGBuro1SuZKWkpKOUqWRlamBmZqajlA1Sh2x-XmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149024657",
                 "name": "루드 유황 작업장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05W1zg5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tKGBhbGxoYGOiYGpgaFlbKyOUrmSlZKSjlKmkpWpgZmZqY5SNkgd3PC80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2244,29 +2244,29 @@
               {
                 "id": "npc_auto_7_1773149024657",
                 "name": "가비냐 해안 절벽",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t4fWyNW9mLFHSUSpRslKyeds84e30GQqvNm54s2CCwqstIGk7JR2lZCUrpbwUJR2lAiWr6GhDQwsLUyMDHVMjcwMjs9hYHaVyJSslJR2lTCUrUwMzMxMdpWyQOmTz80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149024657",
                 "name": "가비냐 대분화구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15_WqFa-XrVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0sDS2tDDQMbGwMDc2iY3VUSpXslJS0lHKVLIyNTAzM9ZRygapQzY_rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149024657",
                 "name": "가비냐 화산 지대",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my9uONa_nNSjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsampkZmRromBibWBobxsbqKJUrWSkp6ShlKlmZGpiZG-ooZYPUIZufV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149024657",
                 "name": "북부 모래 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y9uOLUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0YZGZiZmxgY6RhamRoZGsbE6SuVKVkpKOkqZSlamBmZmRjpK2SB1cMPzSnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2279,15 +2279,15 @@
               {
                 "id": "npc_auto_12_1773149024657",
                 "name": "칸투사 사막",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8Lppxtu2BW-WdSjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsamBmYGhvo6Boampsbm8bG6iiVK1kpvV6z5c3cLW_2L1HSUcpUsjI1MDMz0FHKBulAsyyvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149024657",
                 "name": "칸투사 중부",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetMx4_XcPW_m7lHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0MjI0MjbQMTe0NDeNjdVRKleyUlLSUcpUsjI1MDO11FHKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2307,8 +2307,8 @@
               {
                 "id": "npc_auto_16_1773149024657",
                 "name": "아레하 야자숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wztvZLUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0YZGxqYGlgY6hpZmRhZGsbE6SuVKVkpvpra8XtDxduqMN_MmKLxe3vFmLsjYTCUrUwMzUzMdpWyQVrh9eaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2328,8 +2328,8 @@
               {
                 "id": "npc_auto_0_1773149034378",
                 "name": "카두일 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fWyNW-mz3g9d4-SjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSusYGlpZGljq6xuamxuXlsrI5SuZKV0pvlDW9nzHkzd4bCq80LXq9aqaSjlKlkZWpgbmCoo5QN0ohmZ15pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2342,8 +2342,8 @@
               {
                 "id": "npc_auto_2_1773149034378",
                 "name": "카마실비아 진입로",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu_4W1Pj5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tK6RqaG5oZGOrrGBuamhRWysjlK5kpXS600L3kzbovB6ecebuS1KOkqZSlamBuYGBjpK2SBdcKvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2356,43 +2356,43 @@
               {
                 "id": "npc_auto_4_1773149034378",
                 "name": "발타라 - 수련의 제단",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc2xCoJAHMfxVzl-8184usQ8oheRm2qJRBqKhggEG0SChIYcFJyywcGowaEn8u7eIdxav_Dhe0QECd3F9trqWwnCDhJzm-T2XrDh1Zk6Z8Mn1o92AcISEtEKhC1kEDjCm_KZS47gvhATpQgHSNis1_XFZj3TTWqqMwhrSJd73CdsRvg_jPZhqGhMpU1iXX2ZSQtdP01VMP3uTZOCPM6VOv0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149034378",
                 "name": "발타라 산맥",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1qxeuFC962LXg9ZYqSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSusbGpqYmRjq6xoYGBqWFsrI5SOcjATQveTNui8Hp5x5u5LUo6SplKVqYG5gYWOkrZIF1oFuaV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149034378",
                 "name": "빕 포레타 산장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu_5vWCjrfNDUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0brGhmYG5kY6usaGRsaGFrGxOkrlSlZKrzcteDNti8Lr5R1v5rYo6ShlKlmZGpgbGugoZYN0IduWV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149034378",
                 "name": "홀로 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuz4fXCOUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bomJoamZpY6usamhpZGRrGxOkrlSlZKSjpKmUpWpgbmhkY6StkghXDT80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149034378",
                 "name": "미루목 유적지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc2xCoJAGAfwVzn-8yeIaZ5H9CJyUy2RSEPREIHQ2HJL5GBRGFERVOTQ4BP5ne8Qbe0_-C2QQoHfFe9qPhYgTKHQa1em3eaieT3twYimyvh874MwgEI6BGECFceO7_lRNyCn43lShloT5lAAYQQVuKEbEsY_-B-ksyTRFIMfHy4vfLsKW9Z2Xdi9ETY_tZsMJKNI6-UX",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149034378",
                 "name": "만샤움 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=jY_BSgJRGIVf5eesr6ANZl6iF5FZ1SYSKShaRDDkXQw5wSwcGmmUG5pSzGIyNwM-0fz_fYfQQAxatD6c73znDj1ocGl4aWQSQ-EaGseuH7vnlKrPQmxM1SrgeX4ChVNo9M6gcAnd6dS8o2broK1q3qHXbjR8X-EWGrIIXJrJOKXqy_LHOxTOoZv1Vr2pcLEp7g_2brrdTfNqG0iYynQNhY4MMplHJNN1VRif-GlIVZG4ZCWLgB-H5MKci4zHa5LJG5cGChwFbjTk14x2GF5E0p_JS0ASLrdK-5dkEtNORUYB_RDgq18m1rgw90kGMy6NJGbDkczKQ0GaxCZsSwnTfwr8uefffwM",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2405,8 +2405,8 @@
               {
                 "id": "npc_auto_11_1773149034378",
                 "name": "나반 초원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=jY_BSsNAEIZfZZjzFlKTICzii4Q96UUsQUHxIEKoOQRbIYeEbjEtK9UWJYeIuQTyRJnZd5AYKIoXrwPf9_1ziyFK5EVGzwUKvEKJR_Y-tQsN3UfFJoWujmhbHqPAE5QYnqLAC5RBMPLGY9d3xMhzXd85UErgTa_aRVYXvNLQfRp6f0OBZyh959DxBJ734L4WXk8mPXY5XBPNmxYFBjwreDsH3rRdFSugxwy6Krd5zbuIHjKwSUlVQasWeP1KTYwCaR7ZZW-FvYammioNXCf8lH7v-fkPr9NhBi8jGGhU4tcKE9ukVMCzF2pizuPewYXhaQUS2ORkGk70P-N_Y-ruCw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2426,8 +2426,8 @@
               {
                 "id": "npc_auto_14_1773149034378",
                 "name": "아타니스 못",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc2xCoJAGAfwV5H__AmXR3ke0YvITbVEIg1FQwSBBkGLQVljQyiFQ4FDvpL3-Q7R1v6D3xoxNOzjxHltiwqEBTSGXZJ1l6vTvl98y5y23tqiGoEwhkY8AWEOHYaup6QX-OTKgVSqZwxhBQ0QptB94QuPMPvB_yBeRpGhENzUttzz4W6blM-pY587zj9cHkGBEMZsvg",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2447,8 +2447,8 @@
               {
                 "id": "npc_auto_1_1773149036428",
                 "name": "잿빛 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1wZvONa-XbVDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NTAzNTDS0TU0NTQyMY2N1VEqV7JSUtJRylSyMjUwNzLSUcoGKUS2IK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2461,22 +2461,22 @@
               {
                 "id": "npc_auto_3_1773149036428",
                 "name": "흰가지나무 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuvJc14vXPB68hwlHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhdE0tzCyMTHV1jMxNzQ9PYWB2lciUrpTdzt7zeueLNrClvFkxVeN295PXcvW-WT1TSUcpUsjI1MDc00VHKBmlHszmvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149036428",
                 "name": "폴리숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45fXcPa_nr3nTtUTh9aaWNy3rlXSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjdU1Nzc2NzHV0TYwMLY0sY2N1lMqVrJRebd8BMrdphpKOUqaSlamBuaGZjlI2SAd2O_NKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149036428",
                 "name": "고리나무 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc9NSsNwEAXwqwxv_a8YbVoJ4gm8QchKN2IJCn4sRIhNFkErBEwwhaRESuMmi9hmU8iJMpM7SCiUUrqex_u9eYENA7KuOC_4K4HCAwyct27QfsfU_JWSBdRUDufFBRSuYMC-hsIdDNPs6f1TbaCr3ok21I6HlqXwDANQuIHR1_UzTeG2C-4C9uNo1CXvNwc_lnkNBVM-EsknJPO6KT2L-DOkpozaqJJfh99Dav2Cy4TTmmS24LUHBZ447TTkn4S2Nc0q66BxzEVF4i8l3ftCZgFt18jUoU0JLLUzRsYFu4vWK0myiFfVYevy6UgfkKSVuG-0Dx9GrNd_",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2510,22 +2510,22 @@
               {
                 "id": "npc_auto_0_1773149038989",
                 "name": "카마실비아 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-vlHW-6l7ze2fJmaovCm5aNCm-mtr7asUHhzYKprxfsVNJRKlGyUrJ52zzh7fQZCq82bnizYILCqy0Nr5etsVPSUUpWslLKS1HSUSpQsoqO1jU1MbewMNTRNTUzMzQxiY3VUSpXslJS0lHKVLIyMTc0MdVRygYpJMbivNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149038989",
                 "name": "아케르 남부 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO15vWyNa93tijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-uaGphZGhrq6JpYGhmYm8TG6iiVK1kpvdq-4_XcPa-bZijpKGUqWZkamBuZ6Chlg3Qg25RXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149038989",
                 "name": "아케르 서부 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=lZHNSsNQEEZfZZj1rdRKfwziE_gGJSvdiKUo-LMQ4ZreRbAVKiSYSiKRNq2LLCJehEh8oczcd5BUKBYK4nr4zjkw19hHC8kJKFeUaBR4jhbumcHYPAZQvmUcj6HUkubpPgo8RAv7RyjwFK1ut9aqN9qdpqg1drdb9bZtC7xCCznSlL_yk8exDzScUfTFiwcUeIxWs95u7Ag8qea_tf2LXq_any0P7AY8LVBgl4chz0fA06LMlA1070GZ-cbXvJB054FxU8pCigrg54RyhQJpJM3Eo5cQVhj2FReSEg2sQvqQwJ-x8RRHAfBCmjAotYRVDU8k_EDQFmsxsTJuagMPZ5SrCloBwpidDCzg2Kc4Zzf4d8OfZnZSGiRGZUvJu95sOLjcanaAI82DW1h7AjsZzYvNHvvmGw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2545,8 +2545,8 @@
               {
                 "id": "npc_auto_5_1773149038989",
                 "name": "크로그달로의 자취",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vXCOa-273jdDWK8mTtD4c28CW-2r1DSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NTc1MjDU0TUxMLMwNomN1VEqV7JSejN3y-udK97MmvJmwVSF191LXs_d-2b5RCUdpUwlK1MDc0NzHaVskHZ8zsgrzcmJja0FAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2559,8 +2559,8 @@
               {
                 "id": "npc_auto_7_1773149038989",
                 "name": "카마실비아 남부",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-uW7Uo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqmRgaGFsY6uiaWlkbmlrGxOkrlSlZKr7bvAJnWNENJRylTycrUwNzQUkcpG6QDbk1eaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2615,22 +2615,22 @@
               {
                 "id": "npc_auto_0_1773149046683",
                 "name": "잊혀진 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej1lypvpE143zVDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0MjExMdXRNTIztjA2jo3VUSpXslJS0lHKVLIyNTA3MdFRygapQzY_rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149046683",
                 "name": "히무트 벌목장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzj8LrTQteL93yesJaJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoQ0MjMwtDHV0jA3MzC_PYWB2lciUrJSUdpUwlK1MDc2MLHaVskDp0O_JKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149046683",
                 "name": "도르만 벌목장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nrpltfLe5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3WNTUxNLXR0jYzMLUxNYmN1lMqVrJSUdJQylaxMDcxNTHWUskHqkM3PK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2643,64 +2643,64 @@
               {
                 "id": "npc_auto_0_1773149048218",
                 "name": "마라크 농장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284_XcPW8b1yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsZ6egaWxqbG1jGxuoolYMMmjzn9aYlbxvXvF4MMitTycrUwNzEWEcpG6Qe2Z680pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149048218",
                 "name": "붉은늑대 부락",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu94W3bgjf7FyjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR5tZWJgZ6egam5hYGljGxuoolStZKSnpKGUqWZkamBtZ6Chlg5QhG59XmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149048218",
                 "name": "트쉬라 폐허",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g482MFUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0YYGJqYmpjq6RuYmloamsbE6SuVKVkpKOkqZSlamBuYmBjpK2SB1cMPzSnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149048218",
                 "name": "게르비슈 산맥",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer18wut5DUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0YbGppZmOrpGFuYWxuaxsTpK5UpWSko6SplKVqYG5iZmOkrZIGVws_NKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149048218",
                 "name": "기원의 샘",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO_4_XCOUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqG5iZGxuY6usYGxiZGlrGxOkrlSlZKSjpKmUpWpgbmJuY6StkghXDT80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149048218",
                 "name": "가야크 제단",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1z9u5E942rlHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NDI3N7bQ0TUxMTU3sYiN1VEqV7JSej15zutNS942rnm9GGRgppKVqYG5sbmOUjZIE7JleaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149048218",
                 "name": "바람깃 봉우리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtjx-tNC14v26Cko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rYWFkaK6ja2xsYGZoGBuro1SuZKX0evKc15uWvG1c83rxGiUdpUwlK1MDcxMjHaVskB5ku_JKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149048218",
                 "name": "밤 까마귀 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28483cLa_n7lHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjja0NLGw0NE1NjEwNLOIjdVRKleyUlLSUcpUsjI1MDc21VHKBilDNj6vNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149048218",
                 "name": "새벽 안개 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT87a54fXCOUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0boWJkbGxjq6xmaGFkYGsbE6SuVKVkqvJ895vWnJ28Y1rxevUdJRylSyMjUwNzbRUcoG6UG2K680Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2713,8 +2713,8 @@
               {
                 "id": "npc_auto_10_1773149048218",
                 "name": "가모스의 둥지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t49WOHW-nzlF4s2DO6-4VSjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRuoaGlmaGOrrGRkaWlhaxsTpK5SAzJ895vWnJ28Y1rxevUdJRylSyMjUwN7LUUcoG6cFiZV5pTk5sbC0A",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2734,8 +2734,8 @@
               {
                 "id": "npc_auto_13_1773149048218",
                 "name": "드벤크룬",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc07CsJAGEXhrQy3_oUYnAQGcSNhKm3EECwUCxEUU9kkomACKoLBaor4Ahs3NI89iFYu4DtnigQCJkvtqnJpDcIIAm23zN2uYPpa21PO9GNuLqoDQhcCSQ-EIUQUNYJWyDk1Wn6T-6GUhMk3ttmbW-UWypwVCH0I7oV-QBh8zf8rGcexpOgnLkrXqT0UTN-fJiuZvr3tcc2MerlyC-KelLMP",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2748,29 +2748,29 @@
               {
                 "id": "npc_auto_0_1773149049770",
                 "name": "마르차 전초 기지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-vuJa-XblHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NDc2MrTQ0TUxMTcxNouN1VEqV7JSUtJRylSyMjUwNzbTUcoGKUS2IK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149049770",
                 "name": "칼크 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1423jGoU3c7e8WdbxZn6Hko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rqGlpamZhY6uibGFqYFRbKyOUrmSlZKSjlKmkpWpgbmxoY5SNkghFnvySnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149049770",
                 "name": "아쿰 바위산",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc0xCsIwGAbQq4Rv_gtJQ1CCeJGQSRexBAfFQQTBDh07CNaC0EGFgkOFDj1TmtxB3NwfvAMcNPzQhfoyPnsQttCYxXMZrxXzny40JfP9aXy95yAsoOGWIGygjUlSwZUUlMgp50JZS9hDA4QVtOITmRLWP_gfuF2WWTKIt9YPBQt1G-4VC00e8gdIcG7t8Qs",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149049770",
                 "name": "아히브 분쟁 지역",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPa8HrZmtdNMxTeTG15M33C66VblHSUSpSslGzeNk94O32GwquNG94smKDwagtIoZ2SjlKykpVSXoqSjlKBklV0tK6RiZmBkaWOromBsaWZeWysjlK5kpWSko5SppKVqYG5sYGOUjZIIXar8kpzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2790,15 +2790,15 @@
               {
                 "id": "npc_auto_0_1773149057472",
                 "name": "오딜리타 성",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyespc14vW_O2uUHhTctGhTdTW1_t2KDwZsHU1wt2KukolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH6xpZWhpYmOnompkYm1saxcbqKJUrWSkp6ShlKlmZmBuamOkoZYMUErQ1rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149057472",
                 "name": "라 오델",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13j8KbGUte9-5Q0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio7WNTYwtTA31tE1M7AwNzKNjdVRKleyUlLSUcpUsjI1MDez1FHKBilEsSGvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2811,8 +2811,8 @@
               {
                 "id": "npc_auto_3_1773149057472",
                 "name": "낙시온",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pweulW952b3gzd4bCm2kT33TMUNJRKlGyUrJ52zzh7fQZCq82bnizYILCqy0Nr5etsVPSUUpWslLKS1HSUSpQsoqO1jUyMzExNdTRNbUwNzM1io3VUSpXslJS0lHKVLIyNTA3M9JRygYpxG5VXmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2825,36 +2825,36 @@
               {
                 "id": "npc_auto_5_1773149057472",
                 "name": "생각이 잠든 묘",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh4U33nNdNM16v2aLwZvqaN90L3jQ3KukolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH6xoZG5ubW-romhoZWJoaxsbqKJUrWSkp6ShlKlmZGpibGesoZYMU4rQtrzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149057472",
                 "name": "올룬의 계곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15e3MToXXm1vezJ2h8GbGmteL1yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-sampuZmFrq6JoaGZmYWcbG6iiVgwyeseT15Dmv5-590z3nzdQWJR2lTCUrUwNzM1MdpWyQPhxW55Xm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149057472",
                 "name": "델리모르 농원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer10y-udLa9bdiq87pzxZupMJR2lEiUrJZu3zRPeTp-h8GrjhjcLJii82tLwetkaOyUdpWQlK6W8FCUdpQIlq-hoXUMLIwszEx1dUwsDQ2Oj2FgdpXIlK6U3M5a8njzn9dy9b7rnvJnaoqSjlKlkZWpgbmGgo5QN0ofF2rzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149057472",
                 "name": "살라나르 못",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet00421zx-tla95M3aOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rZGBuYWCko2tqbmBqaRobq6NUrmSl9GbGkteT57yeu_dN95w3U1uUdJQylaxMDczNzHWUskH60KzMK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149057472",
                 "name": "칼날 협로",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtjz9vuDUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqGlkamFgY6umaGBgbmlrGxOkrlSlZKb2YseT15zuu5e990z3kztUVJRylTycrUwNzcWEcpG6QPblleaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2867,8 +2867,8 @@
               {
                 "id": "npc_auto_11_1773149057472",
                 "name": "지워진 산",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284-3sltdNM5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UNTQ1NzS11dE1NDC3MTGNjdZTKlayU3sxY8nrynNdz977pnvNmaouSjlKmkpWpgbm5kY5SNkgfsn15pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -2881,15 +2881,15 @@
               {
                 "id": "npc_auto_13_1773149057472",
                 "name": "툰크타",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-ulW95273jb3PK2cc3b5gYlHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhdYwNTE3MjHV1TC1NDC4PYWB2lciUrJSUdpUwlK1MDczNDHaVskEKsNuWV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149057472",
                 "name": "가시나무 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjydu-OW-6l7yeu0dJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrXyNLU0NRIR9fUwNjQzCI2VkepXMlKSUlHKVPJytTA3MxCRykbpBDNjrzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2902,43 +2902,43 @@
               {
                 "id": "npc_auto_0_1773149059573",
                 "name": "오딜리타 성 진입로",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15_WyNa8Xr3jdNENJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX2MDY2MhIR9fMyMTS3DQ2VkepXMlKSUlHKVPJytTA3NxQRykbpBDNjrzSnJzY2FoA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149059573",
                 "name": "깊은 밤의 항구",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15z-u5exTeTG15vXTL26YVSjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRusaGlsampjq6ZgaWhuZmsbE6SuVKVkpKOkqZSlamBubmBjpK2SCFWOzJK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149059573",
                 "name": "탈리바르의 끈",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274U33nDdTWxRer294vXTL6-4lSjpKJUpWSjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dko6SslKVkp5KUo6SgVKVtHRusamFiYGFjq6pqbmZoZmsbE6SuVKVkpKOkqZSlamBubmljpK2SCF2K3KK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149059573",
                 "name": "바히트 성소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNryuumOa-bZijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-saGVhampjr6JpYGBqaGsbG6iiVK1kpKekoZSpZmRqYm5noKGWDFCJbkFeakxMbWwsA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149059573",
                 "name": "구분짓는 산",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetuxQeH1pgWvl255PWGtko5SiZKVks3b5glvp89QeLVxw5sFExRebWl4vWyNnZKOUrKSlVJeipKOUoGSVXS0rpGhsaWhhY6uiamFqZF5bKyOUrmSlZKSjlKmkpWpgbm5hY5SNkghuiV5pTk5sbG1AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149059573",
                 "name": "살룬의 경계",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuv4_XiFW-n7HnTtURJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX2NDUxNxSR9fEwszQxDQ2VkepXMlK6c3yhrcz5ryZO0Ph1eYFr1etVNJRylSyMjUwNzPQUcoGaUSzM680Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2958,29 +2958,29 @@
               {
                 "id": "npc_auto_0_1773149072390",
                 "name": "발락스 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g483cLa-bZii83jDn9dy9b7qWKOkolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVHW5gaGhrp6JqYGJoaWcbG6iiVK1kpKekoZSpZmRqYW5rqKGWDlGG3KK80Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149072390",
                 "name": "폐쇄된 무역 관문",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=TY7NSsNAFIVf5XLWVwk1NnYoPoFvEGalG7EEBX8WUkhpoQUFZyF0CqlEBHERIdKUuqg-UObOO0gbKC4P55yP7x4JFOTHukXlH0owrqHQ9UPjp5bqr1JyQ3WVuvfiGIxTKCRnYFxCxXGr3QpD3gujo-igozXjDgpgnEMdBlEnYFxsZv_xyU2vt1leNcXEytsajFgm1uVLknxUL5aamlj_rmVuyZWZvBhZfYDhHlM_e3avGe2-J7f77YBkXslwQP7JyHjkTEauqGT6uXUvvmmnILOUGgi07v8B",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149072390",
                 "name": "묵도의 소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Tc5BSsNAGAXgq_y89VRiNY0dxBN4gzAr3YglKGhdiJDSUkqpGFAwhbREWsTFLKo2dFM8UP5_7lBCoLh8PD7ee0QEDZlbGS_d8xYKd9A4df3EvadUfq8kT6hcx_xpz6BwAY3oEgo30GF4GARHnmoc-22_2TJG4QEa_Jrxz9L1LC8sFK6gfS84aStcV-T_VHTf6VTqti5GqSyqA6GMUs4LknxQ_haG6lj-bWWWEq8ymSey-YICT2I3feOPjPb2vHvQ8khma-n3iG3BL4NKyXBC-2GZxlRTGPO0Aw",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149072390",
                 "name": "마지막 순례길",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXyGUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqmhhaWpjq6pkYGJqYWsbE6SuVKVkpKOkqZSlamBuYWhjpK2SB1cMPzSnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -2993,22 +2993,22 @@
               {
                 "id": "npc_auto_0_1773149074457",
                 "name": "에레테아의 허리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wzuvuJW9mNijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsaGxmamuvoGlsYGZobx8bqKJUrWSm9mT7hzdw9Cq-Xd7yZ26KgpKOUqWRlamBuYa6jlA3ShWxbXmlOTmxsLQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149074457",
                 "name": "바람 놀의 둥지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu24PXyDiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaEMzSwMTMx1dYxMDU1PD2FgdpXIlK6U30ye8mbtH4fXyjjdzWxSUdJQylaxMDcwtzXSUskG64FbllebkxMbWAgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149074457",
                 "name": "샤르보노 별장",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO85PXSLa83b3ndukNJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrC0NjAREfX2NzUwNQ8NlZHqVzJSklJRylTycrUwNzCSEcpG6QMzYa80pyc2NhaAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3049,22 +3049,22 @@
               {
                 "id": "npc_auto_8_1773149074457",
                 "name": "즈비에르 구릉지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh5c3CDa-XrXm1fYeSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLShkZGppaWOromxkZmBaWysjlK5kpXSm-kT3szdo_B6ecebuS0KSjpKmUpWpgbmluY6StkgXWgW5pXm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149074457",
                 "name": "높은 고개 경비 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuv803XEiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaENjU3NLUx1dEwsDM1PD2FgdpXIlK6U30ye8mbtH4fXyjjdzWxSUdJQylaxMDcwtjXWUskG64FbllebkxMbWAgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149074457",
                 "name": "눈보라 초소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh5fXmPa8nz1HSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjYyMDAxNtLRNTEyMLA0i43VUSpXslJ6M33Cm7l7FF4v73gzt0VBSUcpU8nK1MDcwkxHKRukC9m2vNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3077,8 +3077,8 @@
               {
                 "id": "npc_auto_12_1773149074457",
                 "name": "아위나의 꼬리",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY27agJRFEV_5bDrYxgHzUwuwS_wD4ZbJU1Qhgh5FCEwPoopLCwSvAYFRaMWU5hkBAu_6N4z_yAqhJB6r73WC2IouGkqZuFWqfvMwXiAwnXRHRRDQ_ZrI9MB2Txxy6wGxg0U4lsw7qGiqByE1SDkkn9VKXu-1oxnKIBxB1X1gjBkNI7cv0T82Gwe4dZpk9TIfA9GZH-2xbCvo_rTxaWnyX6v5WMnnQ2JacsqAcP1k2L05mZj-n2dYJJJLt02yXtPxj3XMTIxZPeZW2b0ty2jhM4OaP16AA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -3112,29 +3112,29 @@
               {
                 "id": "npc_auto_3_1773149075997",
                 "name": "토리의 숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNrw6vtOxQM387YoaSjVKJkpWTztnnC2-kzFF5t3PBmwQSFV1saXi9bY6eko5SsZKWUl6Kko1SgZBUdbWhoYG5ipKNrYmlubGYcG6ujVK5kpaSko5SpZGVqYG5ppKOUDVKHakNeaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149075997",
                 "name": "셰레칸 폐철광산 (므로웨크의 미궁)",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=TY1BSsNQFEW38rjjp7Q1TfEjXYE7CH-kk2IICq0OREhbhA4CRrA0KRUigjroINYIFVzR_-_voaTF4viec-4tIijINLHlk31ZgNGHwokbp26WkfkspUjJVLF9W3bBOINCdA7GJVQQeB3_qMUH7abveZ7WjBsogNGDajc6x03GRY39z0eDMKzJq90wyeT1F4zAfH27WaKD0-tDv6HJrD5kvpZRSZIN5T0Gwyaxy-sI7a0tTPJcyXhIcl_aYiI_a3IPqawKUz1u_b9vyWPaNaD13QY",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149075997",
                 "name": "끝없는 겨울의 산",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=TY5NasJQFEa3cvnGt0Xhac1DuoLuILxRO5FKaKHVgRQSAyLiQEFJUgwoldaBA-sPdOCK8m72UFQUx985h68FDxqy79rZRHpzMN6gUc3DQR7FlP2uZDqgbOvb7-U9GI_Q8J7AeIF23aJTUmXFN8pRquIYw2hCA4wadKlw5yjG84G77nvv9fqBfD0N3Vi-9mC42WaXR33jPjRuywVD2Xohn3_SXpHEgfz4YNi-nycjO5vQxTrCJOlWwoBskErUsb3RWU5jOgbmQxkndPkgiU-nFoz5-Ac",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149075997",
                 "name": "브론테의 벼락",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWp5_XSLa_X73jdNENJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrQ1NzAyFRH18TU2NzYPDZWR6lcyUrpzfQJb-buUXi9vOPN3BYFJR2lTCUrUwNzCxMdpWyQLjQL80pzcmJjawE",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3224,8 +3224,8 @@
               {
                 "id": "npc_auto_9_1773149086746",
                 "name": "홍림채",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO04XX3GiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaF1DQwNjUwMDHUNDC0sDY4PYWB2lciUrpdfda15v6lF4vbzjzdwWJR2lTCUrE3NjE0MdpWyQNrhdeaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3252,15 +3252,15 @@
               {
                 "id": "npc_auto_13_1773149086746",
                 "name": "금돼지굴",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8mZqy5vlDUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqGhiamZiYGOoaGpoaGRgaxsTpK5UpWSko6SplKVibmxoYWOkrZIJXINuSV5uTExtYCAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149086746",
                 "name": "도깨비숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my-veJa92rni9s0VJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX0MjQ2NzEQMfQyNTMxNggNlZHqRxkYvea15t6FF4v73gzF2RkppKVibmxoaGOUjZIG5qNeaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3294,8 +3294,8 @@
               {
                 "id": "npc_auto_19_1773149086746",
                 "name": "십리대숲",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO94G3znDctC5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UNjSzNLMwMdAwNzUzNDQxiY3WUypWslF43rXjbv0bh9ZotrycvUXi9vOPN3BYlHaVMJSsTcyMLSx2lbJBuZFvzSnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3476,8 +3476,8 @@
               {
                 "id": "npc_auto_22_1773149089820",
                 "name": "태학",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet079fXyHiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaF1DY0sDcwMDHUMjA2NLS4PYWB2lciUrpVebF7yeOEHh9fKON3NblHSUMpWsTMzNDCx1lLJB2uB25ZXm5MTG1gIA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3525,22 +3525,22 @@
               {
                 "id": "npc_auto_0_1773149100622",
                 "name": "죽은 자들의 도시",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fWOHoU3U3veLG94s6xDSUepRMlKyeZt84S302covNq44c2CCQqvtjS8XrbGTklHKVnJSikvRUlHqUDJKjrayMLE0sBAR9fIwsTYwCA2VkepXMlK6fWaLW-Wdbza0PB66RYlHaVMJSsTcxMTAx2lbJAeLFbmlebkxMbWAgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149100622",
                 "name": "아테슈사라",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuulW97s3PN67h4lHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GhjYwsDE2MdXSMjYxMzw9hYHaVyJSulN1Nb3nQteds3A2zqDiUdpUwlKxNzE1MDHaVskDY0G_NKc3JiY2sB",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149100622",
                 "name": "세제크 용병 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2j5_XiFa9bepR0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio41NjQyNjHV0jUwtzM1MY2N1lMpBhq3Z8mZZx6sNDa-XblHSUcpUsjIxNzE21VHKBulBtiuvNCcnNrYWAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3574,8 +3574,8 @@
               {
                 "id": "npc_auto_7_1773149100622",
                 "name": "켈모른 황야",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vWyNW-WdbyZ2vN68RolHaUSJSslm7fNE95On6HwauOGNwsmKLza0vB62Ro7JR2lZCUrpbwUJR2lAiWr6GgTA2NDQwsdXSNDIzNTg9hYHaVyJSulN1NbXm9rUXi9vOPN3BYlHaVMJSsTcxNTQx2lbJAmTCvzSnNyYmNrAQ",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3588,8 +3588,8 @@
               {
                 "id": "npc_auto_9_1773149100622",
                 "name": "트레모 언덕",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1R-HNvAmv17co6SiVKFkp2bxtnvB2-gyFVxs3vFkwQeHVlobXy9bYKekoJStZKeWlKOkoFShZRUcbGxsamJjr6BqZm5maWMTG6iiVK1kpvV6z5c2yjlcbGl4v3aKko5SpZGVibmJqrKOUDdKDYlleaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3616,8 +3616,8 @@
               {
                 "id": "npc_auto_13_1773149100622",
                 "name": "툰그라드 유적지",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wptlHa8XLlDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjYxtjQ2tdTRNTI1M7E0jY3VUSpXslJS0lHKVLIyMTcxMdJRygapQzY_rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -3637,15 +3637,15 @@
               {
                 "id": "npc_auto_1_1773149102692",
                 "name": "스토프비르",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy4-30Ja_n7nm9fsfrpVuUdJRKlKyUbN42T3g7fYbCq40b3iyYoPBqS8PrZWvslHSUkpWslPJSlHSUCpSsoqNNLIzNjc10dI0tDSyMTGNjdZTKlayUlHSUMpWsTMxNjI10lLJB6jBtySvNyYmNrQUA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149102692",
                 "name": "샤크타르 황야",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hjsLr5R2vF69R0lEqUbJSsnnbPOHt9BkKrzZueLNggsKrLQ2vl62xU9JRSlayUspLUdJRKlCyio42MTA3NTfS0TU2Nza0MI2N1VEqB5m2acHreQ2vp0x5vXQLyNg3c1uUdJQylaxMzE0sTHSUskFaUezMK83JiY2tBQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3658,8 +3658,8 @@
               {
                 "id": "npc_auto_4_1773149102692",
                 "name": "이스라히드 고원",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjxZuOOW-nzlF43TTj9c6WN11LlHSUSpSslGzeNk94O32GwquNG94smKDwakvD62Vr7JR0lJKVrJTyUpR0lAqUrKKjjczNLSxNdHSNLc0NjQxjY3WUypWslJR0lDKVrEzMTUzNdZSyQeqw25RXmpMTG1sLAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3686,8 +3686,8 @@
               {
                 "id": "npc_auto_8_1773149102692",
                 "name": "카르아쉬 협곡",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSets65W1rz5u5O5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio01MLEzNLXR0jQ2NTU2NY2N1lMqVrJRer9nyZlnHqw0Nr5duUdJRylSyMjE3sTDSUcoG6UG2K680Jyc2thYA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3700,8 +3700,8 @@
               {
                 "id": "npc_auto_10_1773149102692",
                 "name": "바르한 캠프",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNnxeulW97O61DSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY1MDQwMNXRNTY0szA2jI3VUSpXslJS0lHKVLIyMTcxNtBRygapQzY_rzQnJza2FgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -3728,8 +3728,8 @@
               {
                 "id": "npc_auto_14_1773149102692",
                 "name": "어둠 추종자 침소",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetszQUlHqUTJSsnmbfOEt9NnKLzauOHNggkKr7Y0vF62xk5JRylZyUopL0VJR6lAySo62tjS0NjQWEfXyMLI0sAiNlZHqVzJSun1mi1vlnW82tDweukWJR2lTCUrE3MTE0MdpWyQHogteaU5ObGxtQA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -4008,8 +4008,8 @@
               {
                 "id": "item_1794655903_pu9ye",
                 "name": "벌카노이드",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc0xCsIwFAbgq4R_fkOj1mgQL1Iy6SKW4qA4iBCwg2MdigoKneziEKUUz5S83kHcPcDHt0MGjdBazm9c56K7n_zbcVWCsIbGpDsU3fki_MtxVQjf2PB4TkGYQSObg7CCThIZjWUsI1LxsN-LjCFsocHl1TsbWiu4yrk5-o_j2oKwgB4oNVKE5U___7NNmhqz_wI",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -4036,8 +4036,8 @@
               {
                 "id": "item_1794655947_h3j37",
                 "name": "아르카디아",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNt6uvNWxVe7Wx-PXmBwpsFc153r1DSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrY0MzYxNtexMDc2MzKKjdVRKleyUlLSUcpUsjIxN7c01VHKBinDYVNeaU5ObGwtAA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -4099,8 +4099,8 @@
               {
                 "id": "item_1794656040_doz3s",
                 "name": "심판의 천칭",
-                "detailImg": "",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t4U3LnDfLWxTetMx909yopKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1taWxobGyiY2FsZGpsERuro1SuZKWkpKOUqWRlYm5uYaajlA1ShsWWvNKcnNjYWgA",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
