@@ -5254,7 +5254,7 @@
               {
                 "id": "npc_auto_7_1773150188082",
                 "name": "카티오 호의 잔해",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p-111650_586785?n=%EC%B9%B4%ED%8B%B0%EC%98%A4+%ED%98%B8%EC%9D%98+%EC%9E%94%ED%95%B4",
                 "desc": "해당 위치에서 쭉 잠수하시면 살짝 빛나는 오브젝트가 있습니다. 상호작용하시면 됩니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
