@@ -5310,7 +5310,7 @@
               {
                 "id": "npc_auto_15_1773150188082",
                 "name": "마고리아의 상어",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42307",
                 "desc": "에페리아 항구 마을 필라베르토 팔라시로부터 [이런 시대가 열릴 줄 알았지] 연속 의뢰 중 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
