@@ -270,14 +270,14 @@
               {
                 "id": "npc_auto_0_1773372523607",
                 "name": "감시탑 다리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41035",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwuudLW-mT3i9cI4CkPW2dQqQpaSjVAKUtHnbPOHt9BkKrzZueLNggsKrLQ2vl62xA0omAyXzUoCMAiWr6GhdE2NLY0MdXUNjAzMz09hYHaVyoPyrHSDVb7qBxi7veDO3Bag6G6Qap5V5pTk5sTpA-SUTXy_b-2Z5w-ueBoVXm1tebV6o8KZpzZt57a927FDSMTWIja0FAA",
                 "desc": "[대화] 자비에로 비텔로와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372523607",
                 "name": "칼페온 대도서관",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42119",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XrjtfL1rxpWqPweuGcN8sblHSUSoAyNm927nnbN-PNjBUKr3sa3k6dqQBU8qZljh1QPhkonw-kC5SsoqN1jYxNzY2MdHTNgcAkNlZHqRxkMEw3UFk2SBl2q_JKc3JidYCSC1rezG98M30C0AaF1xvmvG1aAlI5d4bCm-lr305doKRjZGAQG1sLAA",
                 "desc": "[의뢰, 구입] 책벌레 안나, 안노리사 로지_책벌레 안나로부터 의뢰를 수행해도 되고, 안노리사 로지에게서 사셔도 무방합니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -291,7 +291,7 @@
               {
                 "id": "npc_auto_3_1773372523607",
                 "name": "크론 성의 몰락",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu14_XcPa-b5ii8mbbjde-Ut_1rlHSUSoAyNq97Gt7MWwpCc7fYAQWTgYLFuUBGgZJVdLShgbmJgY6FgbGheWysjlI5UPL1phWvl615M7VF4fXyjjdzW4BKs0FKsVuSV5qTE6sTrfSmYwZQ19upM17t2KCkY2hgYAASfdu45vXCBQpvWja-mTtD4fWqDa_n7lXSMQVKxtYCAA",
                 "desc": "[친밀도 501] 트라난 언더포_아르테미오 피아자 - 이고르 바탈리 - 다비드 핀토 - 아벨린",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -305,56 +305,56 @@
               {
                 "id": "npc_auto_5_1773372523607",
                 "name": "검은 혁명",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vXiFW-657yZsUThdX_L61VrXm1oeNu1Q0lHqQQob_NmRuObxXvsgNxkIDcfSBcoWUVHmxiamZro6BqbGhmax8bqKJWDzJo6483cLa97QXqzQYrwmZ5XmpMTqxOt9GpTw5u5DQpvZzS-XtWqpGNoYIAk-mbx3jdze5R0jIGisbUA",
                 "desc": "[친밀도 101, 301] 크루시오 도몬가트_죠르다인 듀카스 - 크루시오 도몬가트 - 자렛 도몬가트 - 카롤린",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372523607",
                 "name": "검은 죽음",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vXiFW-657yZsUThdX_L61VrXm1oeNu1Q0lHqQQob_NmRuObxXvsgNxkIDcfSBcoWUVHmxiamZro6BqbGhmax8bqKJWDzJo6483cLa97QXqzQYrwmZ5XmpMTqxOt9GpTw5u5DQpvZzS-XtWqpGNoYIAk-mbx3jdze5R0jIGisbUA",
                 "desc": "[친밀도 101, 301] 크루시오 도몬가트_죠르다인 듀카스 - 크루시오 도몬가트 - 자렛 도몬가트 - 카롤린",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372523607",
                 "name": "이동수단의 변천사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41091",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=ZY4xCsJQEESv8tl6hZiYCCJeJPzKSpSgqFiIEDFFQAuFgEEiqIg2EYKgxMILZdc7uGppt7yZ2ZkxeFADjlM6pfQIeL2kfQIIA6F1OofFLS2ygM9-kWcN4U3h_YEcXai5bqlqVSwHS7ZjmabWCCORi9yXZzxPlOR5G4i5_TH_t3jDTkejC5QvaBdSFCneRDwLAW3jy-9TuvuKjys6PZWM4PUFsPwTOUi-ogSvT0BLqAzo_Zq2MR0yRdfwFefKNMpVGdECNG0DDbS1nrwB",
                 "desc": "[대화] 올리비에로와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372523607",
                 "name": "나가족의 터전",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50202",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5weueBoXXTTNebWhQeLNww6sNjW-aG5V0lEqAsjZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR1tYmZsaqKja25gYWEZG6ujVA6UfTt1xpu5W1737gAqygYpwm1VXmlOTmxsLQA",
                 "desc": "[대화] 고대 나가 조각상과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372523607",
                 "name": "전쟁이 낳은 고아",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41010",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN3xpuuJW-bW9629ijpKJUAhWzezJryetmaN82Nb-busAMKJgMFk7OBjAIlq-hoY3MzC1MdXRNjY3PL2FgdpXKg7NupM97M3fK6dwdQUTZIEZq5eaU5ObGxtQA",
                 "desc": "[의뢰] 콘스탄테에게서 긍정, 라라 퀘스트 진행 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372523607",
                 "name": "젊은 왕, 의문의 죽음",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41003",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-sFHW-6lrxtW_C2f8Pb7g1KOkolQAmbN_MWvp055U1z45u5O-yAgslAwfQ8IKNAySo62tjc1NJMR9fQ0NjcKDZWR6kcKPt26ow3c7e87t0BVJQNUoTV9LzSnJzY2FoA",
                 "desc": "[대화] 카레스토폰티와 대화로 획",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372523607",
                 "name": "야만의 이동",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41044",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28482sHUo6SiVAjs3b5glvp89QeLVxw5sFExRebWl4vWyNHVAyGSiZlwJkFChZRUcbWxiZm-voGhqbmZgax8bqKJUDpV_tACl-0z1HAWTk3Bag4myQYrgNeaU5ObE6QH7TitfbGhTeNG14vXypko6hgQHIiEKw2jdzZ7xetEHh9aaOtzN2KBgZGBgCjckEKdIx0DE0BFpWCwA",
                 "desc": "[대화] 마울과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372523607",
                 "name": "용서의 재앙",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41009",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dY3BCgFRFIZfZTrro85lRJIX0V1ZiUTIQoqNJMSCbjElJAuLoVGj5onuPfMO7rWysfv7_6__G0ILSpBO7uZ8S1Xi8f7A84t5HjmIAaFnx7KOQ54d9Wuto3HFljVbdhs2tKFUrfpZUSTM5HxR8KVEGLi_reIgMkt30XDQX0Or32xK_Nk5UB5PFxwk-hGa6x0wT-QIfifpSrG6OcJs1rxL9CsCJCftfCV2MafQM89ZqmIvSySsvw4oiJAwL6QcfQA",
                 "desc": "[대화] 크루혼 웜스베인과 마주본 상태로 왼쪽 계단을 올라, 혼자 허수아비들 있는 쪽을 바라보는 병사와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -368,14 +368,14 @@
               {
                 "id": "npc_auto_14_1773372523607",
                 "name": "반란인가, 혁명인가?",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41038",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy5vpM5R0lEqAHCCVDKQKgXSBklV0tJm5iZGljq6FiamBWWysjlI5UPLt1Blv5m553bsDqCgbpAhuRF5pTk5sbC0A",
                 "desc": "[대화] 카엘과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773372523607",
                 "name": "칼페온의 두얼굴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41009",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dY3BCgFRFIZfZTrro85lRJIX0V1ZiUTIQoqNJMSCbjElJAuLoVGj5onuPfMO7rWysfv7_6__G0ILSpBO7uZ8S1Xi8f7A84t5HjmIAaFnx7KOQ54d9Wuto3HFljVbdhs2tKFUrfpZUSTM5HxR8KVEGLi_reIgMkt30XDQX0Or32xK_Nk5UB5PFxwk-hGa6x0wT-QIfifpSrG6OcJs1rxL9CsCJCftfCV2MafQM89ZqmIvSySsvw4oiJAwL6QcfQA",
                 "desc": "[친밀도 1] 크루혼 웜스베인과 대화로 획득.친밀도 1이니까 그냥 인사 한 번 하시면 됩니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -445,28 +445,28 @@
               {
                 "id": "npc_auto_7_1773372532258",
                 "name": "난투사 레투사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44109",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9xuu5exTetOx4vXTL650dSjpKJUBhm1c7NrzpWPBq64RXWxrsgILJQMHibCCjQMkqOtrIyNjSzEJH19zcwtwwNlZHqRwo_ba54fWyNW-ntCi8Xt7xZm4LUHE2SDEWO_JKc3JidaKVXjfNeN27ASiq8GbqwjfzJijpGBoYxMbWAgA",
                 "desc": "[의뢰] 엘라 세르빈_타리프의 금기된 서의 연속 의뢰 완료 후 타리프 마을 중앙 큰 나무에게 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372532258",
                 "name": "카르티안 서",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44117",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15e2MPQpvm5a8XrziTdcSJR2lEqCwzdvmhtfL1ryd0qLwennHm7ktCm-WN7zub3kzb4IdUEkyUEk-kC5QsoqONjIysTA119E1NzcxNIuN1VEqB8qi6wcqzgYpxmJhXmlOTqwOUKat503LnNfz17yZO0Ph1Y4Nb2ZPUNIxMTUAy-3c8nrplrfdG95M7VAAqlLSsbAwiI2tBQA",
                 "desc": "[친밀도 451, 801] 아혼 키루스_향이 좋은 차 선물 하세요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372532258",
                 "name": "야만족이 자리 잡은 폐철광산",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XcwxCsIwFMbxq4Q3R2hNkbaIFymZBBdLcbA4iGAxguDSocEuKQ6KS4cOVSLUCzWvdzCubo_f-_NtIYEQTFGYoyZGdYMsgcLa2rRv9v2zxkOGSs8szi0uUnusIIwiFnjuxKcj12O-xzinsLF_lMK8BDGPEyph0-Uv_Z9P0jjm1HKZE3O-mbsmeM0owSrHS4NVPcgW6Nh1fhGqFmXX6wZVScxboPwAZYHD-e4L",
                 "desc": "[대화] 디노 라하",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372532258",
                 "name": "삼 일의 어둠",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44037",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyutla94s61AwftOyQ0lHqQQoaPN65ZTXU6a8mdqi8Gbm1DfzJtgBJZKBEvlAukDJKjra2NTE1NhYR9fMxNzIPDZWR6kcKPtmas_b7g2vW3cADQUqzAYpxLAgrzQnJza2FgA",
                 "desc": "[대화] 시라레_바리즈 3세 옆의 시라레입니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -487,56 +487,56 @@
               {
                 "id": "npc_auto_0_1773372540406",
                 "name": "검은사막",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372540406",
                 "name": "아알란 예절",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372540406",
                 "name": "마루민 왕비의 업적",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372540406",
                 "name": "발렌시아의 왕들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372540406",
                 "name": "왕실의 식사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372540406",
                 "name": "마루민 감사제",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372540406",
                 "name": "발렌시아 위인전",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372540406",
                 "name": "검은사막 개정판",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -557,63 +557,63 @@
               {
                 "id": "npc_auto_0_1773372551601",
                 "name": "대도시의 빈민가",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42016",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xeudHUo6SiVAjs2bmTve7Fzxat8eO6BIMlAkH0gXKFlFR-samZqYmxjp6BpbmBiZxcbqKJUDpd_s3PO2b8abGSuAyrJByuDm5ZXm5MTqAPk9Da_7W950z3kzd4YCUOb1-j2vNjQo6RgZGMTG1gIA",
                 "desc": "[친밀도 201] 루빈_앤드로의 상자 - 대농장 소들이 죽는 이유 - 에이미의 행방 - 델페 기사단 작전 지시서 - 토벌단과 구조대 - 쿠루토의 방어구",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372551601",
                 "name": "칼페온 성 연금술사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41011",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bYzNCoJAFEZfZbjrCUYzCl9FXLVMpKBoEUF_i1lktChSSBCCShAySjDwiWau79Cttq0OfOfwTcAHG3R61OcMFxnT5VonUu92wGFIhtAlDIh9sB2n2bYMgzcsUwjDdTmMSdb7EOOnDkqKep_o_58_8jyXO6AeBZ4qjEOGT4nLeR2RbImPwldVb0IMrwxXd4aHXJUSZUJHwM1fooptHaXqUTF1z_EyA94RX6GDXN9KpvI9cIsmd_oG",
                 "desc": "[친밀도 251] 멜리사 브레디_경제I의 맨 마지막에 하세욤_대도시의 빈민가 - 노동하지 않는 것은 죄악이다 - 희망 은행 - 서민 경제 - 누구를 위한 화폐인가 - 괴물 고용 문제 없는가? - 돈의 달인, 상인의 농간",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372551601",
                 "name": "칼페온 시안 상단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42152",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-vWHa83THnTtURJR6kEKGTzavPW1xtWKugqvF6z5dWODW_mLX0zd4cdUDYZKFucC2QUKFlFR-samZhYGprr6JqaWZqYx8bqKJWDDdzztm_GmxkrgMqyQcrQrMgrzcmJja0FAA",
                 "desc": "[대화] 카노바스와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372551601",
                 "name": "희망 은행",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42001",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fWCjte9O4Dkm64lCm-nd7zeMEVJR6kEKGnzZvGeNwsmgMi5O-yAgslAweRsIKNAySo6WtfIxMLc3EJH18TIyNQsNlZHqRwo_2bnnrd9M97MWAFUlg1ShtOOvNKcnFgdoPzcNa-Xz1V4M7fh7bROJR1jA4PY2FoA",
                 "desc": "[친밀도 301] 프레델레스 허바_릴베인 - 라일라나 - 게이브릴 - 비안스티미 - 카노바스",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372551601",
                 "name": "중산층의 도약지",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42012",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5u5e14vW_O6aYaSjlIJUMjm1YaGV1vXvGlufDN3hx1QMBkomFYKZBQoWUVH6xqZGhkYG-jompgYW1jGxuoolQPl3-zc87ZvxpsZK4DKskHK0EzOK83JidWJVnqzZOKbpg1vdmx9M3eGwuv-ljdT975Z3qCkY2RhAJJ-tXnB62V7X0-Yo_BmS8ebth4lHWMDg9jYWgA",
                 "desc": "[친밀도 281] 라일리나_벨리아영웅 - 농장마녀 - 요리사풍채 - 올리비아여행기",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372551601",
                 "name": "괴물 고용 문제 없는가?",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40026",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetOy4_WmBa8XzlEA4lc7NryZ2qKko1QClLF52zzh7fQZCq82bnizYILCqy0Nr5etsQNKJgMl81KAjAIlq-hoXUMjCzMLHXNTc0OT2FgdpXKg7OtNK4BqgUYpvF7e8WYuyMRskFrstuWV5uSAdBZClMyd8XrRBoXXmzreztihYGhgYAjUnamkY2SgY6BjaBqrg1sJSIWRaWxsLQA",
                 "desc": "[대화] 세베로 로기아와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372551601",
                 "name": "노동하지 않는 것은 죄악이다.",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=hY09CsJAEIWvsky9SqKiRMSLhK20U4KFYiGCmASCP6joaoQIikEtLKJYeKbM7B3cPYHdPL7vvRmBB3UgGeA9wmVGccpILvAcKZngNsFLAhz6Wmkof60OMctfGZ3XLP9M8PZsatjS0Gvrowd113Wq5Qov2BXHrgnBYaihkjGdPrj8aqdjnD_vvEG3K7gLGH5xdTTt-0RbM5ztWP726aTTNSAZmtV5WgResixToGlG-w0z09cHcNsSYvwD",
                 "desc": "[친밀도 201] 아마데오 알레한드로_마티나핀토 - 다프네델루치 - 카멜리아로기아 - 엠마바탈리 - 파르치 - 파올라토스카니 - 봉골레 - 스테리",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372551601",
                 "name": "무역의 시대",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50011",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh4fXSLa-7JyjpKJUA-TavNm99vWGlwqstDa-XrXkzd4cdUCIZKFGcC2QUKFlFRxtamJuZ61gYmhoYxMbqKJUDJV9vWgFSPbVF4fXyjjdzW4BKs0FKkY3PK83JiY2tBQA",
                 "desc": "[친밀도 501] 바하르.........하지마시고 벨리아마을 공방 가르닐 옆에 있는 책더미에 기운 소모해서 습득가능합니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372551601",
                 "name": "누구를 위한 화폐인가",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41034",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wzuvlHa9bdyi8ndIC5LzpWvK2bwaQoaSjVAKUt3nbPOHt9BkKrzZueLNggsKrLQ2vl62xA0omAyXzUoCMAiWr6GhdY3MLM0MdXXNLUxPD2FgdpXKg9KsdIMVvuucoAK14M7cFqDgbpBifpXmlOTmxOkAlmxa8mbvnzfQJCm-6d7yZu0Ph9fodr7Y1KukYGRjExtYCAA",
                 "desc": "[대화] 로마노 프로스페로와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -634,14 +634,14 @@
               {
                 "id": "npc_auto_11_1773372551601",
                 "name": "올바른 상도",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40028",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xdvGNUo6SiVAjs3rNVveTF-r8GpLw-tla-yAoslA0ZIiIKNAySo6WtfMxNLATMfEwNLSODZWR6kcKPumZc7rbQ0Krzbtfb2zReHNrgVvp7QA1WeD1MNNzyvNyQFpKASLvpk74_WiDQqvN3W8nbFDwdDAwBCoIVNJx9BAxwBIxOoQUGJkFhtbCwA",
                 "desc": "[대화] 루크와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372551601",
                 "name": "상인으로서의 첫 디딤",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40010",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytupM14v3aKko1QC5Nu8XrPlzfS1Cq-2NLxetsYOKJoMFC0pAjIKlKyio42MDAwsdczNTE2MY2N1lMpBRmxaAVT6ZmqLwuvlHW_mtgCVZoOUIpudV5qTE6sDFAKb_mbuDIU33XNe9zQo6ZgaGMTG1gIA",
                 "desc": "[대화] 바하르와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -662,63 +662,63 @@
               {
                 "id": "npc_auto_0_1773372562839",
                 "name": "빈민가의 무법자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42021",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295HV3x5vpM14v6FB407XkbfeG1-t3KOkolQAlbd50z3kzp0XhbdvWN21T3sybYAeUSAZK5APpAiWr6GhdI1NzS0MDHV0TM2NL89hYHaVyoPSbnXve9s14M2MFUFk2SBlOa_JKc3JidaJBOl4vWwOUeDN3hgLQylc7NijpGBoYgORe7-x4vX7Pqw0NILnXa7a83jQV6BQlHRNTg9jYWgA",
                 "desc": "[친밀도 101, 451] 다니엘레 스티미_다니엘레 스티미 - 루올로그레베 - 울프강 - 프세보르 - 아리오 - 안젤라",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372562839",
                 "name": "상인 조합",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSeju9523XDiUdpRIgx-bNlBVvpk5_09z4Zu4OO6BgMlAwIwnIKFCyio42MTUzMdHRNbI0NzePjdVRKgfpnzrjzdwtr3tBRmSDFMFNzCvNyYmNrQUA",
                 "desc": "[대화] 헌트_기운1 주고 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372562839",
                 "name": "전쟁과 메디아",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT82buljfdc5R0lEqAfJtXm7e-3rBS4dWWhtfL1ryZu8MOKJEMlCjOBTIKlKyio00NLS2MdHRNDE2MzWJjdZTKQcZMnQE05nXvDqCibJAiZIPzSnNyYmNrAQ",
                 "desc": "[대화] 파이시 맞은편, <공방 작업반장> 옆 연금도구 있는 곳 <마브NPC> 옆에 꼬마여자 <주민NPC>에게 대화하면 줍니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372562839",
                 "name": "명예, 최후의 선택",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XTjNebVryeu0cBRC1e8WbnDCUdpRKgpM2bLbNf9zS8aW58M3eHHVAwGSiYngdkFChZRUfrGpkYGhqb6-iamFgaG8XG6iiVg0zcuedt34w3M1YAlWWDlOG0I680JydWByjftAbIf71wjsKr7TteL1vzumuKwptNW16v3KKkY2xgAFLyelXrmxkdOgpvts55O7vlzdwZCm9aFrxtnqukYwpUEFsLAA",
                 "desc": "[친밀도 301, 501] <촛대 상인> 안나벨라 벨루치_릴베인 - 알프레도 롬바르디 - 라일리나 - 게이브릴 - 게라노아 - 카노바스",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372562839",
                 "name": "탄티니스 민회",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42138",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hypuuJW_2NLyZ2qHweumM18vWKukolQBlbN7OXfN6-dw3cxveTut8M2-pHVA8GSieD6QLlKyio3WNTE0MLIx1dIGkiVlsrI5SOVD6zc49b_tmvJmxAqgsG6QMuxV5pTk5sTrRSm-bW952b3jd3QFUovB6_Z63s3qUdAwNDGJjawE",
                 "desc": "[친밀도 101] 바스케안 류릭_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372562839",
                 "name": "권리와 허울",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42137",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN4wesNMxRebd_xeuGS18s2KOkolQCFbd7s3PN62Zo3XUsU3syd8Wb2BAVdhTfdc16v36Pwuqfh7cQ5dkCFyUCF-UC6QMkqOlrXyMzMxMJQR9fMwMzAPDZWR6kcZPzOPW_7ZryZsQKoLBukDIuFeaU5ObE60UqvtvWArJzZoPB2esebWTuUdAwNDGJjawE",
                 "desc": "[친밀도 101] 죠반 그롤린_다니엘레 스티미 - 루올로 그레베 - 울프강 - 아쉬로그 - 아리오 - 프세보르 - 린지야나 허바",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372562839",
                 "name": "칼리스의 위기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42021",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295HV3x5vpM14v6FB407XkbfeG1-t3KOkolQAlbd50z3kzp0XhbdvWN21T3sybYAeUSAZK5APpAiWr6GhdI1NzS0MDHV0TM2NL89hYHaVyoPSbnXve9s14M2MFUFk2SBlOa_JKc3JidaJBOl4vWwOUeDN3hgLQylc7NijpGBoYgORe7-x4vX7Pqw0NILnXa7a83jQV6BQlHRNTg9jYWgA",
                 "desc": "[친밀도 101, 451] 다니엘레 스티미_다니엘레 스티미 - 루올로그레베 - 울프강 - 프세보르 - 아리오 - 안젤라",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372562839",
                 "name": "칼리스 의회정",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42105",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hztvGNW-6lijpKJUA-TZvu3a8XrbmddMMhVc7NrxpWvO6e4UCEL-Zt9QOqCQZqCQfSBcoWUVH6xqZmZoZGOromhlZGlvGxuoolQOl3-zc87ZvxpsZK4DKskHKkO3IK83JiY2tBQA",
                 "desc": "[대화] 발크스_이곳이 칼리스 의회정입니까. 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372562839",
                 "name": "검소한 삶",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42112",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-udLW-mT3nTvETh9YYpb7rnvJnaoaSjVAKUtHm1ecGrHZ0Kb6ctfdO94PXiHoU321cABeyA8slA-XwgXaBkFR2ta2RiaGJsqaNrZmFkZhobq6NUDpR-s3PP274Zb2asACrLBinDaVteaU5OrE600tueKa-XbnnTtUThzfQZr5eteTNtx6utE15371TSMTI1AKl4tanhTVvP26lzFN40bVPSMTUF2lYLAA",
                 "desc": "[친밀도 251, 556] 라비엔샤 바시안_괴물로부터 살아남는 법 - 요리사의 풍채 - 농장의 마녀 - 벨리아 영웅담 - 벨리아의 특산물",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -732,28 +732,28 @@
               {
                 "id": "npc_auto_10_1773372562839",
                 "name": "농민의 희망",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41098",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt1zuuWJW-6lijpKJUA-Tav23rfzFv6prnxzdwddkDBZKBgWhGQUaBkFR1tbmpgYa6ja25kZGARG6ujVA42YsabuVte9-4AKsoGKUI2NK80Jyc2thYA",
                 "desc": "[대화] 한네스와 '알 룬디' 키워드 대화 후 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372562839",
                 "name": "백전노장 클리프",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40041",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwusFsxVe97e8XrXm1YaGt107lHSUSoAyQCoZSBUC6QIlq-hoXVNLIwNLHRNDY0vzWJ1oEyNDC1MdXWNTUwvz2FgdpXKQYS1zXm9rUHi1ae_rnS0Kb3YteDulBag9G6Qdu015pTk5IN2FECVzZ7xetEHh9aaOtzN2KBgaGBgCdWcq6RgZ6BjoGBkCbcVQYmYOUWJqAFJjGBtbCwA",
                 "desc": "[친밀도 11, 의뢰] 자렛 도몬가트_인사하세요. hi! hello!_클리프의 저서 의뢰 후 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372562839",
                 "name": "하이델의 시종장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41051",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM9582sDW-bG5R0lEqAfJvXa7a8mb5W4dWWhtfL1tgBRZOBoiVFQEaBklV0tLGFqbGxjq6RpZGxeWysjlI5UPbt1Blv5m553bsDqCgbpAjZ1LzSnJxYHaDQzj1v-2a8mbHiTdMGhbf9a173t7xZvEdJx8TAACT9etMKoH1vpra8mTtD4W3XTqCqt5M6lHSMgNKxtQA",
                 "desc": "[대화] 시우타_대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372562839",
                 "name": "시안동맹",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41012",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nruHoW3_Rvedm9Q0lEqAYrZvOmY8WbB1DfNjW_m7rADCiYDBZOLgIwCJavoaGMzIwtTHV1jcyND49hYHaVyoOzbqTPezN3yuncHUFE2SBG6wXmlOTmxOtFKb1oWvF4-99XmPQpvlne87VjzZu4Mhdc9DUC7lHSMjA1iY2sB",
                 "desc": "[의뢰] 도라 폰티_도라 폰티 의뢰 - 시안 상단 의뢰 - 그레이스 로렌 의뢰 - 하이델의 정치이해 까지 완료하시면 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -781,98 +781,98 @@
               {
                 "id": "npc_auto_0_1773372570997",
                 "name": "벨리아 영웅담",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40013",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295PXOlteT5yi8ndrwtm2Bko5SCVDY5s3iPa83rHwzb6kdUCQZKJKcDWQUKFlFRxuaGpsZ6ZibmZgbxMbqKJWDTNm04vWyNW-mtii8Xt7xZm4LUGk2SCkW4_NKc3JidTBl3sydofBq45ZXG6a-6Z6rpGNoADS8FgA",
                 "desc": "[대화] 다비드 핀토 옆의 광대와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372570997",
                 "name": "피리 부는 꼬마",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41004",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13DxAp6SiVADk2b-YtfDtzypvmxjdzd9gBBZOBgul5QEaBklV0tLGZpYWljq6JsYGRaWysjlI5UPbt1Blv5m553bsDqCgbpAhuYl5pTk6sTrTS2yl7Xi9bo_B6W8PrrikKr_aseb28Q0nHyBJkQiFYx5u5M14v2qDwelPH2xk7FIwMDAyBhmUq6Rgb6BjoGJoYgUxBV2NkAVFjaABWFBtbCwA",
                 "desc": "[친밀도 29] 라라_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372570997",
                 "name": "농장의 마녀",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=hY09CsJAEIWvsky9SqKiRMSLhK20U4KFYiGCmASCP6joaoQIikEtLKJYeKbM7B3cPYHdPL7vvRmBB3UgGeA9wmVGccpILvAcKZngNsFLAhz6Wmkof60OMctfGZ3XLP9M8PZsatjS0Gvrowd113Wq5Qov2BXHrgnBYaihkjGdPrj8aqdjnD_vvEG3K7gLGH5xdTTt-0RbM5ztWP726aTTNSAZmtV5WgResixToGlG-w0z09cHcNsSYvwD",
                 "desc": "[상호작용] 아마데오 알레한드로 맞은편 돌담 넘어 집 탁자옆",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372570997",
                 "name": "요리사의 풍채",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41038",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy5vpM5R0lEqAHCCVDKQKgXSBklV0tJm5iZGljq6FiamBWWysjlI5UPLt1Blv5m553bsDqCgbpAhuRF5pTk5sbC0A",
                 "desc": "[대화] 카엘 근처 조리사와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372570997",
                 "name": "대 문호 아르테미오",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40063",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wpu5e14v26Cko1QC5Nu8mbfw7cwpb5ob38zdYQcUTAYKpucBGQVKVtHR5oaGBjrmhkZmJrGxOkrlQLnXm1a8XrbmzdQWhdfLO97MbQGqzAapRDY5rzQnJza2FgA",
                 "desc": "[대화] 에일린과 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372570997",
                 "name": "올리비아의 여행기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41023",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjzetla17vbHkztUVJR6kEKGTzZtYUoNibpjV2QJFkoEhyNpBRoGQVHW1ibmRqoaNrbGphYRAbq6NUDpR9O3XGm7lbXvfuACrKBilCMzSvNCcnNrYWAA",
                 "desc": "[대화] 올리비아 근처 주민들과 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372570997",
                 "name": "사랑의 서사시",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41027",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5t5E97M2vB64RwlHaUSoJDN6-Udr7auebWh5c3yhlc7NtgBxZOB4sUlQEaBklV0tImhkYmRjq6JiaW5RWysjlI5UPbt1BlAs1737gAqygYpQjM6rzQnB6S2ECo34_WiDQqvN3W8nbFDwcjAwBCoLVNJx9BAx0DHxDJWh4AS89jYWgA",
                 "desc": "[친밀도 11, 의뢰] 이자우로_인사로 그냥 올리세욤_오 나의 멜리사 의뢰 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372570997",
                 "name": "리더로 사는 법",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40029",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45fWyNW-ntCjpKJUA-TavexrezFtqB-QmA7n5QLpAySo6WtfU0tjQQsfEwNDIMjZWR6kcKPmmZc7rbQ0Krzbtfb2zReHNrgUQY7JB6pENzivNyYmNrQUA",
                 "desc": "[대화] 클리프대장 기준 오른쪽으로 3번째 책상 모퉁이에 있는 병사와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372570997",
                 "name": "피리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40007",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejup4fXOljczlijpKJUA-UAqGUgVAukCJavoaEMLAxMLHXNTQ1Pz2FgdpXKg3OtNK14vW_NmaovC6-Udb-a2AJVmg5Qim5VXmpMTG1sLAA",
                 "desc": "[의뢰] 풀비오에게 '피리' 대여 - [길드 관리] 라이아노 피에트로에게 감 - 마을과 집과 쥐 의뢰 받은 후 해당 위치로 이동 후 피리 20초를 분다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372570997",
                 "name": "벽타기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40021",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXkOa-XrQExmmYovF4459WODUCOko5SCVAeSCUDqUIgXaBkFR1taGJhYqRjYWJobh4bq6NUDpR7vWkFRL_C6-Udb-aCdGaDlOIzO680JwekvxCicO6M14s2KLze1PF2xg4FQwMDQ6AZmUo6hgY6BjpGsTqYKkxNISpMDUBKDGNjawE",
                 "desc": "[대화] 아드리아나 로기아와 기운 소모 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372570997",
                 "name": "의문의 조각가",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41056",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45fWCjjdzt7yZ2qKko1QCFLJ5tXHD63kz3rT1vJm31A4omAwUTK0AMgqUrKKjjc0tzS11dI1NDSyNY3WiTcwMTAx0dE2MLIzMYmN1lMpBhk6dATTxde8OoJ5skB40a_JKc3JiY2sB",
                 "desc": "[상호작용] 하이델 분수대 피리부는 NPC 뒤 비석 기운3 소모 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372570997",
                 "name": "괴물로부터 살아남는 법",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41221",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9ytvuDUo6SiVAjs3rNVveTF-r8GpLw-tla-yAoslA0ZIiIKNAySo62tjS0sBIR9fQ2MTC0CQ2VkepHCj9agdI8ZvuOQqvl3e8mdsCVJwNUgw3Oq80Jyc2thYA",
                 "desc": "[대화] 엔티 앞 사슴남자와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372570997",
                 "name": "벨리아의 특산품",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41051",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM9582sDW-bG5R0lEqAfJvXa7a8mb5W4dWWhtfL1tgBRZOBoiVFQEaBklV0tLGFqbGxjq6RpZGxeWysjlI5UPbt1Blv5m553bsDqCgbpAjZ1LzSnJxYHaDQzj1v-2a8mbHiTdMGhbf9a173t7xZvEdJx8TAACT9etMKoH1vpra8mTtD4W3XTqCqt5M6lHSMgNKxtQA",
                 "desc": "[친밀도 201] 시우타_멜리사 - 조엘 - 올리비아 - 시우타 - 라라",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372570997",
                 "name": "베르만의 요리 비법",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41037",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pweulW14v71HSUSoB8m3eNk94O32GwquNG94smKDwakvD62Vr7ICSyUDJvBQgo0DJKjra2MLCxFhH19DIwNAsNlZHqRwo-3bqjDdzt7zu3QFUlA1ShGx4XmlOTmxsLQA",
                 "desc": "[대화] 베르만과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -886,14 +886,14 @@
               {
                 "id": "npc_auto_15_1773372570997",
                 "name": "메디아 방문기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41090",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z9vGNUo6SiVAjs3rNVveTF-r8GpLw-tla-yAoslA0ZIiIKNAySo6WtfIyMDSQkfX0MjAzNwkNlZHqRwo_2oHSPWb7jkKr5d3vJnbAlSdDVINNzuvNCcHpLgQLPpm7ozXizYovN7U8XbGDgUjAwNDoIZMJR1jAx0DHXPT2NhaAA",
                 "desc": "[대화] 라크와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773372570997",
                 "name": "거장 로메룬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41007",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZspK95MbXndukPh7ZQ9b6ZPeNu14_XCOUo6SiVAeZtXO3a8njxH4dWWhtfL1tgBRZOBoumlQEaBklV0tLGZsaWpjq6JhYGxWWysjlI5UPbt1Blv5m553bsDqCgbpAifLXmlOTmxsbUA",
                 "desc": "[대화] 루씨아노 피에트로 옆 꼬마와 대화로 획득_희대의 연금술사 : 로메룬 지식 획득, 그 꼬마 옆 주민이 세렌디아 모험일지 IV-세렌디아의 부랑자 지식 줍니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -914,14 +914,14 @@
               {
                 "id": "npc_auto_0_1773372580173",
                 "name": "회개의 길",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42112",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-udLW-mT3nTvETh9YYpb7rnvJnaoaSjVAKUtHm1ecGrHZ0Kb6ctfdO94PXiHoU321cABeyA8slA-XwgXaBkFR2ta2RiaGJsqaNrZmFkZhobq6NUDpR-s3PP274Zb2asACrLBinDaVteaU5OrE600tueKa-XbnnTtUThzfQZr5eteTNtx6utE15371TSMTI1AKl4tanhTVvP26lzFN40bVPSMTUF2lYLAA",
                 "desc": "[의뢰] 라비엔샤가 있는 건물 앞에 주민에게 의뢰받고 클리어 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372580173",
                 "name": "대도시의 종소리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42001",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fWCjte9O4Dkm64lCm-nd7zeMEVJR6kEKGnzZvGeNwsmgMi5O-yAgslAweRsIKNAySo6WtfIxMLc3EJH18TIyNQsNlZHqRwo_2bnnrd9M97MWAFUlg1ShtOOvNKcnFgdoPzcNa-Xz1V4M7fh7bROJR1jA4PY2FoA",
                 "desc": "[의뢰] 프레델레스 허바 앞 모험가_[연속]칼페온의 종소리 (1/3)_의뢰 중 도착 NPC와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -935,35 +935,35 @@
               {
                 "id": "npc_auto_3_1773372580173",
                 "name": "엘리언의 의지",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40016",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjydvmhtc7W4AMhbd9M14v6FDSUSoByti8mT7j9bI1b6bteLV1gsKbpjVvFsyxA8olA-XygXSBklV0tKGluZGxjrmxsaFRbKyOUjlQ7vWmFSBtU1sUXi_veDO3Bag0G6QUu1V5pTk5sbG1AA",
                 "desc": "[대화] 오타비오 페레",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372580173",
                 "name": "어둠속의 악신들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XTjNfLNijpKJUA-TZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR2ta2hobGGio2tobmRqYBEbq6NUDpR_tQOk-k33HIXXyzvezG0Bqs4GqUa2Ja80Jyc2thYA",
                 "desc": "[대화] 안나린_기운 10 주고 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372580173",
                 "name": "죽음 그 후",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40016",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjydvmhtc7W4AMhbd9M14v6FDSUSoByti8mT7j9bI1b6bteLV1gsKbpjVvFsyxA8olA-XygXSBklV0tKGluZGxjrmxsaFRbKyOUjlQ7vWmFSBtU1sUXi_veDO3Bag0G6QUu1V5pTk5sbG1AA",
                 "desc": "[대화] 벨리아 마을 성당에 앉아있는 여자 주민_낮 시간 출근 시간 안에 가야합니다. 만약 없다면 채이 하셔야해요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372580173",
                 "name": "믿음의 탄생",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41033",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5u5W97MWPK6ZY3C62Vr3uycoaSjVAKUsXkzfQZIYNqOV1snKLzt6Xm1aY3Cm6Y1bxbMsQMqSQYqyQfSBUpW0dG6huaW5hY6uoaGlsYWRrGxOkrlQOlXOxpABnTPUXi9vOPN3Bag6myQauyW5pXm5IB0FoKVvJk74_WiDQqvN3W8nbFDwcjAwBCoO1NJx9RAx0DH2CA2thYA",
                 "desc": "[친밀도 51 & 의뢰] 라이오넬 리치_앨리언 교리 의뢰 완료 후 획득 퀘스트 받고 책 받은 후에 우물 위에 앉아 있는 여자 대화_글리시 마을 무역 상인 라크 옆 위치",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372580173",
                 "name": "엘리언교의 이단 감별법",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41033",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5u5W97MWPK6ZY3C62Vr3uycoaSjVAKUsXkzfQZIYNqOV1snKLzt6Xm1aY3Cm6Y1bxbMsQMqSQYqyQfSBUpW0dG6huaW5hY6uoaGlsYWRrGxOkrlQOlXOxpABnTPUXi9vOPN3Bag6myQauyW5pXm5IB0FoKVvJk74_WiDQqvN3W8nbFDwcjAwBCoO1NJx9RAx0DH2CA2thYA",
                 "desc": "[대화] 라이오넬 리치",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -991,7 +991,7 @@
               {
                 "id": "npc_auto_0_1773372587304",
                 "name": "흑결정 등급",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41031",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8qZrhZKOUgmQY_Nm25Q32-a8mbdU4dWWhtfL1ryZu8MOKJcMlMsH0gVKVtHRusaGxsYGOroWBmbGhrGxOkrlQNlXO8DKu-covF7e8WZuC1BxNkgx3Py80pyc2NhaAA",
                 "desc": "도슨과 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1012,28 +1012,28 @@
               {
                 "id": "npc_auto_3_1773372587304",
                 "name": "희대의 연금술사 알루스틴 편",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40004",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XYy_CoJQFIdfRc58h_tHkiR6EblTQ0QiBUVDNEgO0lxgoJER1tAg0mDPdI_v0NGm3A7f-X7fFgJwoQnfJk9NUeLhDgxWhEZ4yZvzEfchZvWY4ITgNKBjAa7nSVspyRxbcak1gw09TfU0xQtPkWUeMWYRqfNW7dWDte9r9k8xSyz8pHiNgSneBpfdkri5lZap4iapLcFth6IzYJJzxploM32Fi58iOmUw1Hr3BQ",
                 "desc": "클로린스와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372587304",
                 "name": "희대의 연금술사 고르가스 편",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41083",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274fXSLa-7JyjpKJUA-Tav23rfzFv6ZvGeN3N32AEFk4GC-UC6QMkqOlrX0NTYSEfX0MjSyMIgNlZHqRwo-2pHw-tla950z1F4vbzjzdwWoOJskGJks_NKc3JA6gvBEm_mzni9aIPC600db2fsUDAyMDAE6slU0jE0MNAx0DE2i42tBQA",
                 "desc": "밤10시 이후 데르닐 농장(글리시 5시방향) 의뢰. - 카를로 데로즈 친밀도 30 올리면 음흉한 광신도 의뢰 완료 - 프레하라우(글리시마을)에 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372587304",
                 "name": "희대의 연금술사 로메룬 편",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41007",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZspK95MbXndukPh7ZQ9b6ZPeNu14_XCOUo6SiVAeZtXO3a8njxH4dWWhtfL1tgBRZOBoumlQEaBklV0tLGZsaWpjq6JhYGxWWysjlI5UPbt1Blv5m553bsDqCgbpAifLXmlOTmxsbUA",
                 "desc": "하이델 길드 관리인 '루씨아노 피에트로' 근처의 주민(꼬마)와 대화 후 획득 가능_거장 로메룬까지 같이 획득 가능.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372587304",
                 "name": "크론 성의 제단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50004",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vXCBW9aNiq8WTDndfcKJR2lEqCwzdvmCW-nz1B4tXHDmwUTFF5taXi9bI0dUDIZKJmXAmQUKFlFR5sYGhjpGBpaGhlZxsbqKJUDJV9vWgFU-mZqi8Lr5R1v5rYAlWaDlEJtUkC2Kq80Jyc2thYA",
                 "desc": "크론 성 거점 찍고 가시면 제단이 나오는데 기운 5 소모 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1061,119 +1061,119 @@
               {
                 "id": "npc_auto_0_1773372599541",
                 "name": "나가족과 포건족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45337",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t4W1zg5KOUgmQY_Nm3sQ301tfbZjwur_11ZYGO6B4MlA8H0gXKFlFRxsamZkYmBvoGJobm5haxsbqKJUDpd9MbXm9oOPt1Blv5k1QeL28483cFqCGbJAGuPl5pTk5sbG1AA",
                 "desc": "[의뢰] 아레하자 마을 부타와 대화 후 두 종족 위치 '티티움 계곡과 사막 나가 성전' 답변_ 기운 20 소모로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372599541",
                 "name": "붉은 오크 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char41075",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=TU2_CoJAHH6V4zefcCdWItGLyA3RFIlUFA0RKBVY7uHQDYkUgYOFhb2S9_MdOmlp-_5_a_DBAfyUKs7wGAGFheZ9VdzxVNavHLchymqg9ZHWh3MNpuC4rsFtbtvU4KZlsq4QFFbar6tAXXOMz0TdIpQ7nZ606f8Df-l5grqg3geUAcEka8KcYLrHywNoh7F2bPZryUSlBVHPqEkqYjLG9eAYqMkoo1ZPiM0X",
                 "desc": "[친밀도 501] 카다슈_작은 도마뱀 - 세렌디아 산양 - 이끼 돌멘게 - 늪지 소라게 - 쿠쿠새 - 무지개도마뱀",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372599541",
                 "name": "쿠루토 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43305",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295vWyNW-mdijpKJUA-UAqGUgVAukCJavoaF1jcwsTQ2MdXSNjQ0tzk9hYHaVyoPzbrh2vF_QASYXXyzvezG0BKs8GKUc2L680JydWByi0eMWbqS0Kr5tmvF6zReH1xKVvds5Q0jEyMABLNq1QeLNzy5u5W2BqFq9Q0jEzB0u-2b8AyH3btkDhzaLWNws3KulYGBnExtYCAA",
                 "desc": "[친밀도 821] 달리안_희대의 ㅆ...._인사가 답입니다. 인사하세요. hi! hello!_트렌트 마을에 마에리도 있으니 간 김에 진행하세요(루툼 종족)",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372599541",
                 "name": "인간 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42109",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nr9jtfdnQpvpk94vXSHko5SCVDY5s3OPa-XrXnTtUThzdwZb2ZPUNCFKni1ocEOqCgZqCgfSBcoWUVH6xqZmZuZG-romhkYmRvExuoolQOlgUa87ZvxZsYKoLJskDIsluWV5uTE6kQrvZkLNLhF4c2i1jcLNyrpmBoATakFAA",
                 "desc": "[친밀도 501] 도미닉 에른_과실주 17개 선물하세욤_옆에 헤르만 페레시오 있어요. 하는 겸 같이 하세욤(수인 종족)",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372599541",
                 "name": "아인 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char59726",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8LZxzeuFc950LVHSUSoBCtm8mTfhzZwFCq82bXjbsebNvKUKr3ZseNOx4NXWCa-2NNgBVSUDVRVnAxkFSlbR0YbGlgaGBjrGQMrSKDZWR6kcKP1m7p7Xy9a8mbpH4U3LGqDKbJBKNNvySnNyYmNrAQ",
                 "desc": "[친밀도 501] 타크로스_솥단지 - 주술사 - 투척병 - 거대조각 - 고블린 - 정예병",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372599541",
                 "name": "고블린 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char40018",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO04W3bAoXXy3veLG9Q0lEqAYrZvJk38c301lcbJrzub321pcEOKJ4MFM8H0gVKVtHRhkZmhuY65iYmJkaxsTpK5UC515tWvF625s3UFqBRHW_mtgCVZoOUoluQV5qTE6sTrfRq84LXO6a8XrZB4c2i1jcLNyrpGBsYgAwrhOiaO-P1og0Krzd1vJ2xQ8HQwMAQaGCmko6hgY6BjpE5yAT8SixiY2sB",
                 "desc": "[친밀도 301] 산토 만지_잘 익은 이국의 곡주 10개 선물하세욤",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372599541",
                 "name": "루툼 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43312",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer284830Ca-XrVHSUSoB8m1ebWh4tXXNm-bGN3N32AEFk4GCaaVARoGSVXS0rrG5ibGpiY6ukZG5gaVRbKyOUjlQwduuHa8X9ABJBZB5c1uAyrNBypGNzyvNyYnVAQotXvG2Y4_Cm0WtbxZuVNIxMTAAib6d1KDwen8PUKXCm1lT3iyYqqRjAZSJrQUA",
                 "desc": "[친밀도 401] 마에리_앨리언 의지 - 용의 감시자 - 믿음의 탄생 - 어둠 - 의지의 / 흥미, 호감이 20 이하일때만 진행하시고 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372599541",
                 "name": "임프 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43412",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5c2sGUo6SiVAjs2rDQ2vtq5509z4Zu4OO6BgMlAwrRTIKFCyio7WNbIwNTK21NE1Mja3NDaPjdVRKgcZsWnBm2lbFF4v73gztwWoNhukFm5wXmlOTqxOtNKbeS1vp7QovFnU-mbhRiUdcwOD2NhaAA",
                 "desc": "[친밀도 701] 비욘_흥미/호감 30미만으로 나올 때 엘리언 - 믿음 - 어둠 - 용의 감시자 - 의지의 / 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372599541",
                 "name": "만샤 고블린 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50461",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu24PWGKa8XdCjpKJUA-TZvmye8nT5D4dXGDW8WTFB4taXh9bI1dkDJZKBkXgqQUaBkFR2ta2xhaGRspKNraGJuaWEUG6ujVA4yrWvH6wU9QFLh9fKON3NbgMqzQcqRrckrzcmJ1YlWer28503zEoVXmxe83jHl9bINCm8Wtb5ZuFFJxyA2thYA",
                 "desc": "[대화] 토바레_대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372599541",
                 "name": "메기맨 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43505",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1mz-sNGxRer5zyaseG18tXKOkolQCFgVQykCoE0gVKVtHRusZGJhZm5jq6hgbGRsYWsbE6SuVA-Tc797ztm_FmBkhbNkgdFvPySnNyYnWAMjAhhTeLWt8s3KikYwAW3tao8Gbnljdzt7yZ2vKmaYPCmwVT3zQ3KukYGWDKK7ydseNNxwwlHWNTiGTTCiySppYGsbG1AA",
                 "desc": "[대화] 물배 메기맨_대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372599541",
                 "name": "트롤 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42004",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO1583mFiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio7WNTIxMjQ10dE1MTUwMImN1VEqB5mwc8_bvhlvZqwAKssGKYObmVeakxOrE630tmvH64VLFN4san2zcKOSjrmBAUj01fYWoITCm2k7XvdOVdIxAYrG1gIA",
                 "desc": "[친밀도 701] 알쳄_조잡한 트롤 요리대 - 굴복한 쿠로토 정예병 - 어린 트롤소 - 트롤움집_지식이 없다면 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372599541",
                 "name": "엘프 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43409",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5vWyNa_7W14v3fJ6_R4lHaUSoKjNm51bXi_veNO95PWOHoU3LRvfzN1hB5RLBsrlA-kCJavoaF1jE3MzYyMdXSNTU3MT49hYHaVyoPzbrh2vF_QASQWQCXNbgMqzQcoxrcorzcmJ1YlWejN9xtspLQpvFrW-WbhRScfEwCA2thYA",
                 "desc": "[친밀도 401] 넬리도르민_해골늑대 - 마녀탑 - 해골 - 해골전사",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372599541",
                 "name": "해달 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43405",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45vWyNW-mT1DSUSoB8m3ezFv4duaUN82Nb-busAMKJgMF0_OAjAIlq-hoXWNjAyNjUx1dIzNjCzOz2FgdpXKggtebFryZtkXh9fKON3NbgGqzQWqRzc4rzcmJ1QEKTd3yunuNwptFrW8WblTSMTUwiI2tBQA",
                 "desc": "[친밀도 501] 크리에_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372599541",
                 "name": "자이언트 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50891",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu_5vXOljczlrzpWqKko1QCFLJ5s3PP274Zb2asUHjTPefN1I7X_TNfL99pB5ROBkrnA-kCJavoaEsDU0MDHV0TY1MLM6PYWB2lcqDsm-kT3szdo_B6ecebuS0KQKXZIKVo1uSV5uTExtYCAA",
                 "desc": "[친밀도 501] 포비오스(하이델 라라 뒤 황금 두꺼비 여관)_올리비아 - 농장의 마녀 - 벨리아영웅 - 요리사 풍채 - 벨리아 특산품- 거장 로메룬",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773372599541",
                 "name": "드워프 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char43442",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt1xuudLW-mz1DSUSoB8oFUMpAqBNIFSlbR0bpGBoamRgY6ZsaWFrGxOkrlQMnX2xpfb2tQeL0BiNt638xbClScDVKMbFpeaU5OrE600uvJc97M7nk7pUXhzaLWNws3KumYGhiATCoE63gzd8brRRsUXm_qeDtjh4IxUA5oWKaSjqWljoGOkSnQzloA",
                 "desc": "[친밀도 501] 하비엘_에두아르트 - 다니엘 스티미 - 루올로 그레베 - 아쉬로그 - 마르얀 페로 - 린지야바 허바",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773372599541",
                 "name": "샤이 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wzutla95MbVHSUSoB8m1er9nyZvpahVdbGoDidkDRZKBoSRGQUaBkFR2ta2huam5gomNiaW5mGRuro1QOlH47pQdszgaF18s73swFmZUNUoxsel5pTk6sTrTSm-Ylb-ZuUXizqPXNwo1KOhYGBiBTCsHK38yd8XoR0JBNHW9n7FAwNjUwAJqUqaRjaGCgY6BjaGgeG1sLAA",
                 "desc": "[친밀도 801] 로리아_베어마을/크리오마을/트렌트마을의 종족 지식을 얻은 후 진행하면 편합니다만...삼각 유적 나무 - 얼굴 유적 나무 - 큰 원통 유적 나무 - 원형 유적 나무 - 작은 거미",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773372599541",
                 "name": "수인 종족",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42108",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dY09CsJAFISvsrx6A6vmxwTxImErKzFEBcVCLIWgwdZFjGhI1MJCxSKCN9q3d_DF3mqKb-abOcQQgNkWunzpS8rMRuljgus9qgI4TAh28P3R5xuuCoaZMrsUD2WXWI_YkHIEQRhaTdezhc0tx297rpQcZoRpSUJUV6oN6trfp3gaRZKHgInCrGKYL_H0AO4JUbvGvy296_zO9DMxqmItxxGk7QO3fZ8L3pBy8QU",
                 "desc": "[친밀도 701] 헤르만 페레시오_엘리언의 의지 - 용의 감시자 - 믿음의 탄생 - 회개의 길 - 죽음 그 후 - 대도시의 종소리 - 어둠속의 악신들_솔직히 종족 지식들은 답이 없습니다. 전 대부 인사로 했어요 그게 정신건강에 이롭습니다._인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1194,84 +1194,84 @@
               {
                 "id": "npc_auto_0_1773372611252",
                 "name": "발렌시아와 메디아",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28482sDa-nTFF4va3hdfeS10u3KOkolQBlbN5MX_umac2rDQ12QJFkoEg-kC5QsoqONjQxMDO21DE0MLc0sYjViTY0tTC2NNExNDY3NAFyjU0tDQ0tdXTNDM0NDGJjdZTKgZqBerNBerHbmFeakwPUqfR6w5zXC3redM95M7XlzcwGhdcrpwBVAjlKOkamQLNqAQ",
                 "desc": "[친밀도 251] 마우디 부아르_알티노바는 제정신이 없습니다_인사는 사전 지식이 필요가 없지!_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372611252",
                 "name": "낡은 악습",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50540,rdate=1781482604567",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8rZjjZKOUgmQY_O6p-HNwo1v5i19M3eGwpsZja_XAKl5E97M3fJm2o63XTsUILJ2QPXJQPX5QLpAySo62tDIzMLQQgdEGRjFxuoolQNlgZLZIEm4HXmlOTmxOtFKr5sWvpnboPBmauubrq1KOkaGBiDRt41rQFbt3AK2e9uUN4tagXwlHVNTg9jYWgA",
                 "desc": "[친밀도 211, 551] 탄투_세제크 사냥꾼 - 칠흑 추적자의 밀서 - 해골 골렘의 주술 - 카마실브의 의식II - 카마실브의 의식I - 야만족이 그리는 수상한 문양 - 카마실브의 의식III - 카마실브의 의식V_지식이 없다면 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372611252",
                 "name": "크자카의 추종자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50540",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8rZjjZKOUgmQY_O6p-HNwo1v5i19M3eGwpsZja_XAKl5E97M3fJm2o63XTsUILJ2QPXJQPX5QLpAySo62tDIzMLQQgdEGRjFxuoolQNlgZLZIEm4HXmlOTmxOtFKr5sWvpnboPBmauubrq1KOkaGBiDRt41rQFbt3AK2e9uUN4tagXwlHVNTg9jYWgA",
                 "desc": "[친밀도 211, 551] 탄투_세제크 사냥꾼 - 칠흑 추적자의 밀서 - 해골 골렘의 주술 - 카마실브의 의식II - 카마실브의 의식I - 야만족이 그리는 수상한 문양 - 카마실브의 의식III - 카마실브의 의식V_지식이 없다면 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372611252",
                 "name": "흩어진 신념, 슈라우드",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44135",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05vXSLa-Xdyi8mdryurtHSUepBChs86ar4_XcPW9mbXg9eY7Cqx0bQOq6Vyi82rrhzbyldkBVyUBV-UC6QMkqOtrIyNTQ0EJH19zc3NQiVifa2NTYyALENzQ0M4iN1VEqB6p-29zwetmat1NaFIDWvZnbAtScDdKMxQ15pTk5QGOU3s5d-WbaljfLWxTedC943TpBRwHZXUo6RqZA02sB",
                 "desc": "[친밀도 251] 사르마 아닌_신학II 필요_신의 계승 - 존재와 속성 - 자연으로 돌아가다 - 작은신, 아술라 - 아알에게 묻다 - 신을 섬기는 예의_인사는 사전 지식이 필요가 없지!_지식이 없다면 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372611252",
                 "name": "지식의 대화",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50564",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15c3cHQqvtu94vaDjzdwtryfPUdJRKgHK2LzavOB1T8ObuTMU3nZ3KAAl3szueTulReHNwo1v5i21AypLBirLB9IFSlbR0YZGJmZG5jrGBsbGxrGxOkrlQEmgXDZIDrs1eaU5ObE6QMnlDW-654IsAtr3duYUJR0jE4PY2FoA",
                 "desc": "[친밀도 251] 아인 그레이드_역사II 필요_알티노바는 제정신이 없습니다_인사는 사전 지식이 필요가 없지!_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372611252",
                 "name": "바리즈 3세의 망명",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44022",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_xeuJE5R0lEqAHJtXmxe82tH5dlLHm-bGN3N32AHFk4Hi6XlARoGSVXS0sbmZpbmxjq6pgYGJRWysjlI5yIypPW-7N7xu3fF6wxSgwmyQQrjBeaU5ObGxtQA",
                 "desc": "[메인 의뢰] 왕자의 망명 요청_메디아 메인퀘 미셔야합니다.",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372611252",
                 "name": "발렌시아 사절단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45104",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWh4XV3j8KbqS1vupYo6SiVAMVs3uzc8ra5ReHV1g2vtzUo6Cq8nTvx7cQ5rzdNUXgzbylQ1A6oMBmoMB9IFyhZRUebGllaGhrqGJmaW1jExuoolQMlX69a8XrejDdTexReb5jyZt6E10u3AJVng5Sj25pXmpMTG1sLAA",
                 "desc": "[친밀도 551] 가닌 아스_누누히 얘기하지만 알티노바는 제정신이 없습니다_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372611252",
                 "name": "울림의 땅에서 온 세제크",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44029",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt9yZu5e14vW6Oko1QC5Nu8aet5vXzJm50zXu3YYAcUTAYK5gPpAiWr6GhjMxMjUxMdXXNjUwOT2FgdpXKg7JupPW-7N7xu3fF6wxSgwmyQQmRz80pzcmJ1opXezNrxetmeN3NnKLye2vpm-oQ3LXMU3sxYofCmZcebBXPeNgKVGhoZxMbWAgA",
                 "desc": "[친밀도 121] 헤일리_메디아 상인 연합 - 바리즈 3세의 망명 - 센 상인회 - 알티노바의 지도자_정치IV 필요_인사는 사전 지식이 필요가 없지!_지식이 없다면 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372611252",
                 "name": "알티노바의 지도자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44017",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5PXiFa-7lyi8ad2ipKNUAhSzeb1yyuspU95MbVF4M33D26krFd40N76Zu-PtrJ4385baAVUlA1Wl5wEZBUpW0dHGppYGBmY6umaGlkamsbE6SuVA6TdTe952b3jduuP1hilAhdkghei25ZXm5MTqRAPV7nm9vOfN3BkKb-a0vJ0xUUnHzMAgNrYWAA",
                 "desc": "[메인 의뢰] 알티노바의 지도자_의뢰 완료 시 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372611252",
                 "name": "무너진 왕정",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44138",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274fXOljfNS5R0lEqAfJs3cxa8WdD4ZnmDwpt5E99Mb321pcEOKJcMlMsH0gVKVtHRhqYmJhamOoaGBhZmsbE6SuVASaBcNkgO2cS80pycWB2g0Jotr1s63ixvUXgzc-qbBVOVdIzNDWJjawE",
                 "desc": "[친밀도 371] 데비샤_역사II 필요_인사는 사전 지식이 필요가 없지!_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372611252",
                 "name": "메디아 상인 연합",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44022",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_xeuJE5R0lEqAHJtXmxe82tH5dlLHm-bGN3N32AHFk4Hi6XlARoGSVXS0sbmZpbmxjq6pgYGJRWysjlI5yIypPW-7N7xu3fF6wxSgwmyQQrjBeaU5ObGxtQA",
                 "desc": "[메인 의뢰 분기] 메디아 메인의뢰 분기_알티노바를 위하여_선택 후 네루다 셴 퀘스트[메디아 상인회] 연속 퀘스트 중 쿨두와 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372611252",
                 "name": "셴 상인회",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44006",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pxasNDa-XblHSUSoB8m3edMx4s2Dqm-bGN3N32AEFk4GCyUVARoGSVXS0sZmBhbGFjq65gYWJWWysjlI5UPrN1J633Rtet-54vWEKUGE2SCGywXmlOTmxsbUA",
                 "desc": "[대화]벨가르와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1292,98 +1292,98 @@
               {
                 "id": "npc_auto_0_1773372620927",
                 "name": "이야기의 비약",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XcwxCsIwFMbxq4Q3R2hNkbaIFymZBBdLcbA4iGAxguDSocEuKQ6KS4cOVSLUCzWvdzCubo_f-_NtIYEQTFGYoyZGdYMsgcLa2rRv9v2zxkOGSs8szi0uUnusIIwiFnjuxKcj12O-xzinsLF_lMK8BDGPEyph0-Uv_Z9P0jjm1HKZE3O-mbsmeM0owSrHS4NVPcgW6Nh1fhGqFmXX6wZVScxboPwAZYHD-e4L",
                 "desc": "[친밀도 211, 391] 디노 라하_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372620927",
                 "name": "진기한 발견, 희귀한 상자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44204",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej2v5_XCOUo6SiVAjs2beQvfzpzyprnxzdwddkDBZKBgeh6QUaBkFR1tbGFuamauo2toYmRkYBIbq6NUDpR_M7Xl9bYWhdfLO97MbQEqzQYphZubV5qTE6sTrfRqZw9QxavtDQpA0193r9BRgKh4M3eGwpsFU19v3qKkY2wAUvlmecurHRveTp2j8HrDnFeb1ugovJ27BqgRJAJy2bwJSjpGhgaxsbUA",
                 "desc": "[친밀도 211] 람로_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372620927",
                 "name": "야만의 위협",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44017",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5PXiFa-7lyi8ad2ipKNUAhSzeb1yyuspU95MbVF4M33D26krFd40N76Zu-PtrJ4385baAVUlA1Wl5wEZBUpW0dHGppYGBmY6umaGlkamsbE6SuVA6TdTe952b3jduuP1hilAhdkghei25ZXm5MTqRAPV7nm9vOfN3BkKb-a0vJ0xUUnHzMAgNrYWAA",
                 "desc": "[친밀도 601] 네루다 셴_낡은 - 지도자 - 흩어진 - 셴 - 무너진 - 울림",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372620927",
                 "name": "황금 사막",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44020",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9xpuuJW_mdCjpKJUA-UAqGUgVAukCJavoaGNzSwsTQx1dExMzY9PYWB2lcpCmqT1vuze8bt3xesMUoMJskEJkk_JKc3JidaKV3s5c-WpHh8KbpjWvl3cq6ZgYGMTG1gIA",
                 "desc": "[친밀도 401] 엘스윈_지식의 대화 - 셴 상인회 - 낡은 악습 - 메디아의 지도자 - 발렌시아와 메디아 - 울림의 땅에서 온 세제크_알티노바에서 이정도면 혜자",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372620927",
                 "name": "전략은 단순하다",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44021",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNrw-vJc14vW6Oko1QC5AOpZCBVCKQLlKyio43NLcwMTHV0TcwtDQxiY3WUykGapva87d7wunXH6w1TgAqzQQqRTcorzcmJ1QEKLWh5PW_rm7kNCq-7V7zpmPN26ozX3UuUdIyARgGlX21e8GbWlLdT5yi8nbny9Zotb5Y3KOmYGAOtqQUA",
                 "desc": "[친밀도 201, 431] 우드리_툴렘 - 벨로시-헤일리-모아디-냐비-제미 드리커_친밀도 300 이후로는 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372620927",
                 "name": "알티노바의 투기장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44009",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN16uuJMxTezJvwZnaDko5SCVDM5tWODW86FrzaOuHVlgY7oGAyULA4G8goULKKjjY2NzQyNtPRtTAwMDeOjdVRKgeb0_O2e8Pr1h2vN0wBKswGKUQ3PK80JydWJxpF7Zu5MxTedqwB2ThvqZKOsYFBbGwtAA",
                 "desc": "[친밀도 301] 텔쉬르_인게임 밤 시간 출몰_압둘 자움_낮시간 출몰_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372620927",
                 "name": "고요한 황무지",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44021",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNrw-vJc14vW6Oko1QC5AOpZCBVCKQLlKyio43NLcwMTHV0TcwtDQxiY3WUykGapva87d7wunXH6w1TgAqzQQqRTcorzcmJ1QEKLWh5PW_rm7kNCq-7V7zpmPN26ozX3UuUdIyARgGlX21e8GbWlLdT5yi8nbny9Zotb5Y3KOmYGAOtqQUA",
                 "desc": "[친밀도 201, 431] 우드리_툴렘 - 벨로시-헤일리-모아디-냐비-제미 드리커_친밀도 300 이후로는 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372620927",
                 "name": "또 다른 적, 자연재해",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XcwxCsIwFMbxq4Q3R2hNkbaIFymZBBdLcbA4iGAxguDSocEuKQ6KS4cOVSLUCzWvdzCubo_f-_NtIYEQTFGYoyZGdYMsgcLa2rRv9v2zxkOGSs8szi0uUnusIIwiFnjuxKcj12O-xzinsLF_lMK8BDGPEyph0-Uv_Z9P0jjm1HKZE3O-mbsmeM0owSrHS4NVPcgW6Nh1fhGqFmXX6wZVScxboPwAZYHD-e4L",
                 "desc": "[친밀도 211, 391] 디노 라하_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372620927",
                 "name": "논리적인 전달자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44035",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZvuOQqvNy15s3-Dko5SCVDM5tXGDa_nzXjT1vNm3lI7oGAyUDC1AsgoULKKjjY2MzGxMNbRNbewMLaMjdVRKgdKv5na87Z7w-vWHa83TAEqzAYpRDc8rzQnJ1YHKNy65_WyNW8WNL6Zu0PhzYKW191r3syboKRjaGQAkn6zvOFN91yFN80geSUdY3OD2NhaAA",
                 "desc": "[친밀도 121, 371] 루시 벤쿰_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372620927",
                 "name": "메디아의 피난민",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44025",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetux4dXGDUo6SiVAjs3rphmvF69427LhzfKGVzs22AHFk4HiaalARoGSVXS0sbmRqYWhjq6RuYG5ZWysjlI5UPrN1J633Rtet-54vWEKUGE2SCHc4LzSnJxYnWil1yunvJ4y5c3UljdzZyi8nbLnddOc1-v3KOlYGMTG1gIA",
                 "desc": "[친밀도 81] 툰거_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372620927",
                 "name": "사라진 부유층",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44010",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_wZu5W143zVDSUSoB8m1er9nyZvpahVdbGl4vW2MHFE0GipYUARkFSlbR0cYmhoYmBjq6ZiYWFmaxsTpK5SBDpva87d7wunXH6w1TgAqzQQqRTc4rzcmJ1QEKNa15PXfPm-UtCq-3NbyZs-DNjq1KOkZGBiC518s73sza8HrKFJDc6-4lr5dueTN3hsLbtq1vNmxQ0jGxMIiNrQUA",
                 "desc": "[친밀도 221, 481] 쿠이나_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372620927",
                 "name": "지식 상인",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44035",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZvuOQqvNy15s3-Dko5SCVDM5tXGDa_nzXjT1vNm3lI7oGAyUDC1AsgoULKKjjY2MzGxMNbRNbewMLaMjdVRKgdKv5na87Z7w-vWHa83TAEqzAYpRDc8rzQnJ1YHKNy65_WyNW8WNL6Zu0PhzYKW191r3syboKRjaGQAkn6zvOFN91yFN80geSUdY3OD2NhaAA",
                 "desc": "[친밀도 121, 371] 루시 벤쿰_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372620927",
                 "name": "마우디 부다르의 통찰",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44010",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_wZu5W143zVDSUSoB8m1er9nyZvpahVdbGl4vW2MHFE0GipYUARkFSlbR0cYmhoYmBjq6ZiYWFmaxsTpK5SBDpva87d7wunXH6w1TgAqzQQqRTc4rzcmJ1QEKNa15PXfPm-UtCq-3NbyZs-DNjq1KOkZGBiC518s73sza8HrKFJDc6-4lr5dueTN3hsLbtq1vNmxQ0jGxMIiNrQUA",
                 "desc": "[친밀도 221, 481] 쿠이나_인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372620927",
                 "name": "알티노바의 건설",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1yyuvNWxRer9nyeu6e101zlHSUSoDCNq97Gt7MWwpCc7fYAQWTgYLFuUBGgZJVdLSxmZGZqYmOrrmBiaVFbKyOUjlQ-s3UnrfdG1637ni9YQpQYTZIIRbz80pzcmJ1olGUv5k7Q-HVxi1vWpYo6RiaGsTG1gIA",
                 "desc": "[친밀도 151] 메보 무라난_마리암 - 아벳 - 벨가르 - 라쉬르 - 네루다 - 넬로플",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1404,63 +1404,63 @@
               {
                 "id": "npc_auto_0_1773372631109",
                 "name": "굴뚝 청소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44623",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1yyuulW17v6FHSUSoB8m3ezFvzunvFm6Y1dkCRZKBIPpAuULKKjtY1MjE2NTbX0TU1NTI3iY3VUSoHSr_Zuedt34w3M1YAlWWDlCEbmVeakxMbWwsA",
                 "desc": "[의뢰] 메르브 맞은 편 공방직원에게 <더러워진 굴뚝 청소> 의뢰 진행 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372631109",
                 "name": "꽃을 꺾는 아이들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42017",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PY29DsFQFMdf5ebMt9KrlSLiCbzBzV1YiKYh8TGIQZQ0CAOiSzfEYFMJggfqPd7BqcF2zv_j9x-AB0XAra8PMXDo0FPCzQm3OxyPMLqVSayRWK_S0YKilEbWzgvhcMMqOGZWKQ79lHB_fpYhhieKNdPYn-l1XVdxCXpyIx5GIdPzvT6eGcYBThfAbdNM_eQ1xshnyeOtZxtGbYxivd4DF-TTSvtHlcnl-tktlKz0MlZOsf8uwyDUK5_mG1RxTC6oqNTwCw",
                 "desc": "[친밀도 101] 씨앗상인 아르_비테온스 벨루치 - 사미어 - 레오나 - 산피요른 - 바호 라데리치오",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372631109",
                 "name": "도시의 외침꾼",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42031",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45fXcPUCk8KZ7zpvuJa-XrXkzteV16w4lHaUSoLzNm42tb5ob38zdYQcUSQaKpOcBGQVKVtHRukYmRoZmxjq6JsZmZpaxsTpK5UD5Nzv3vO2b8WbGCqCybJAyfHbklebkxOoAlUzpeb1wzutlGxReL-94M7dFScfYwAAk8bq_BaRp7gyFNzN3vNm54tW-PUo6hkC52FoA",
                 "desc": "[의뢰 or 친밀도 101] 클라라 시실리아노_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372631109",
                 "name": "어린 장사꾼의 저녁",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42138",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hypuuJW_2NLyZ2qHweumM18vWKukolQBlbN7OXfN6-dw3cxveTut8M2-pHVA8GSieD6QLlKyio3WNTE0MLIx1dIGkiVlsrI5SOVD6zc49b_tmvJmxAqgsG6QMuxV5pTk5sTrRSm-bW952b3jd3QFUovB6_Z63s3qUdAwNDGJjawE",
                 "desc": "[의뢰] <씨앗 상인> 아르_칼페온 창고지기 바스케안 류릭에게 <도시의 꽃밭>의뢰를 받고 진행하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372631109",
                 "name": "기도하지 않는 자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42020",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3d8XrTgjddS5R0lEqAfJs3U_e-2dLxprnxzdwddkDBZKBgRhKQUaBkFR2ta2RmYGpmqqNrYmJuYBQbq6NUDpR_s3PP274Zb2asACrLBilDNjavNCcnNrYWAA",
                 "desc": "[의뢰] <약초 상인> 니베스_의뢰 누구를 위한 종소리인가? 진행하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372631109",
                 "name": "사치로 그리는 체면",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XTjNebVryeu0cBRC1e8WbnDCUdpRKgpM2bLbNf9zS8aW58M3eHHVAwGSiYngdkFChZRUfrGpkYGhqb6-iamFgaG8XG6iiVg0zcuedt34w3M1YAlWWDlOG0I680JydWByjftAbIf71wjsKr7TteL1vzumuKwptNW16v3KKkY2xgAFLyelXrmxkdOgpvts55O7vlzdwZCm9aFrxtnqukYwpUEFsLAA",
                 "desc": "[친밀도 301, 501] <촛대 상인> 안나벨라 벨루치_릴베인 - 알프레도 롬바르디 - 라일리나 - 게이브릴 - 게라노아 - 카노바스",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372631109",
                 "name": "수공예 장인들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42028",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15-2UltcLOl73tyi8Xrjm9YYpr5dueT1lipKOUglQ3uZNW8-b_QteL1vzprnxzdwddkDxZKB4eh6QUaBkFR2ta2RiamBuoqNrYmxhZhIbq6NUDjJ35563fTPezFgBVJYNUobPprzSnJxYnWhkTaYGBrGxtQA",
                 "desc": "[대화] <소쿠리 상인> 알프레도 롬바르디와 대화로 획",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372631109",
                 "name": "최고의 사치품",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42107",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZtlExTe7NzyeumWt80NSjpKJUBhm1ebF7za0fl2Useb5sY3c3fYAcWTgeLpeUBGgZJVdLSukYmFpbGFjq65gYWpRWysjlI5UP7Nzj1v-2a8mbECqCwbpAyLBXmlOTmxsbUA",
                 "desc": "[대화] <고급품 상인> 리즐 카르타 왼쪽 무리 귀족 여성, 황토색 옷 입고 있는 여자 귀족과 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372631109",
                 "name": "팔르스 엘리언교당",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42112",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-udLW-mT3nTvETh9YYpb7rnvJnaoaSjVAKUtHm1ecGrHZ0Kb6ctfdO94PXiHoU321cABeyA8slA-XwgXaBkFR2ta2RiaGJsqaNrZmFkZhobq6NUDpR-s3PP274Zb2asACrLBinDaVteaU5OrE600tueKa-XbnnTtUThzfQZr5eteTNtx6utE15371TSMTI1AKl4tanhTVvP26lzFN40bVPSMTUF2lYLAA",
                 "desc": "[친밀도 251, 556] 라비엔샤 바시안_괴물로부터 살아남는 법 - 요리사의 풍채 - 농장의 마녀 - 벨리아 영웅담 - 벨리아의 특산물",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1474,7 +1474,7 @@
               {
                 "id": "npc_auto_10_1773372631109",
                 "name": "노인 광장",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char42125",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9xuulWxReb1rxevGKNztnKOkolQCFbV5t3PB63ow3bT1v5i21AwomAwVTK4CMAiWr6GhdI1MzU1NDHV1jQzNTy1gdkICBmaGRjq6psaGJEVjAyNjU1FxH18zC2MIsNlZHqRxk2849b_tmvJmxAmhQNsggLPbnlebkAA1Qet26483cHQqvtkwEOkFJx9jAIDa2FgA",
                 "desc": "[친밀도 301] 엘르 벨루치_릴베인 - 라일리나 - 게이브릴 - 카노바스 - 메르브",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1495,105 +1495,105 @@
               {
                 "id": "npc_auto_0_1773372639783",
                 "name": "보람찬 하루의 마무리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44108,rdate=1775817619539",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-vlM5R0lEqAHJvXPQ1v5i0Foblb7ICCyUDB4lwgo0DJKjrayMjIwsRIR9fc3NLUIDZWR6kcKP22ueH1sjVvp7QovF7e8WZuC1BxNkgx3OS80pycWJ1opdebt7ye1_NmwxqFt1NnvF684s3cGSAtr9dsAepX0gGaCFSEbhpIEcg53XOVdAzNgZbWAgA",
                 "desc": "[친밀도 51, 171] 이맘_인사가 답입니다.인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372639783",
                 "name": "갈기족의 짝짓기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50481",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx5uFGxReb1qhpKNUAhSweds84e30GQqvNm54s2CCwqstDa-XrbEDSiYDJfNSgIwCJavoaCMDMwNTEx1dYxNLS-PYWB2lcpBhzSDFb6e0KLxe3vFmbgtQcTZIMYoteaU5ObGxtQA",
                 "desc": "[의뢰] 푸조 벨_푸조벨에게 받는 전사와 궁수 퀘스트 완료시 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372639783",
                 "name": "물텀벙의 유래",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44612",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetMx483cLUo6SiVAjs2beQvfzpzyprnxzdwddkDBZKBgeh6QUaBkFR1tbGBsYmGmo2tobmZqbhgbq6NUDjJhasubriVv-2a8Xrrlzc4dQMXZIMVwk_NKc3JidaKVXq_Z87a14fWmmW_mzlB4M2fB63kzlHTMDAxiY2sB",
                 "desc": "[친밀도 601] 수이_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372639783",
                 "name": "진짜 대장장이",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44019",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274fWmBUo6SiVAjs2bDXtfbV7wZnnDqx0b7ICCyUDB8gwgo0DJKjra2MzE0NxcR9fcxNDEIDZWR6kcKP1mas_b7g2vW3e83jAFqDAbpBBual5pTk6sTrTSm-Utb5bPUXjd0_Bm3lIQmrtFScfQHGhILQA",
                 "desc": "[친밀도 171] 데베_선물하세요_벌꿀주 약 20개 or 비상하는 날개의 비약 약 5~10개",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372639783",
                 "name": "고대 문자 장식",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44005",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1pweuFc950z1HSUSoB8m1ebWh4tXXNm-bGN3N32AEFk4GCaaVARoGSVXS0sZmRoZGFjq65obmpcWysjlI5UPrN1J633Rtet-54vWEKUGE2SCGywXmlOTmxOtFKrzYveN3ToPB6zY438yYovJm39E33XCUdYxOD2NhaAA",
                 "desc": "[친밀도 341] 베로시_소서러의 기원 - 웨이키드 타하의 특식 - 쿠샤 마을과 돌코뿔소 - 메디아의 작은 종탑_조울증 있습니다_인사가 답일수도?",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372639783",
                 "name": "거미줄 실타래",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44602",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3z-sFPQqvF3S8mbvlzfIGJR2lEqCwzZt5a14v7nnT3Phm7g47oGAyUDA9D8goULKKjjYyNjAzMtIxtzCyMIuN1VEqB5m0f8Gb5iUKr5cDTWoBKswGKcRifl5pTk6sTrTSq40bXq_f8WZJi8Kb7iVvmxtez5uhpGNoaBAbWwsA",
                 "desc": "[친밀도 111 or 의뢰] 일렌 레이지_친밀작 하세요_갈기족의 침입-수습 소서러의 훈련법 I-수습 소서러의 훈련법 III-수습 소서러의 훈련법 II-나데르 액자를 관리하는 방법",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372639783",
                 "name": "웨이키드 타하의 특식",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44605",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN7xZu5W942LXk9eY7C2-aGt1NnKOkolQBlbN7MmvJ62Zo3TWvsgCLJQJHkbCCjQMkqOtrI2NDYxFjHzMLA2CI2VkepHGTS_gVvmpcovF7e8WZuC1BhNkghdvPzSnNyYnWwSr6ZO0PhbdfON91zlXQMDQ1iY2sB",
                 "desc": "[친밀도 111 or 의뢰] 웨이키드 타하_친밀작 하세요_아돌프 - 비알 - 웨이키드 - 이타크",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372639783",
                 "name": "쿠샤 마을과 돌 코뿔소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44607",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15XV_z9spLQqvN7W87u5Q0lEqAQrbvNnS82beUjsgNxnIzQfSBUpW0dFGRmZGxoY65iamBsaxsTpK5SAj9i9407xE4fXyjjdzW4AKs0EKsRicV5qTE6sTrfR65ZTXU6YA5d_MnaHwZt7EN3MbFN4san3bPFFJx9DEAKQExchXm_coAI1SeLN3yuv9U9609SjpGFsYxMbWAgA",
                 "desc": "[친밀도 141, 381] 아돌프 버니_무너진 왕정 - 알티노바의 지도자 - 메디아 상인 연합 - 흩어진 신념 슈라우드 - 크자카의 추종자 - 셴 상인회 - 발렌시아 사절단 - 발렌시아와 메디아",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372639783",
                 "name": "수습 소서러의 연습 상대",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50481",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx5uFGxReb1qhpKNUAhSweds84e30GQqvNm54s2CCwqstDa-XrbEDSiYDJfNSgIwCJavoaCMDMwNTEx1dYxNLS-PYWB2lcpBhzSDFb6e0KLxe3vFmbgtQcTZIMYoteaU5ObGxtQA",
                 "desc": "[친밀도 71 or 의뢰] 푸조 벨_의뢰로 진행하세요_갈기족소굴 거점관리인 푸조 벨에게 받는 갈기족에 대한 이해 퀘스트 완료시 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372639783",
                 "name": "소서러의 기원",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44117",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15e2MPQpvm5a8XrziTdcSJR2lEqCwzdvmhtfL1ryd0qLwennHm7ktCm-WN7zub3kzb4IdUEkyUEk-kC5QsoqONjIysTA119E1NzcxNIuN1VEqB8qi6wcqzgYpxmJhXmlOTqwOUKat503LnNfz17yZO0Ph1Y4Nb2ZPUNIxMTUAy-3c8nrplrfdG95M7VAAqlLSsbAwiI2tBQA",
                 "desc": "[친밀도 451, 801] 아혼 키루스_향이 좋은 차 선물 하세요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372639783",
                 "name": "메디아의 작은 종탑",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44607",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15XV_z9spLQqvN7W87u5Q0lEqAQrbvNnS82beUjsgNxnIzQfSBUpW0dFGRmZGxoY65iamBsaxsTpK5SAj9i9407xE4fXyjjdzW4AKs0EKsRicV5qTE6sTrfR65ZTXU6YA5d_MnaHwZt7EN3MbFN4san3bPFFJx9DEAKQExchXm_coAI1SeLN3yuv9U9609SjpGFsYxMbWAgA",
                 "desc": "[친밀도 141, 381] 아돌프 버니_무너진 왕정 - 알티노바의 지도자 - 메디아 상인 연합 - 흩어진 신념 슈라우드 - 크자카의 추종자 - 셴 상인회 - 발렌시아 사절단 - 발렌시아와 메디아",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372639783",
                 "name": "아알의 축복",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44016,rdate=1775817743374",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerO84W3jmtcr9ryePEdJR6kEKGTzZsGENy0b33QseNO0xg4omAwUzAfSBUpW0dHG5gYmhpY6uiaWlqaGsbE6SuUgU6b2vO3e8Lp1x-sNU4AKs0EK0YzOK83JidUBik5tAap-M3eGwpttU19v3qqkY2RgAJboXvBmbovCm5Y1r3ZseN01ReHNjA6gMiUdE0OE_AyFV5tb3nTtVNIxNzWIja0FAA",
                 "desc": "[친밀도 201, 401, 751] 지크먼드_메디아 유일한 상대적 정상인_바위 - 황야 - 방어참호 - 강철방패_300이후 부터는 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372639783",
                 "name": "이냐르의 간식",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44119",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-vmCa-XblHSUSoB8m3ebNj7avOCN8sbXu3YYAcUTAYKlmcAGQVKVtHRRobmZqamOrrmFgbmhrGxOkrlQOm3zQ2vl615O6VF4fXyjjdzW4CKs0GKkQ3PK83JidVBEnozd4bCqw0tb7rnKukYGRvExtYCAA",
                 "desc": "[친밀도 or 의뢰] 이냐르_그냥 의뢰로 얻으세요_요리 초급6_이냐르에게 받는 이냐르의 간식 퀘스트 완료후 획득_흑설탕 10개 + 요리용생수 1개 가열하기=흑설탕 덩어리",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372639783",
                 "name": "타리프 소원성취 부적",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44002,rdate=1775911714943",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5vONa-XblHSUSoB8m3ezFvzenHPm-bGN3N32AEFk4GC6XlARoGSVXS0sampqYmpjq65oaWZQWysjlI5UPrN1J633Rtet-54vWEKUGE2SCGywXmlOTmxOtFKb5sbXi9b83ZKi8Kbtp43sye8adn4ZvsKhdfbGt4saFTSMTIGmlgLAA",
                 "desc": "[친밀도 231] 라쉬르_물텀벙마을의 유래 - 수습 소서러의 연습상대 - 소서러의 기원 - 웨이키드 타하의 특식 - 쿠샤 마을과 돌 코뿔소 - 아알의 축복 - 메디아의 작은 종탑 - 거미줄 실타래",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773372639783",
                 "name": "타리프 마을의 장식",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44108,rdate=1775817619539",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-vlM5R0lEqAHJvXPQ1v5i0Foblb7ICCyUDB4lwgo0DJKjrayMjIwsRIR9fc3NLUIDZWR6kcKP22ueH1sjVvp7QovF7e8WZuC1BxNkgx3OS80pycWJ1opdebt7ye1_NmwxqFt1NnvF684s3cGSAtr9dsAepX0gGaCFSEbhpIEcg53XOVdAzNgZbWAgA",
                 "desc": "[친밀도 51, 171] 이맘_인사가 답입니다.인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1614,63 +1614,63 @@
               {
                 "id": "npc_auto_0_1773372648971",
                 "name": "아알의 평화",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44611,rdate=1775817699871",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuudLW9mLFHSUSoB8m3ebOl5M2-pHZCbDOTmA-kCJavoaGMDYzNjcx1dQ3NTU0uj2FgdpXKg9JupLW-6lrztm_F66ZY3O3cAFWeDFCObmleakxOrEw1WOrXnzdwZCm_7O9_OnKKkY2hhEBtbCwA",
                 "desc": "[친밀도 181] 바비오_신학 지식 4개 이상_아알에게 묻다 - 존재의 속성 - 경험의 다양성 - 신의 계승",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372648971",
                 "name": "존재와 속성",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50568,rdate=1775817728167",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV569vGLa_nr3k9eY6SjlIJUMjmbfOEt9NnKLzauOHNggkKr7Y0vF62xg4omQyUzEsBMgqUrKKjjUwNTU0sdAxNzA2MTWJjdZTKgdJv9i9407xE4fXyjjdzW4Aqs0Eq0SzJK83JidWJVnqzcMubeWvezGxQeNPW-6Zlo5KOkalBbGwtAA",
                 "desc": "[친밀도 251] 공클러드_경제II 최소 8개 이상. 그러므로 인사가 답입니다.인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372648971",
                 "name": "신의 계승",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44016,rdate=1775817743374",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerO84W3jmtcr9ryePEdJR6kEKGTzZsGENy0b33QseNO0xg4omAwUzAfSBUpW0dHG5gYmhpY6uiaWlqaGsbE6SuUgU6b2vO3e8Lp1x-sNU4AKs0EK0YzOK83JidUBik5tAap-M3eGwpttU19v3qqkY2RgAJboXvBmbovCm5Y1r3ZseN01ReHNjA6gMiUdE0OE_AyFV5tb3nTtVNIxNzWIja0FAA",
                 "desc": "[친밀도 201, 401, 751] 지크먼드_메디아 유일한 상대적 정상인_바위 - 황야 - 방어참호 - 강철방패_300이후 부터는 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372648971",
                 "name": "경험의 다양성",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50549,rdate=1775817763992",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1qzdvmBoU3U1veti1Q0lEqAYrZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgBJZOBknkpQEaBklV0tJGBqamRsY6ukYGhsWFsrI5SOVAaaBhQ8dspLQqvl3e8mdsCVJwNUoxuUV5pTk6sTrTSq017gVa9mTtD4XX3kjfTJr5p2aikY2RqEBtbCwA",
                 "desc": "[친밀도 251] 몬타 아토_신학II 지식 6개 필요_아알에게 묻다 - 존재의속성 - 자연으로 - 작은신 - 신의계승 - 신을섬기는",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372648971",
                 "name": "아알에게 묻다",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50550,rdate=1775817785106",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XTDIXXyzteL-hQ0lEqAYrZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgBJZOBknkpQEaBklV0tKGlqYWZsY6RiYm5SWysjlI5yLj9C940LwEZ92ZuC1BhNkghuiV5pTk5sTog4ZY3U3veTJ_walOPwus1u193L1HSMTI1iI2tBQA",
                 "desc": "[친밀도 251] 안나 마레_악마녀석 같으니라고...인사가 답입니다.인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372648971",
                 "name": "자연으로 돌아가다",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50548,rdate=1775817801103",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U3XktfzGpR0lEqAfJu3zRPeTp-h8GrjhjcLJii82tLwetkaO6BkMlAyLwXIKFCyio42MjIwMrDUMbE0j43VUSoHGbR_wZvmJQqvl3e8mdsCVJYNUoZsfF5pTk6sTrTS20m9b2ZNeTN3hsKb5sY3y6cq6RgZGoAk3syb8Gb6hjdz9rxeOEfhdX8PUO-rDQ2vu5co6ZiYGsTG1gIA",
                 "desc": "[친밀도 211, 451] 아스란_메디아의 모험일지III-수습소서러의 훈련법 1,2,3 획득 후 진행_수습소서 1- 수습소서 3 - 수습소서 2 - 나데르 액자",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372648971",
                 "name": "풍요의 상징",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50548,rdate=1775817801103",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U3XktfzGpR0lEqAfJu3zRPeTp-h8GrjhjcLJii82tLwetkaO6BkMlAyLwXIKFCyio42MjIwMrDUMbE0j43VUSoHGbR_wZvmJQqvl3e8mdsCVJYNUoZsfF5pTk6sTrTS20m9b2ZNeTN3hsKb5sY3y6cq6RgZGoAk3syb8Gb6hjdz9rxeOEfhdX8PUO-rDQ2vu5co6ZiYGsTG1gIA",
                 "desc": "[친밀도 211, 451] 아스란_메디아의 모험일지III-수습소서러의 훈련법 1,2,3 획득 후 진행_수습소서 1- 수습소서 3 - 수습소서 2 - 나데르 액자",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372648971",
                 "name": "작은 신, 아술라",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50551,rdate=1775817841009",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwuu5e14v73jTtUThzc4tbzoWAPlKOkolQEmbt80T3k6fofBq44Y3CyYovNrS8HrZGjugZDJQMi8FyChQsoqONjIxNjW21NE1Nzc1MoiN1VEqB0q_bQYpfjulRQFk-NwWoOJskGKcNuaV5uTE6oDkJ76Z26DwpnuBjsKbqS0waRNjoNG1AA",
                 "desc": "[친밀도 431] 자라마스 카술라_교양3 지식들 필요_소서러의 기원 - 웨이키드 특식 - 쿠샤 마을과 돌 코뿔소 - 메디아 종탑",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372648971",
                 "name": "신을 섬기는 예의",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char44016,rdate=1775817743374",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerO84W3jmtcr9ryePEdJR6kEKGTzZsGENy0b33QseNO0xg4omAwUzAfSBUpW0dHG5gYmhpY6uiaWlqaGsbE6SuUgU6b2vO3e8Lp1x-sNU4AKs0EK0YzOK83JidUBik5tAap-M3eGwpttU19v3qqkY2RgAJboXvBmbovCm5Y1r3ZseN01ReHNjA6gMiUdE0OE_AyFV5tb3nTtVNIxNzWIja0FAA",
                 "desc": "[친밀도 201, 401, 751] 지크먼드_메디아 유일한 상대적 정상인_바위 - 황야 - 방어참호 - 강철방패_300이후 부터는 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1768,21 +1768,21 @@
               {
                 "id": "npc_auto_0_1773372672386",
                 "name": "사막 무역의 증표",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50888",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15W3Hmjdztyi83jDn9dy9b7qWKOkolQBlbEACC3redM8BqlF4s3PL2-YWhVdbN7ze1mAHVJIMVJIPpAuUrKKjLczNDIx0dE2MDS1NzWJjdZTKQUZPn_Bm7h6F18s73sxtUQAqzQYpxW5jXmlOTmxsLQA",
                 "desc": "무역 장인2, [렙 55] 진실은 침몰하지 않는다 완료, 모래알 바자르와 이벨랍 오아시스 거점 연결, 모래알 바자르 아투이 발락스에게 [황량한 모래벌판의 쉼터] 의뢰 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372672386",
                 "name": "라바니아 상단의 증표",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50888",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15W3Hmjdztyi83jDn9dy9b7qWKOkolQBlbEACC3redM8BqlF4s3PL2-YWhVdbN7ze1mAHVJIMVJIPpAuUrKKjLczNDIx0dE2MDS1NzWJjdZTKQUZPn_Bm7h6F18s73sxtUQAqzQYpxW5jXmlOTmxsLQA",
                 "desc": "무역 장인2, [렙 55] 진실은 침몰하지 않는다 완료, 모래알 바자르와 이벨랍 오아시스 거점 연결, 모래알 바자르 아투이 발락스에게 [황량한 모래벌판의 쉼터] 의뢰 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372672386",
                 "name": "달구 코끼리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45111",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y9u5M14vnKOko1QC5Nu8Xt7xauuaVxta3ixveLVjgx1QPBkoXlwCZBQoWUVHm1oampqa6JhYmBsaxsbqKJWDTFm14vW8GW-m9ii83jDlzbwJr5duASrPBilHtiGvNCcnNrYWAA",
                 "desc": "[의뢰] 세라자드_[별채] 특별한 코끼리의 주인 완료, 첫번째 의뢰 : [별채] 사막의 귀여운 짐꾼, 달구 코끼리_모래알 바자르 <마구간지기> 보흘로, 빈병 10개, 4천만 은화 필요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1824,35 +1824,35 @@
               {
                 "id": "npc_auto_8_1773372672386",
                 "name": "무역학개론",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U33GiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio42NzY1trDQMbQ0NzI0j43VUSoHSgMls0GScJPySnNyYmNrAQ",
                 "desc": "[의뢰] 아심_평화로운 오아시스의 연계 의뢰 완료 후, 마르자나 막사 내부의 책과 상호작용",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372672386",
                 "name": "신 무역로 개척",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U33GiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio42NzY1trDQMbQ0NzI0j43VUSoHSgMls0GScJPySnNyYmNrAQ",
                 "desc": "[의뢰] 아심_평화로운 오아시스의 연계 의뢰 완료 후, 마르자나 막사 입구의 병사에게 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372672386",
                 "name": "사라진 역사, 비단길",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U33GiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio42NzY1trDQMbQ0NzI0j43VUSoHSgMls0GScJPySnNyYmNrAQ",
                 "desc": "[의뢰] 아심_평화로운 오아시스의 연계 의뢰 완료 후, 마르자나 막사 밖의 12시 방향 병사에게 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372672386",
                 "name": "라바니아 상단과 오베린 상단",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U33GiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio42NzY1trDQMbQ0NzI0j43VUSoHSgMls0GScJPySnNyYmNrAQ",
                 "desc": "[의뢰] 아심_평화로운 오아시스의 연계 의뢰 완료 후, 마르자나 막사 앞의 상인에 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372672386",
                 "name": "발렌시아 무역사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45210",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15U33GiUdpRIgx-bNvIVvZ05509z4Zu4OO6BgMlAwPQ_IKFCyio42NzY1trDQMbQ0NzI0j43VUSoHSgMls0GScJPySnNyYmNrAQ",
                 "desc": "[의뢰] 아심_평화로운 오아시스의 연계 의뢰 완료 후, 마르자나 막사 밖의 9시 방향 병사에게 대화로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1873,112 +1873,112 @@
               {
                 "id": "npc_auto_0_1773372681574",
                 "name": "카마실비아의 활, 레인저",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45511",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO14_WmFa-XrXk7pUVJR6kEKGTzZueW18s73nQveb2jR-FNy8Y3c3fYAeWSgXL5QLpAySo6WtfYzMjCxFJH18TE1MDEIjZWR6kcZNzyhrcz5ryZO0Ph1eYFr1etBCrPBilHsyevNCcnVida6dWGCW-657yZN0HhzYwlb6c2KLxt7XnbtUNJx8jSEiT_ev2O14tXAM1ReNvT82rLFoRKiJLYWgA",
                 "desc": "[의뢰] 안벨리프_카마실비아의 활 의뢰 연계퀘스트로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372681574",
                 "name": "발렌시아 점성술",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[상호작용] 발렌시아 6-1번지 1층 문쪽 책장",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372681574",
                 "name": "인간의 점성학",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[상호작용] 발렌시아 6-1번지 1층 문쪽 책장",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372681574",
                 "name": "아알 신화",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372681574",
                 "name": "별을 통해 보는 성격",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[상호작용] 발렌시아 6-1번지 1층 문쪽 책장",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372681574",
                 "name": "별의 움직임",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372681574",
                 "name": "설원의 여섯 마녀",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372681574",
                 "name": "드리간의 계곡",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372681574",
                 "name": "카마실비아 여행기",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372681574",
                 "name": "사막을 넘는 다섯 가지 방법",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372681574",
                 "name": "아알의 숨결이 닿은 곳",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372681574",
                 "name": "오아시스 한 모금",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[상호작용] 발렌시아 6-1번지 1층 문쪽 책장",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773372681574",
                 "name": "모래 폭풍의 아들",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773372681574",
                 "name": "누베르의 그림자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45014",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84vWUKQpv5ix427VDSUepBChm83bmyjfdS94smPNm3kSF100r307qsAPKJQPl8oF0gZJVdLShgamBgZGBjpGBmaGxYWysjlI5yLiOGa_7WxReb5jzekHPm-45b6a2ADVkgzSgW5VXmpMTG1sLAA",
                 "desc": "[상호작용] 황실제작납품 샨디 유트 옆건물 발렌시아 왕궁 소도서관을 뒤져보시면 됩니다_렙56 이상 캐릭으로 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773372681574",
                 "name": "동전 유령",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45331",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2t4fXCOa-XdyjpKJUA-TZvNux9tXnBm-UNr3ZssAMKJgMFyzOAjAIlq-hoQyNzAxNTAx1DczMzC-PYWB2lcqD8m6ktrxd0vJ064828CQpAs97MbQFqyAZpQLYgrzQnJ1YHKNQ_882CFoU3cxa8XrBTScfMwCA2thYA",
                 "desc": "[친밀도] 부로마_아레하자도 정상은 없었던 걸로 기억합니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773372681574",
                 "name": "마법 양탄자와 모래 항아리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45019",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu05M3UPW8b1yjpKJUA-TZvNra-aW58M3eHHVAkGSiSngdkFChZRUcbGhgbG1oa6BgZGJmZGcbG6iiVA-XfdMx43d-i8HrDnNcLet50z3kztQWoIRukAdn0vNKcnFidaKXXyzteb5qq8GbaxLfNLW_mTXgzs0Hh9aoVr-fNUHg7dS1Q8-tlQNWmFgYg8wvBpkS_2rz17fSe2GifMj1Ts1gUqxQg1gNtzFQCOsxAx1DHDGQNUPjN4j1AYeI0v9k55_WGBpA_jAwMFd7M3QIMA6AwSI8JlKujAPeNgl-AM8jd2HQpQGxWeAWU6FqqFBtbCwA",
                 "desc": "[친밀도 581] 키야크_키야크가 주는 의뢰 완료 후 381 정도 얻으면 됩니다. 근데...인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1992,7 +1992,7 @@
               {
                 "id": "npc_auto_17_1773372681574",
                 "name": "카마실비아 명언집",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50702",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1yyptpW14vW6Oko1QC5Nu8bZ7wdvoMhVcbN7xZMEHh1ZYGoJwdUDIZKJmXAmQUKFlFR-saWRgbWZrr6BqbGVtYGMbG6iiVAxUApbNB0sjG5pXm5MTqRCu92bnl9fKON91LXu9seTO1ReH1qtY303a8WT5RScfSwCA2thYA",
                 "desc": "[친밀도 901]메어리_친밀도가 높아 보이나, 올리기 쉽습니다_벨리아 영웅담 - 요리사의 풍채 - 거장 로메룬 - 리더로 사는법 - 올리비아의 여행기 - 농장의 마녀 - 피리 부는 꼬마",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -2013,84 +2013,84 @@
               {
                 "id": "npc_auto_0_1773372691752",
                 "name": "천체 관측 보고서 - 고블린자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45030",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY0xCsJAEEWvsky9wq4bjATxIrKVWBmChaIgQtAgggEtFFIkIRamShFNihSeKDu5g2NvNZ_3-W-24IED3cHHfYHJxyQf1qVXOsBhSc2ofZUmjfAYYvocE5wSnG0oLMCZTKSQQinB5dAWQ0tzAlbfFoL35UAqqTWHNQ3wFJlLwEwZmyzEc4z3gAzzn-H_b2_lumQDfMf4rllb-9g8mKnqtsowiFmPUTDNzeQl0iQvgCshtN59AQ",
                 "desc": "[친밀도 301]타사일라 힐라_애가 조울증이 심하대요_인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773372691752",
                 "name": "천체 관측 보고서 - 봉인석자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45015",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejOz4_XcPa82gEglHaUSoJDNm1lTXi9b86ZpjR1QJBkokpwNZBQoWUVHGxoYGRsZGOgYGZoaWZjExuoolYMM6Zjxur9F4fWGOa8X9LzpnvNmagtQQzZIA5oFeaU5ObE6QNFNc95s2qLwakvDmx0LFV5v3vJq84I3LXMUdBVeb-l8M3fHm5a5b-ZNALpCScfEwCA2thYA",
                 "desc": "[친밀도 401]왈라갈라_구이 지식 있어야 교류 가능_생선훈제-구운소시지-오믈렛-해물버터-미트파이 or 교류 비활성화시 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773372691752",
                 "name": "천체 관측 보고서 - 마차자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45018",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1z-u5e5R0lEqAHJs3HTPeLJj6prnxzdwddkDBZKBgchGQUaBkFR1taGBsbGRhoGNkYGhmahobq6NUDjKhY8br_haF1xvmvF7Q86Z7zpupLUAN2SANcNPzSnNyYnWA_E1z3mzaovBqS8ObHQsVXm_e8mrzgjctcxR0FV4v73izYcWbeRNeL1ujBLTBIDa2FgA",
                 "desc": "[친밀도 201]야라_바트푸타 - 살레빈 - 오만 - 탄지네 - 유르신",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773372691752",
                 "name": "천체 관측 보고서 - 열쇠자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char50889",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hyuulW95OnaPwumXJm5YdQI6SjlIJUMbm9YY5rxf0vOme82Zqi8KbmVPfLNxoB5RLBsrlA-kCJavoaAtzMwsTHV0TY0MzC9PYWB2lcqDsm-kT3szdo_B6ecebuS0KQKXZIKXYrcorzcmJja0FAA",
                 "desc": "[친밀도 500] 바르한 네세르_그냥 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773372691752",
                 "name": "천체 관측 보고서 - 코끼리자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45025",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15c3MhtdNMxReT5nzeu4eJR2lEqCwzZt5E99Mb321YcLr_tZXWxrsgOLJQPF8IF2gZBUdbWhgbGJgaKBjZGBoamwRG6ujVA4yrWPG6_4Whdcb5rxe0POmew7QdKCGbJAGLDbllebkxOoAZTbNebNpiwLQmjc7Fiq83rzl1eYFb1rmKOgqvNk75XXjntfL1ryZNwFIKukYGxjExtYCAA",
                 "desc": "[친밀도 301] 아와나 딜라_그냥 인사가 답입니다. 인사하세요. hi! hello!",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372691752",
                 "name": "천체 관측 보고서 - 부엉이자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[친밀도 500] 만메한 네세르_밀크티 20개 선물하기",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773372691752",
                 "name": "천체 관측 보고서 - 검은용자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45122",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05s3UPQqvW5a8adnxeukWJR2lEqCwDVxA4c3MqW8WblTQVXi1eeubxXvsgCqSgSrygXSBklV0tKmFuYmRmY6RhaGxiXlsrI5SOcjY5iVvdm5527EGqCobpAqLRXmlOTmxsbUA",
                 "desc": "[친밀도 500] 사야 네세르_특상품 딸기 10개 선물하기",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773372691752",
                 "name": "천체 관측 보고서 - 낙타자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45001",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY6xCoJQGIVf5fLPN7henSR6EXFyVKShaIjA9A5BQg0JFddQiCaHUAeDnsj_7x267W2H83H4zhpicAHVHcs3pQ2-FKMix7oBDgtDpnQ94aNhlG2pHGamDUwbhCbMwfU8S0gpLcGl5diO8H0OK8Npd8aDYvjUWOW011QoMwh_g_-ueBlFPveAWk1tz8Y-oaFm2PVjV5HSbMIwvXyyhG5H8wa4LYxr8wU",
                 "desc": "[친밀도 301] 네라사비 알롬_방패자리 - 거인자리 - 마차자리 - 부엉이자리",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773372691752",
                 "name": "천체 관측 보고서 - 거인자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[의뢰] 만메한 네세르 뒤쪽 조그마한 도서관 같은곳에 점성술 학도_타고난 운명을 믿나요?",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773372691752",
                 "name": "천체 관측 보고서 - 방패자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[의뢰] 만메한 네세르 뒤쪽 조그마한 도서관 같은곳에 점성술 학도_타고난 운명을 믿나요?",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773372691752",
                 "name": "천체 관측 보고서 - 돛단배자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45008",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bY47CsJAFEW3Mrx6hAQ1MSJuJExlaYgWioUIIlMoBrQwqDBKAn4QUmgyiGvyPffgpLGyunA_3DOGEJqA1whvm0-sGMoTyReeNXAYmKT1MxjtY0ofrMIwjylRNMvYW0_xkrVNt2O6PaN9aPq-bVUdt25x23MbjisEh5GJab7DlWR4V5hEtFQUSzPoloP_AOEwCAT3gXJFuS7P6JUyLPS7SEiqkuQ5pe2CDpqOawMCvOZ5Qky-",
                 "desc": "[의뢰] 만메한 네세르 뒤쪽 조그마한 도서관 같은곳에 점성술 학도_타고난 운명을 믿나요?",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773372691752",
                 "name": "천체 관측 보고서 - 망치자리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45002",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PU47CsJAEL3KMvUKazQiQbxI2MoyIQgqFiJYpAgqaKGSYhMiiFpYhCSCgifamUM4Nnbv8b4LiMADzD5YXkDClMnAvu90aihPcH0QlO9FS9hXSUlhn3vbrIbsG7FvEjAYg-f7beW4qquko5xOv6e1hDnrlKS4iwWWBostbQwdYw4Ev8B_MJqFoZY-UGWoagS30-sssG5sXVBseBlvGb1TfoHXB8iuq7RefgE",
                 "desc": "[친밀도 451] 발렌시아 기술교관 라밤 or 타타_대지의 기원 - 고대 빛의 기원 - 카프라스의 비밀 연구실 - 비밀수호단2 - 비밀수호단1 - 감시탑의음모",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -2195,7 +2195,7 @@
               {
                 "id": "npc_auto_0_1773372709076",
                 "name": "카마실비아, 반목과 갈등",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45515",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z5u5e14vW_Omac3r5T1KOkolQFGbN_MWvp055U1z45u5O-yAgslAwfQ8IKNAySo6WtfYzMTI3EhH18TEyMLUPDZWR6kcqODN8oa3M-a8mTtD4dXmBa9XrQQqzwYpx7QkrzQnJ1YnWunNzi2vl3e86V7yemfLm6ktOgqvN8wAany1eY_Cqw0drydvVNIxMzCIja0FAA",
                 "desc": "[친밀도 601]라일리사만_깃털늑대 - 그리폰 - 제왕그리폰 - 그리폰의 알 - 작은 흑표점 - 작은 제왕 그리폰_초원(카마실비아) 지식 필요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2223,14 +2223,14 @@
               {
                 "id": "npc_auto_4_1773372709076",
                 "name": "자연을 알아간다는 것",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45512",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xeuVM5R0lEqAHJs3G_a-2rzgzfKGVzs22AEFk4GC5RlARoGSVXS0rrGZsZGFmY6uCRAYWsTG6iiVAxUAlb-dMefN3BkKQL2vV60EKs8GKYebnVeakxOrE630Zt6EN9M3vJnbovBmas-bqS2vNrS87l7yumuKwqtNzUo6ZgYGsbG1AA",
                 "desc": "[친밀도 601] 루멘_맹수 족제비 - 돌비늘 포식자 - 점박이 하이에나 - 바위게_동물형(칼페오) 지식 획득 후 진행_혜자인 친구입니다 사랑으로 대해주세요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773372709076",
                 "name": "아히브의 낙인",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45527",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet0_89XWLfGvNkx9O3PK6wlzFF4v73nTvOTN7AaFt20L3rbOUdJRKgGqs0GogIjbASWSgRL5QLpAySo6WtfY3MzAzExH19jYwtzCODZWR6kcKA-UzgZJK72Z2vJ2XsfrHT1v5s5QeN00883cHUo6eaU5ObGxtQA",
                 "desc": "[메인 의뢰]_[카마실비아] 진행중에 획득_첫 번째 의뢰 : [카마실비아] 미지의 영역, 카마실비아",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2251,7 +2251,7 @@
               {
                 "id": "npc_auto_8_1773372709076",
                 "name": "실비아가 본 파두스",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=char45513",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx-tla962LXg9d4-SjlIJUMjmdU_Dm3lLQWjuFjugYDJQsDgXyChQsoqO1jU2MzI2M9DRNTExM7Qwi43VUSoHKnizvOHtjDlv5s5QeLV5wetVK4HKs0HK0WzIK83JidWJVnrTveT1zpY3U1tebWhQeL15h8Lbnp7XEye86VqipGNqYBAbWwsA",
                 "desc": "[친밀도 501] 푸리토라_나가 - 드워프 - 고블린 - 붉은 오크_대주제 학문 : 중주제 종족1 획득 후 진행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
