@@ -341,7 +341,7 @@
                 "id": "npc_auto_11_1773148939716",
                 "name": "올비아 마을",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28483-DUo6SiVKVko2bzbsfbV5wZvlDa92bLBT0lFKVrJSKs9Q0lEqULKKjtY1NLYwN7bUMTQytDSzjI3VUSpXslJ6M2PN650tb6a2KIDMmtuipKOUqWRlYmBuYKajlA3SB7ckrzQnJ1YnWunN7BVv5u5ReN3W-2beUiUdIwOD2NhaAA",
-                "desc": "해당 지역을 직접 돌아다니며 탐험하여 거점 발견 시 획득",
+                "desc": "[탐험] 해당 위치 근처로 이동 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
