@@ -3169,7 +3169,7 @@
                 "id": "npc_auto_0_1773149086746",
                 "name": "수궁",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO95vWWzjdNa5R0lEqUrJSUdJSSlayUCpV0lAqUrKKjdQ2NTCwNLA10DA1NzcyNDWJjdZTKIeoylaxMLS0tzXWUskEqkY3KK83JiY2tBQA",
-                "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
+                "desc": "심봉사 대각선 절벽의 다이빙 포인트 뒤 부터 무기 넣고 달려나가면서 스페이스바(다이빙 모션) 해서 떨어지면 됩니다. 물론 그냥 수영해도 됨",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
