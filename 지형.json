@@ -3311,6 +3311,13 @@
                 "detailImg": "",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796729316_qow7z",
+                "name": "청사 섬",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
