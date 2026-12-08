@@ -795,7 +795,7 @@
               {
                 "id": "npc_auto_3_1773148976029",
                 "name": "플로린 마을",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=XY2xCsIwGAZfJXzzLySpKW0QX6RkchJLVVAcRBB06NDRoUMrKqhrEYe-05--g7Sj8x13e2Sw4KbiW9Gdjr5uQdjAYtJdCr5X_GoEv3Nfn4X_Fv76nIIwg8UShBVskoxUGMZKk9FxEDlH2MEChDnsWGtlCIte-3tk2zTt5fXAfF3yoxH8ybuyFYGRcgiQkSRJyci5ww8",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
