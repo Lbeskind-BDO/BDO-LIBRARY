@@ -3602,7 +3602,7 @@
               {
                 "id": "npc_auto_10_1773149100622",
                 "name": "네루다 평야",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZsZS1637lHSUSpRslKyedO6ReFNc-ObuTvezupReLWh5fW2BjslHaVkJSul9DwlHaUCJavoaCMLc3MDUx1dIyMzEyPz2FgdpXIlKyUlHaVMJSsTcxMTSx2lbJA6ZPPzSnNyYmNrAQ",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
