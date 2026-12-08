@@ -6258,6 +6258,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my-veJa92rni9s0VJR6kEKGTztnnC2-kzFF5t3PBmwQSFV1saXi9bYweUTAZK5qUAGQVKVtHRuoZGhsbmJgY6hkamZibGBrGxOkrlIBO717ze1KPwennHm7kgIzOVrEzMjQ0NdZSyQdrQbMwrzcmJja0FAA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1796729216_5b4o9",
+                "name": "현수",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
