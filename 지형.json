@@ -3511,7 +3511,7 @@
               {
                 "id": "npc_auto_26_1773149089820",
                 "name": "북포",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtt6eumFUo6SiVKVko2r7c1vu1fo_Bm7pbXG1baKekoJStZKeUr6SgVKFlFR-saGpsZm1sa6BiaGhhaGBjExuoolStZKSnpKGUqWZmYm1qY6yhlg1TCjc0rzcmJja0FAA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
