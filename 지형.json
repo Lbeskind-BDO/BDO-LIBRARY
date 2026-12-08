@@ -3490,7 +3490,7 @@
               {
                 "id": "npc_auto_23_1773149089820",
                 "name": "밀본",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN7wpumDUo6SiVKVko2rzZueLNgwqstDa-XrXkzd4edko5SspKVUl6Kko5SgZJVdLSuobGJuamJgY6hsZGhsaVBbKyOUrmSlZKSjlKmkpWJuZmRiY5SNkgl3OS80pyc2NhaAA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
