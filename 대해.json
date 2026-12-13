@@ -382,7 +382,7 @@
               {
                 "id": "npc_auto_2_1773149213991",
                 "name": "아라킬 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/아라킬%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/아라킬%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerVjx-tla95M7VDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrY0MTK10DEyMjI3Mo2N1VEqV7JSUtJRylSyMjUwNTDVUcoGqUI2Pa80Jyc2thYA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
