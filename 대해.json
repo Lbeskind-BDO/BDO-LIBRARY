@@ -214,7 +214,7 @@
               {
                 "id": "npc_auto_2_1773149186893",
                 "name": "스타렌 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/스타렌%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/스타렌%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1jyut5DW-65yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-samRobW1rqGBkYGBhYxsbqKJUrWSkp6ShlKlmZGpgaGekoZYPUIZufV5qTExtbCwA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
