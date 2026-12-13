@@ -452,7 +452,7 @@
               {
                 "id": "npc_auto_13_1773148953528",
                 "name": "하이델 성",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=dc5BqwFRGMbxrzI961e9hxFON19EZ2UlEqG7uN1iI0lio1NMCcnCYoiaW_OJznnnO2is7sb6-dX_-UEXGtnk6o-XzKaBbHcyP_n7XqIEhCE0vlwSy2zvniv3GNdBaEJj0AahB91ohEVVZSqUQlUJjSF8QwOEFnSomGuEdq4-JrqjTsfQv10iG8h0IVHqbrE_X0Fl5lzIX5otrdhLLvx6JZvUPR8gzqv9d0Qi6w9x4O-zzCZBkVm9n5BiJqayMub3BQ",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
