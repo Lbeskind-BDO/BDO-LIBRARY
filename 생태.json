@@ -3959,7 +3959,7 @@
               {
                 "id": "npc_boss_3_1797203950731",
                 "name": "마크타난",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wuuVU950z3kzteXN3BkKr7b1vFnUo6SjVKJkpWTzes3WNx0zQOJvZq18vWCnnZKOUrKSlVK-ko5SgZJVdLShgYmJpYGBjoWxiYWlWWysjlK5kpWSko5SppKVibm5pbmOUjZIHU578kpzcmJjawE",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
