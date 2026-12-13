@@ -10803,6 +10803,13 @@
             "energy": 3,
             "items": [
               {
+                "id": "item_1797121700_lu5re",
+                "name": "도르마",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nrpltfLO5R0lEqUrJRsXm9qedOy_k1z45u5O-yUdJSSlayUckuVdJQKlKyio3VNDU1NDHR0TQyNjQwMY2N1lMqVrJSUdJQylaxMzM2NjWsB",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148132310",
                 "name": "도스터",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8qZryduWDUo6SiVAvs3b5glvp89QeLVxw5sFExRebWl4vWyNHVAyGSiZlwJkFChZRUfrmpmYm5rq6JoYGZoamcfG6iiVgwybPOf1piVvG9e8XrwGqDJTycrUwNzITEcpG6QH2a680pycWJ1osI5la15taHkzF2jn5q2v-2cqvNq09828iQqv1-x4O3OKko6pQWxsLQA",
@@ -11030,13 +11037,6 @@
                 "id": "npc_auto_32_1773148132310",
                 "name": "아히모",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15e28jterVijpKJUA-Tavl3e82rrm1YaWN8sbXu3YYAcUTwaKF5cAGQVKVtHRusYWBuaWOrrGlgYGhpaxsTpK5UD515PnvN605G3jmteL1wBVZipZmZgZmJjrKGWD9CBbk1eakxMbWwsA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797121700_lu5re",
-                "name": "도르마",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nrpltfLO5R0lEqUrJRsXm9qedOy_k1z45u5O-yUdJSSlayUckuVdJQKlKyio3VNDU1NDHR0TQyNjQwMY2N1lMqVrJSUdJQylaxMzM2NjWsB",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
