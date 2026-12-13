@@ -6115,7 +6115,7 @@
               {
                 "id": "npc_auto_9_1773149646611",
                 "name": "고대의 아토르",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5weuehjdzZyi8mdrytm3B66VblHSUSoAyQCoZSBUC6QIlq-hoC3MzUwtLHV1jI1MLi1idaAtjcwtDUx1dQzMDQxNTsICFgakhWMDA0DA2VkepHGRMLQA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6458,7 +6458,7 @@
               {
                 "id": "npc_auto_6_1773149655028",
                 "name": "검은무쇠이빨",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWp4c3chtdrtrxpX_Bm7pbXO1co6SiVACWAVDKQSgLSBUpW0dFGpiamhjpGZkaGRhaxsTpK5SA1tQA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6843,7 +6843,7 @@
               {
                 "id": "npc_auto_25_1773149671860",
                 "name": "큰 뿔 도마뱀",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Jc4xCgIxEIXhqyxTZyGZyUwye5Ul1fZqIViIoGBhZ-MdbPUEHih4h51sqh8-5sGcYQcT_G-fof5eQ33e6_tRv1dwcDS3LJa99QDTPI8UYs7qRlLPSYtrQui5CYvnLsiCJllzxE28cgrtBhVTFwosTQiDdPGKsq0oUikOTu2Bywo",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
