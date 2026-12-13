@@ -3945,7 +3945,7 @@
               {
                 "id": "npc_boss_1_1797203950731",
                 "name": "아알",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fWCjjfdc97MWPFm7gyFV9t63izqUdJRKlGyUrJ5O7P3zfQ9IPE33QveTF9rp6SjlKxkpZSvpKNUoGQVHW1hZmZsbK5jbmFgbGAWG6ujVK5kpaSko5SpZGVibm5poaOUDVKG05q80pyc2NhaAA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
