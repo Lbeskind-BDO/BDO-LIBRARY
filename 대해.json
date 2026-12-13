@@ -487,7 +487,7 @@
               {
                 "id": "npc_auto_2_1773149229372",
                 "name": "아지르 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/아지르%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/아지르%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-tla950LVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrYwMjGx1DE2NrCwNIqN1VEqV7JSUtJRylSyMjUwsTTXUcoGqUI2Pa80Jyc2thYA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
