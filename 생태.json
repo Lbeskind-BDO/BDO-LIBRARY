@@ -1769,7 +1769,7 @@
                 "id": "npc_auto_0_1773149512010",
                 "name": "피의 제단",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu45s28CW92blF4073gzYIWhbdT9ryZO0PhzYI5r7tXKOkolShZKSnpKCUrWSklKekoFShZRUcbW5qbmejoGpqZGBgYxsbqKJVDFGUqWRkaGhqa1gIA",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "desc": "피의 제단과 대화로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
