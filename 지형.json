@@ -2300,7 +2300,7 @@
               {
                 "id": "npc_auto_15_1773149024657",
                 "name": "아레하자 마을",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=bc2xCoJQGMXxV7mc-RvutdS6RC8id2qKxAqKhmhzEBIqKDDQiKimBpGGht7ou75D6Nx0lj-_s0YEDT7seRdz8RXNPF9cJSAsoDGw79ReHkMQRtCYgjCDDgLl-D1PSVJ-XylpDGEFDRDG0F2305GESdP9p6NlGBoKwGXO19Ruc3uKbZEJG9_r8xHkuC05bwVbZHwrBVdJnX2E6ymnvWkikuQZs_kB",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
