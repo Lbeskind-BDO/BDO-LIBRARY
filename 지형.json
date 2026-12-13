@@ -1488,7 +1488,7 @@
               {
                 "id": "npc_auto_7_1773148999544",
                 "name": "대족장의 영묘",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PY6xCoJQGIVfRc78D1fphlyiF5E7NUViDUVDBFoJIQ0OFS4KBm0ugYU9k_99h7gFTQfO-eA7G0RQMPuDOTYgLKEw6k8x1w-u7lwWDhdJ3xQOVzmXLV87k3XObx2DMIHCHIQFVBC43tB3fbIhPK0JayiAMIWSQg4EYWaxvy1ahaGmAP2u5jJ2-JJy9gR5rrCtSRorfbffF68z31KucpCUQuvtBw",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
