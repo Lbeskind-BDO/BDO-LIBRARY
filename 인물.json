@@ -2051,6 +2051,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV9x-sFHW_mblF4vbPlzdSONzsWKOkolQBlbN5Mn_F62Zo303a82jpB4U3TmjcL5tgB5ZKBcvlAukDJKjpa19DYwNzQSMfQ1NTA0iI2VkepHCj9ZsYasGktCkD8ZueW170bXq_fAdSTqWRlYmBmYKajlA3Sjd32vNKcnNjYWgA",
                 "desc": "해당 NPC와 대화하거나 친밀도를 올려 획득",
                 "icon": ""
+              },
+              {
+                "id": "item_1797121617_yn9sj",
+                "name": "세드리오",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           }
