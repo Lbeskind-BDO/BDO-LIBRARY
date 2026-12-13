@@ -705,7 +705,7 @@
                 "id": "npc_auto_8_1773149260063",
                 "name": "로스 해역",
                 "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/로스%20해역.png",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "desc": "[친밀도 401] 오킬루아의 눈 카티오와 친밀작으로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
