@@ -522,7 +522,7 @@
               {
                 "id": "npc_auto_1_1773149240120",
                 "name": "포르타넨 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/포르타넨%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/포르타넨%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fW8tW8bt7xetkFJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrI0sjU3FjHxNTC3MA4NlZHqVzJSklJRylTycrUwNTCQEcpG6QMzYa80pyc2NhaAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
