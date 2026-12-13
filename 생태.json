@@ -9582,7 +9582,7 @@
                 "id": "npc_auto_2_1773149840050",
                 "name": "발레노스 해안 어종",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVIArf97Im4iOiLtiLTroZwiLCJ0IjoiIiwiYyI6ImIiLCJwIjpbWy02NDg4NywtNjQyODddXSwidyI6Iuq4gOumrOyLnCDrp4jsnYQiLCJpIjo2MTJ9",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "desc": "메르누아 NPC 기준 4시 방향 강가의 툴로와 대화로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
