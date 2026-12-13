@@ -1796,7 +1796,7 @@
               {
                 "id": "npc_auto_4_1773149512010",
                 "name": "부패의 군주 크자카",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PcwxCsIwFAbgq4R_fkKqaZQgXiRkchJLdVAcRLDODl3UDCqCIA4ZHKwo6IXa1zuIi_vHN0cKg3rj-eNBmMCgyztfXQJvn2WRC14FPu17IPRhMAJhDGNtU2mpqBHpjo5j5wgzGIAwgFGRbLcIwx_7z-k0SRxZVI9lvb7ywYuyuPH5Leos8DHn1x0US-cWXw",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
