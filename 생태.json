@@ -3936,9 +3936,310 @@
             "energy": "",
             "items": [
               {
+                "id": "npc_boss_0_1797203950731",
+                "name": "하둠",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_1_1797203950731",
+                "name": "아알",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_2_1797203950731",
+                "name": "엘리언",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_3_1797203950731",
+                "name": "마크타난",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_4_1797203950731",
+                "name": "아그리스",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_5_1797203950731",
+                "name": "카프라스",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28493",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_6_1797203950731",
+                "name": "카르티안",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28492",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_7_1797203950731",
+                "name": "루살카",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_8_1797203950731",
+                "name": "엔슬라",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28491",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_9_1797203950731",
+                "name": "조르다인",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_10_1797203950731",
+                "name": "라우라우",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_11_1797203950731",
+                "name": "칸",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster23843",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_12_1797203950731",
+                "name": "벨",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_13_1797203950731",
+                "name": "고영",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_14_1797203950731",
+                "name": "어르신",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_15_1797203950731",
+                "name": "흑봉황",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_16_1797203950731",
+                "name": "장화홍련",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_17_1797203950731",
+                "name": "지귀",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_18_1797203950731",
+                "name": "청의동자",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_19_1797203950731",
+                "name": "비형랑",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_20_1797203950731",
+                "name": "우투리",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_21_1797203950731",
+                "name": "불가살",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_22_1797203950731",
+                "name": "삼신",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_23_1797203950731",
+                "name": "노란 담비",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_24_1797203950731",
+                "name": "이무기",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_25_1797203950731",
+                "name": "동백영감 이덕수",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_26_1797203950731",
+                "name": "달벌현감 장익순",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_27_1797203950731",
+                "name": "어둑시니",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_28_1797203950731",
+                "name": "산군",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_29_1797203950731",
+                "name": "대창귀",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_30_1797203950731",
+                "name": "그슨새",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_31_1797203950731",
+                "name": "죽엽군",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_32_1797203950731",
+                "name": "두억시니",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_33_1797203950731",
+                "name": "금돼지왕",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27037,22488",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_34_1797203950731",
+                "name": "손각시",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_35_1797203950731",
+                "name": "구미호",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27897",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_36_1797203950731",
+                "name": "무당령",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_37_1797203950731",
+                "name": "바탈리 3세의 원령기사",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773149589060",
                 "name": "부정의 현신",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/h56",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_39_1797203950731",
+                "name": "침묵의 올룬",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_40_1797203950731",
+                "name": "라즈날",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22903",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_41_1797203950731",
+                "name": "타락한 아타락시아",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_42_1797203950731",
+                "name": "사이고드",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_43_1797203950731",
+                "name": "울루투카",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21498",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3964,6 +4265,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "npc_boss_47_1797203950731",
+                "name": "힘을 되찾은 고대의 푸투룸",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_4_1773149589060",
                 "name": "어둠의 군주 벨모른",
                 "detailImg": "",
@@ -3981,7 +4289,7 @@
                 "id": "npc_auto_6_1773149589060",
                 "name": "검은 갈기",
                 "detailImg": "",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "desc": "'[칼페온] 마지막 희망' 완료 후 안드레 비달에게 '트롤 장로 검은 갈기' 의뢰 수행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -4135,7 +4443,7 @@
                 "id": "npc_auto_28_1773149589060",
                 "name": "여왕 돌멘게",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster23933,20497,23718,23518",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "desc": "'[칼페온] 델페 기사단 성으로' 완료 후 마르코 파우스트에게 '거대한 돌멘게에 대한 소문', '거대한 돌멘게 토벌' 의뢰 수행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -4146,8 +4454,22 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "npc_boss_74_1797203950731",
+                "name": "뿌리요정왕",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster23717,23517,23029",
+                "desc": "'[칼페온] 델페 기사단 성으로' 완료 후 헤리오에게 '달라진 뿌리 요정님' 의뢰 수행",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_30_1773149589060",
                 "name": "켈카스",
+                "detailImg": "",
+                "desc": "'[칼페온] 놓쳐버린 조르다인' 완료 후 제론에게 '쿠루토족의 우두머리 켈카스' 의뢰 수행",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_76_1797203950731",
+                "name": "검은 그림자",
                 "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
@@ -4156,7 +4478,7 @@
                 "id": "npc_auto_31_1773149589060",
                 "name": "유적지 수호탑",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster24124,25511,23714,23514",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "desc": "'[칼페온] 발렌타인 특제 물약' 완료 후 발렌타인에게 '브리 나무 유적지 수호탑' 의뢰 수행",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
@@ -4205,6 +4527,20 @@
                 "id": "npc_auto_38_1773149589060",
                 "name": "기아스",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27427,23702,20021,23740,26167,23807,23806,23805,23748,23985,23902,23808,23067,23502,20881,20856",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_85_1797203950731",
+                "name": "<어둑한 겨울의 수호자> 에레보크",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster23495",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_boss_86_1797203950731",
+                "name": "베르세데스",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster24364",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
