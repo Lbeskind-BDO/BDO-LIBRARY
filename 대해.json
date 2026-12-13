@@ -18,36 +18,36 @@
               {
                 "id": "npc_auto_0_1773149162321",
                 "name": "라메다 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5yZt5M14v6HjTtURJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX1NDYxNRSx9DUxNDINDZWR6lcyUpJSUcpU8nK1MDU2FxHKRukDs2KvNKcnNjYWgA",
-                "desc": "배를 타고 에페리아 해역의 라메다 섬 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5yZt5M14v6HjTtURJR6kEKGTzauOGNwsmKLxtnvB2-gyFV1saXi9b82beBDugfDJQPi8FyChQsoqO1jU1NDYxtdQxNDUxNDKNjdVRKgfKA2UzlaxMDUyNzXWUskHq0GzJK83JiY2tBQA",
+                "desc": "배를 타고 에페리아 해역의 라메다 섬 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149162321",
                 "name": "테야말 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5fWUqW_bFijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-uaGlkYmRvpmJuZm5jGxuoolStZKSnpKGUqWZkamBqb6Shlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 에페리아 해역의 테야말 섬 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5fWUqW_bFijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXVMjCyNzIx1zM3MT09hYHaVyoDRQMlPJytTA1NhMRykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 에페리아 해역의 테야말 섬 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149162321",
                 "name": "시오닐 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZsZS952b3jdNENJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrXxNLIyMRYx9LS1MwwNlZHqVzJSklJRylTycrUwNTYVEcpG6QMzYa80pyc2NhaAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZsZS952b3jdNENJR6kEKGTzauOGNwsmKLxtnvB2-gyFV1saQIrmTbADyicD5fNSgIwCJavoaF0TSyMjE2MdS0tTM8PYWB2lcqA0UDJTycrUwNTYVEcpG6QMzZK80pyc2NhaAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149162321",
                 "name": "모드릭 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274_WyNW9mLFHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MTMzMLHUsbQwNTOKjdVRKleyUlLSUcpUsjI1MDU20VHKBilDNj6vNCcnNrYWAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274_WyNW9mLFHSUSoB8m1ebdzwZsEEhbfNE95On6HwaksDSHreBDugfDJQPi8FyChQsoqO1jUxMzMwsdSxtDA1M4qN1VEqB0oDJTOVrEwNTI1NdJSyQcqQbcgrzcmJja0FAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149162321",
                 "name": "바에자 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xduuHa93tryd16Gko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rYmJgbmiuY2FpamoeG6ujVK5kpaSko5SpZGVqYGpsrKOUDVKGZkNeaU5ObGwtAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xduuHa93tryd16Gko1QCFLJ5tXHDmwUTFN42T3g7fYbCqy0Nr5eteTNvgh1QPhkon5cCZBQoWUVH65qYGJgbmutYWJqamsfG6iiVA6WBkplKVqYGpsbGOkrZIGVoluSV5uTExtYCAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -67,15 +67,15 @@
               {
                 "id": "npc_auto_0_1773149168472",
                 "name": "세르카 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyevJc14vnKOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGFqZmCkY2FpbmEZG6ujVK5kpaSko5SpZGVqYGpspKOUDVKGbHxeaU5ObGwtAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyevJc14vnKOko1QC5Nu82rjhzYIJCm-bJ7ydPkPh1ZaG18vWvJk3wQ4onwyUz0sBMgqUrKKjdY0tTM0MjHQsLM0tLGNjdZTKgdJAyUwlK1MDU2MjHaVskDJkG_JKc3JiY2sB",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149168472",
                 "name": "란디스 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPc8Wrjhjc7FijpKJUoWSnZvG2e8Hb6DAWQ4IIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX2MLU0sRAx9DQ1NLEPDZWR6lcyUpJSUcpU8nK1MDU2FBHKRukDtn8vNKcnNjYWgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPc8Wrjhjc7FijpKJUA-TYg3oIJCm-bJ7ydPkPh1ZaG18vWvJk3wQ4onwyUz0sBMgqUrKKjdY0tTC1NDHQMDYGUeWysjlI5UB4om6lkZWpgamyoo5QNUodsRV5pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -95,92 +95,92 @@
               {
                 "id": "npc_auto_0_1773149179714",
                 "name": "알마이 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej1lyuspU95Mn6Kko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGlqbmKiY2xiZGZgEBuro1SuZKWkpKOUqWRlamBqbqKjlA1Sh2x-XmlOTmxsLQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej1lChC9mT5FSUepBMi3ebVxw5sFExTeNk94O32GwqstDa-XrXkzb4IdUD4ZKJ-XAmQUKFlFR-saW5qam5joGJsYmRkYxMbqKJUD5YGymUpWpgZAKR2lbJA6ZCvySnNyYmNrAQ",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149179714",
                 "name": "테스테 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv6evNW95OaVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MTI3MLDQMTa0MLMwio3VUSpXslJS0lHKVLIyNTA1N9NRygapQzY_rzQnJza2FgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv6evNW95OaVHSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRuiZG5gYGFjrGhhZmFkaxsTpK5UB5oGymkpWpgam5mY5SNkgdshV5pTk5sbG1AA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149179714",
                 "name": "파딕스 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-udLa9blijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-sam5ibWJjrGJuYGpqZxMbqKJUrWSkp6ShlKlmZGpiam-ooZYPUIZufV5qTExtbCwA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej13z-udLa9blijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXWMTcxMLcx1jE1NDM5PYWB2lcqA8UDZTycrUwNTcVEcpG6QO2Yq80pyc2NhaAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149179714",
                 "name": "아리타 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5PWqFa-7O95MbVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MrIwMLLUMTY0NzAxjo3VUSpXslJS0lHKVLIyNTA1N9dRygapQ7MirzQnJza2FgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5PWqFa-7O95MbVHSUSoBCtm82rjhzYIJCm-bJ7ydPkPh1ZaG18vWvJk3wQ4onwyUz0sBMgqUrKKjdY2MLAyMLHWMDc0NTIxjY3WUyoHyQNlMJStTA1Nzcx2lbJA6NFvySnNyYmNrAQ",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149179714",
                 "name": "쿠이트 제도",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO55fWyNUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0brGJhYG5kY6xubGxqbGsbE6SuVKVkpKOkqZSlamBqbmxjpK2SB1cMPzSnNyYmNrAQ",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO55fWyNUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWkAyr2ZN8EOKJ8MlM9LATIKlKyio3WNTSwMzI10jM2NjU2NY2N1lMqB8kDZTCUrUwNTc2MdpWyQOrj5eaU5ObGxtQA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149179714",
                 "name": "데이튼 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM9582MFUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bomxkZmpqY6RoaGJkaWsbE6SuVKVkpKOkqZSlamBqZGFjpK2SB1cMPzSnNyYmNrAQ",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM9582MFUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjpa18TYyMzUVMfI0NDEyDI2VkepHCgPlM1UsjI1MDWy0FHKBqmDm59XmpMTG1sLAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149179714",
                 "name": "오벤 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer186Zvda14vW6Oko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rYmBiZmShY2RoZGxmFhuro1SuZKWkpKOUqWRlamBqZK6jlA1Sh2x-XmlOTmxsLQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer186Zvda14vW6Oko1QC5Nu82rjhzYIJCm-bJ7ydPkPh1ZYGoNybeRPsgPLJQPm8FCCjQMkqOlrXxMDEzMhCx8jQyNjMLDZWR6kcKA-UzVSyMjUwNTLXUcoGqUO2Iq80Jyc2thYA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149179714",
                 "name": "에버딘 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO15G33hjcLt7zpWqKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGZsamSiY2hhaGZsERuro1SuZKWkpKOUqWRlamBqZKajlA1Sh2ZFXmlOTmxsLQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO15G33hjcLtwAZSjpKJUAhm1cbN7xZMEHhbfOEt9NnKLza0vB62Zo38ybYAeWTgfJ5KUBGgZJVdLSusZmxqZGJjqGFoZmxRWysjlI5UB4om6lkZWpgamSmo5QNUodmS15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149179714",
                 "name": "알브레서 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet00483cHW-nzni9dMvbrh1KOkolSlZKNm-bJ7ydPkPh1cYNbxZMUHi1peH1sjV2SjpKyUpWSnkpSjpKBUpW0dG6xsZmpubmOoZmFubGFrGxOkrlSlZKSjpKmUpWpgamRqY6StkgdZi25JXm5MTG1gIA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet00483cHW-nzni9dMvbrh1KOkolQFGbVxs3vFkwQeFt84S302covNrS8HrZmjfzJtgB5ZOB8nkpQEaBklV0tK6xsZmpubmOoZmFubFFbKyOUjlQHiibqWRlamBqZKqjlA1Sh2lRXmlOTmxsLQA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149179714",
                 "name": "네트넘 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytuWDa-X9yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-uaGJqbGlvoGBkYWBgbxcbqKJUrWSkp6ShlKlmZGpgaW-ooZYPUIZufV5qTExtbCwA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytuWDa-X9yjpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXRNDc1NjCx0jAwMLY6PYWB2lcqA8UDZTycrUwNTYUkcpG6QO2Yq80pyc2NhaAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149179714",
                 "name": "진버레이 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPV8bZrx6tNE5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3VNTE0sjc10DE1MTc3MYmN1lMqVrJSUdJQylaxMDUyNLXSUskHqkM3PK83JiY2tBQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPV8bZrx6tNE5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rompiaWxmY6hiampmVlsrI5SOVAeKJupZGVqYGpsoaOUDVKHbEVeaU5ObGwtAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149179714",
                 "name": "바라테르 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN0zetla95MbVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NjI3MDHVMTQxMTMwjI3VUSpXslJS0lHKVLIyNTA1NtBRygapQzY_rzQnJza2FgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN0zetla95MbVHSUSoB8m1ebdzwZsEEhbfNE95On6HwaksDSHreBDugfDJQPi8FyChQsoqO1jU2MjcwMdUxNDExMzCMjdVRKgfKA2UzlaxMDUyNDXSUskHqkK3IK83JiY2tBQA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149179714",
                 "name": "던데 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wuvNW9527VDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1NrcwsTDTMTQ3s7Q0i43VUSpXslJS0lHKVLIyNTA1stRRygapQzY_rzQnJza2FgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wuvNW9527VDSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRusbmFiYWZjqG5maWlmaxsTpK5UB5oGymkpWpgamRpY5SNkgdshV5pTk5sbG1AA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -200,36 +200,36 @@
               {
                 "id": "npc_auto_0_1773149186893",
                 "name": "나르보 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT83pny5upM5V0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UNzc0MLA11jCwNzQzMY2N1lMqVrJSUdJQylaxMDUyNTHSUskHqkM3PK83JiY2tBQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT83pny5upM5V0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rqG5mYGloY6RpaGZgXlsrI5SOVAeKJupZGVqYGpkoqOUDVKHbEVeaU5ObGwtAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149186893",
                 "name": "리스즈 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT82bGkteL1yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-saGRmaGprrGJmbWBqYx8bqKJUrWSkp6ShlKlmZGpgaGesoZYPUIZufV5qTExtbCwA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvT82bGkteL1yjpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXSMjQ1NDcx0jcxNLA_PYWB2lcqA8UDZTycrUwNTIWEcpG6QO2Yq80pyc2NhaAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149186893",
                 "name": "스타렌 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1jyut5DW-65yjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-samRobW1rqGBkYGBhYxsbqKJUrWSkp6ShlKlmZGpgaGekoZYPUIZufV5qTExtbCwA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1jyut5DW-65yjpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXSNTY2NLSx0jAyCwjI3VUSoHygNlM5WsTA1MjYx0lLJB6pCtyCvNyYmNrQUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149186893",
                 "name": "루루브 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5_XcPW9mLFHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MjIwNjPVMTI2MTUzjI3VUSpXslJS0lHKVLIyNTA1MtRRygapQzY_rzQnJza2FgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5_XcPW9mLFHSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRukZGBsZmpjpGxiamZoaxsTpK5UB5oGymkpWpgamRoY5SNkgdshV5pTk5sbG1AA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149186893",
                 "name": "마르카 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv6avNC5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UNLUwNjYx0jIwtjQ2NY2N1lMqVrJSUdJQylaxMDUyNDHSUskHq4IbnlebkxMbWAgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNv6avNC5R0lEqAHJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rqGFqaGRkY6RsaWxoXFsrI5SOVAeKJupZGVqYGpkoKOUDVIHNz-vNCcnNrYWAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -249,57 +249,57 @@
               {
                 "id": "npc_auto_0_1773149195590",
                 "name": "앙쥬 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15XXTjLdNS5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UNjQ1NzE11jIwNDQ0tY2N1lMqVrJSUdJQylaxMDUwNzXWUskHqkM3PK83JiY2tBQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15XXTjLdNS5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rqGxoYm5qY6RsaGhoWVsrI5SOVAeKJupZGVqYGporqOUDVKHbEVeaU5ObGwtAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149195590",
                 "name": "마를레느 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g4_XyHoW305e8admhpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR2ta2ZmYWysY2RuZGxuEhuro1SuZKWkpKOUqWRlamBqaKqjlA1Shm5FXmlOTmxsLQA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g4_XyHoW305e8admhpKNUAhSzebVxw5sFExTeNk94O32GwqstDa-XrXkzb4IdUD4ZKJ-XAmQUKFlFR-uamVkYG-sYmRsZm5vExuoolQOlgZKZSlamBqaGpjpK2SBl6LbklebkxMbWAgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149195590",
                 "name": "발베쥬 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer288fXmLW-ntCjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-taWhgbmekYmVlaWhrGxuoolStZKSnpKGUqWZkamBqa6Chlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer288fXmLW-ntCjpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXUsLYyMzHSMzS0tLw9hYHaVyoDRQMlPJytTA1NBERykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149195590",
                 "name": "에베토 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wweveDQqvtu94vaDjzdwtb3v2KukolShZKdm8bZ7wdvoMhVcbN7xZMEHh1ZaG18vW2CnpKCUrWSnlpSjpKBUoWUVH61oYmBoZ6BgZmRmYmsbG6iiVK1kpKekoZSpZmRqYGhrrKGWDlGG3KK80Jyc2thYA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wweveDQqvtu94vaDjzdwtb3v2KukolQBlbF5t3PBmwQSFt80T3k6fofBqS8PrZWvezJtgB5RPBsrnpQAZBUpW0dG6FgamRgY6RkZmBqamsbE6SuVAaaBkppKVqYGpobGOUjZIGXa78kpzcmJjawE",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149195590",
                 "name": "마리베노 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143V_y-ulW9607FHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MjO3sNAxMrIwtzSJjdVRKleyUlLSUcpUsjI1MDU01FHKBilDsyGvNCcnNrYWAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143V_y-ulW9607FHSUSoBCtm82rjhzYIJCm-bJ7ydPkPh1ZaG18vWvJk3wQ4onwyUz0sBMgqUrKKjdY3MzC0sdIyMLMwtTWJjdZTKgdJAyUwlK1MDU0NDHaVskDI0S_JKc3JiY2sB",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149195590",
                 "name": "두흐 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XvhjddS5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3UtTY3MDHSMDEyNzI1jY3WUypWslJR0lDKVrEwNTA0NdJSyQcqQjc8rzcmJja0FAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO143XvhjddS5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rqWpkZmBjpGBqZG5cWysjlI5UBoomalkZWpgamigo5QNUoZsQ15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149195590",
                 "name": "루이바노 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5t5E942rlHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1sTS1NNIxtLC0NDaPjdVRKleyUlLSUcpUsjI1MDWw1FHKBilDNj6vNCcnNrYWAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5t5E942rlHSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62VrgCrsgPLJQPm8FCCjQMkqOlrXxNLU0kjH0MLS0tg8NlZHqRwoDZTMVLIyNTA1sNRRygYpQ7YhrzQnJza2FgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149195590",
                 "name": "에프데 룬 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu05M2MJUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0RbmRoY6hmYmlhaGsbE6SuVKVkpKOkqZSlamBqaGljpK2SBFcJPzSnNyYmNrAQ",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu05M2MJUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjrawtzIUMfQzMTSwjA2VkepHCgJlMpUsjI1MDW01FHKBimCG55XmpMTG1sLAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -319,36 +319,36 @@
               {
                 "id": "npc_auto_0_1773149207323",
                 "name": "레마 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=jc0xCsIwGMXxq4Q3f0Ji2qYG8SIlky5iKQqKgwiCi2MHxS6CCDo5VO1Qr9S0d5A6upj5_Xj_FRJo2P2hfmfMvgp7LUGYQ6PfbNPmmLHqkdfnlFXFxt7uAxCG0EhGIEyho6jjKxkqkr0gkNwYwhIaIIyhPR4ISZi07DeRLOK41bPvWJ8ye8mZfe6arGSCK_F9IME5J05dQ3-NcDDSwXgOxncwgYNRDiY0Zv0B",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej1l6pudMxReb97yeukOJR2lEqCYzauNG94smKDwtnnC2-kzFF5taXi9bM2beRPsgPLJQPm8FCCjQMkqOlrX1NzYwlzH2NLMzNggNlZHqRwoDZTMVLIyMTAzNNZRygYpQ7clrzQnB6S6ECz5Zu6M14s2KLze1PF2xg4FQwNzQ7AJOoYGBgY6BjpGsToE1RgSocaYCDUmRKgxJUKNGRFqzIlQYxEbWwsA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149207323",
                 "name": "인버넨 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8HrZmtfLO5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GoLSNpOSUcpWclKKS9FSUepQMkqOlrX0NDI2Nxcx8jSyNDSIjZWR6lcyUpJSUcpU8nK1MDU0ExHKRukDtn8vNKcnNjYWgA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8HrZmtfLO5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82gKSfjNvgh1QPhkon5cCZBQoWUVH6xoaGhmbm-sYWRoZWlrExuoolQPlgbKZSlamBqaGZjpK2SB1yFbklebkxMbWAgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149207323",
                 "name": "툴루 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wwetNLW-6lijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-taGpiaWegYG5kaGRnHxuoolStZKSnpKGUqWZkamBpY6Chlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1wwetNLW-6lijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoXUsDUzMLHWMjUyMj49hYHaVyoDRQMlPJytTA1MBCRykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149207323",
                 "name": "오르프스 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fWCnjddS5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio3XNDC0NLXSMjYxNLCxjY3WUypWslJR0lDKVrEwNTA3MdZSyQcqQjc8rzcmJja0FAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fWCnjddS5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0rpmhpaGFjrGRsYmFZWysjlI5UBoomalkZWpgamCuo5QNUoZsQ15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149207323",
                 "name": "타슈 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytumJUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0bqGRkbGhkY6JiYGFqZmsbE6SuVKVkpKOkqZSlamBqaGFjpK2SB1cMPzSnNyYmNrAQ",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hytumJUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjpa19DIyNjQSMfExMDC1Cw2VkepHCgPlM1UsjI1MDW00FHKBqmDm59XmpMTG1sLAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -368,36 +368,36 @@
               {
                 "id": "npc_auto_0_1773149213991",
                 "name": "파라타마 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5upHQpvp_e87dqhpKNUomSlZPO2ecLb6TMUXm3c8GbBBIVXWxpeL1tjp6SjlKxkpZSXoqSjVKBkFR1tbGlsZKFjaGlhYWoZG6ujVK5kpaSko5SpZGVqYGpopKOUDVKFbkNeaU5ObGwtAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5upHQpvp_e87dqhpKNUAhSzebVxw5sFExTeNk94O32GwqstDa-XrXkzb4IdUD4ZKJ-XAmQUKFlFRxtbGhtZ6BhaWliYWsbG6iiVA2WBcplKVqYGpoZGOkrZIFXoluSV5uTExtYCAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149213991",
                 "name": "칸베라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295u3EHW-6lijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR1uYWFqa6RiZGBkbmMbG6iiVK1kpKekoZSpZmRqYGpjpKGWDVCGbnleakxMbWwsA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet295u3EHW-6lijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoCxNLSzMdIxMjYwPT2FgdpXKgLFAuU8nK1MDUwExHKRukCtmCvNKcnNjYWgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149213991",
                 "name": "아라킬 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerVjx-tla95M7VDSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrY0MTK10DEyMjI3Mo2N1VEqV7JSUtJRylSyMjUwNTDVUcoGqUI2Pa80Jyc2thYA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerVjx-tla95M7VDSUSoB8m1ebdzwZsEEhbfNE95On6HwaksDSHreBDugfDJQPi8FyChQsoqOtjQxMrXQMTIyMjcyjY3VUSoHygLlMpWsTA2AUEcpG6QK2YK80pyc2NhaAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149213991",
                 "name": "웨이타 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274c3cHUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0cZmBiaWOkamxkaGxrGxOkrlSlZKSjpKmUpWpgamBoY6StkgVXCj80pzcmJjawE",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274c3cHUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjra2MzAxFLHyNTYyNA4NlZHqRwoC5TLVLIyNTA1MNRRygapgpueV5qTExtbCwA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149213991",
                 "name": "바레미 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM95_WUKa_X71HSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0tzQy1TGysDQ0s4yN1VEqV7JSUtJRylSyMjUwNTDQUcoGqUI2Pa80Jyc2thYA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetM95_WUKa_X71HSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRhuaWRqY6RhaWhmaWsbE6SuVAWaBcppKVqYGpgYGOUjZIFbIFeaU5ObGxtQA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -417,43 +417,43 @@
               {
                 "id": "npc_auto_0_1773149222690",
                 "name": "오스트라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y-ulW95OaVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjY0MTUyMNMxMjQzMLSMjdVRKleyUlLSUcpUsjI1MDUw0VHKBilDNj6vNCcnNrYWAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y-ulW95OaVHSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRhiamRgZmOkaGZgaGlrGxOkrlQGmgZKaSlamBqYGJjlI2SBmyDXmlOTmxsbUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149222690",
                 "name": "타라무라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetva82bGktcbZijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxuaGBgaG-sYWlhYmlvExuoolStZKSnpKGUqWZkamBoY6yhlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetva82bGktcbZijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoQxMDQ2NjHUMLC0tzi9hYHaVyoDRQMlPJytTA1MBYRykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149222690",
                 "name": "베이루와 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5umNa-XrXkztUVJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrCxNTQQsfQ3MDA2Cg2VkepXMlKSUlHKVPJytTA1MBIRykbpArNgrzSnJzY2FoA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y5umNa-XrXkztUVJR6kEKGTzauOGNwsmKLxtnvB2-gyFV1saQNLzJtgB5ZOB8nkpQEaBklV0tIWJqaGFjqG5gYGxUWysjlI5UBYol6lkZWpgamCko5QNUoVmR15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149222690",
                 "name": "델링하트 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNgzuvujjddS5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio40MDc2NTXQMLS0tDMxiY3WUypWslJR0lDKVrEwNTCxNdZSyQcqQjc8rzcmJja0FAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNgzuvujjddS5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0kaGhubGJjqGlpYWBWWysjlI5UBoomalkZWpgYmmqo5QNUoZsQ15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149222690",
                 "name": "필바라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWp5_XCJa8nz1HSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjYysTS1tNQxtLQ0MjCNjdVRKleyUlLSUcpUsjI1MLE00VHKBilDNj6vNCcnNrYWAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerWp5_XCJa8nz1HSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRRiaWppaWOoaWlkYGprGxOkrlQGmgZKaSlamBiaWJjlI2SBmyDXmlOTmxsbUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149222690",
                 "name": "붉은 전장",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PcyxDcJADEDRXX7tAvsuV1iIRU6uqCKihAJEgZAoQayBsgApmClhCETDAO-d6XGWx_Mz3hAOOOvlNc3v-zxdNwhbnAFhj9earFhKUtRsZSE1ZVUtUjQ3ahHCCQehxXOjasLux_5_f-y6iMsX",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -473,29 +473,29 @@
               {
                 "id": "npc_auto_0_1773149229372",
                 "name": "라시드 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN7xZudW5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio82NjQzNdEwMzQyMjWJjdZTKlayUlHSUMpWsTA1MLC11lLJBquBG55Xm5MTG1gIA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN7xZudW5R0lEqAHJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0ubGRoZmOiaGZgbFRbKyOUjlQFiiXqWRlamBiaamjlA1SBTc9rzQnJza2FgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149229372",
                 "name": "알나하 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer204fXkOa82TVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjjYxMjQ11DE2MzU3MoyN1VEqV7JSUtJRylSyMjUwsbTQUcoGqUI2Pa80Jyc2thYA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer204fXkOa82TVHSUSoB8m1ebdzwZsEEhbfNE95On6HwakvD62Vr3sybYAeUTwbK56UAGQVKVtHRJkaGpoY6xmam5kaGsbE6SuVAWaBcppKVqYGJpYWOUjZIFbIFeaU5ObGxtQA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149229372",
                 "name": "아지르 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-tla950LVHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjrYwMjGx1DE2NrCwNIqN1VEqV7JSUtJRylSyMjUwsTTXUcoGqUI2Pa80Jyc2thYA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN3y-tla950LVHSUSoB8m1ebdzwZsEEhbfNE95On6HwaksDSHreBDugfDJQPi8FyChQsoqOtjAyMbHUMTY2sLA0io3VUSoHygLlMpWsTA1MLM11lLJBqpAtyCvNyYmNrQUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149229372",
                 "name": "푸자라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer10y5uWHa-7e5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio41MTU2NDHWMLCxNLY1jY3WUypWslJR0lDKVrEwNTCzNdJSyQcqQjc8rzcmJja0FAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer10y5uWHa-7e5R0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0kampqZGhjpGFpamlcWysjlI5UBoomalkZWpgYmmmo5QNUoZsQ15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -515,36 +515,36 @@
               {
                 "id": "npc_auto_0_1773149240120",
                 "name": "샤샤 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN1x9spe97MWKKko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHW1kampgbqljbGlsYW4YG6ujVK5kpaSko5SpZGVqYGphqKOUDVKGbHxeaU5ObGwtAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN1x9spe97MWKKko1QC5Nu82rjhzYIJCm-bJ7ydPkPh1ZaG18vWvJk3wQ4onwyUz0sBMgqUrKKjjUxNDcwtdYwtjS3MDWNjdZTKgdJAyUwlK1MDUwtDHaVskDJkG_JKc3JiY2sB",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149240120",
                 "name": "포르타넨 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fW8tW8bt7xetkFJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOtrI0sjU3FjHxNTC3MA4NlZHqVzJSklJRylTycrUwNTCQEcpG6QMzYa80pyc2NhaAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejul5fW8tW8bt7xetkFJR6kEKGTzauOGNwsmKLxtnvB2-gyFV1saXi9b82beBDugfDJQPi8FyChQsoqONrI0MjU31jExtTA3MI6N1VEqB0oDJTOVrEwNTC0MdJSyQcrQLMkrzcmJja0FAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149240120",
                 "name": "레라오 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g4-2UFiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaCNzYxMLCx1TExNTC5PYWB2lciUrJSUdpUwlK1MDU3NLHaVskDK42XmlOTmxsbUA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2g4-2UFiUdpRIgx-bVxg1vFkxQeNs84e30GQqvtjS8XrbmzbwJdkD5ZKB8XgqQUaBkFR1tZG5sYmGhY2piYmphEhuro1QOlAZKZipZmRqYmlvqKGWDlMGNzyvNyYmNrQUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149240120",
                 "name": "틴베라 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84s3CDUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0UZGlgYWZjqmRpYmZhaxsTpK5UpWSko6SplKVqYGpuYWOkrZIGVws_NKc3JiY2sB",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO84s3CDUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjrayMjSwMJMx9TI0sTMIjZWR6kcKA2UzFSyMjUwNbfQUcoGKYMbn1eakxMbWwsA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149240120",
                 "name": "로즈반 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1z5u2nrdT9ijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsbGBmaWuiYGFgYWRrGxuoolStZKSnpKGUqWZkamFoY6Shlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN1z5u2nrdT9ijpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoYwMjQ1MLHRMDCyNLw9hYHaVyoDRQMlPJytTA1MJIRykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
@@ -564,71 +564,71 @@
               {
                 "id": "npc_auto_0_1773149247320",
                 "name": "더코 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN3ypt5E5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyioy1MTEwtzHVMDC2MDAxiY3WUypWslJR0lDKVrEwNzExNdZSyQcrgZueV5uTExtYCAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN3ypt5E5R0lEqAHJtXGze8WTBB4W3zhLfTZyi82tLwetkaoLQdUD4ZKJ-XAmQUKFlFR1uYmJhamOuYGFoYGRjExuoolQOlgZKZSlamBmampjpK2SBlcOPzSnNyYmNrAQ",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149247320",
                 "name": "보아 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetux5vW8BiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaBNDUxNTCx1jM0tTU4PYWB2lciUrJSUdpUwlK1MDM1NjHaVskDK42XmlOTmxsbUA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetux5vW8BiUdpRIgx-bVxg1vFkxQeNs84e30GQqvtjS8XrbmzbwJdkD5ZKB8XgqQUaBkFR1tYmhqYmqhY2xmaWpqEBuro1QOlAZKZipZmRqYmRrrKGWDlMGNzyvNyYmNrQUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149247320",
                 "name": "오리샤 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPa8LZ7i5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tImRgZGFqY6xkaGpsWFsrI5SuZKVkpKOUqaSlamBmamRjlI2SBnc7LzSnJzY2FoA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPa8LZ7i5KOUgmQY_Nq44Y3CyYovG2e8Hb6DIVXWxpeL1vzZt4EO6B8MlA-LwXIKFCyio42MTIwsjDVMTYyNDU2jI3VUSoHSgMlM5WsTA3MTI10lLJByuDG55Xm5MTG1gIA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149247320",
                 "name": "카슈마 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-u5e173bnjd3fFmWYeSjlKJkpWSzdvmCW-nz1B4tXHDmwUTFF5taXi9bI2dko5SspKVUl6Kko5SgZJVdLSppaGlmamOsZm5iYFBbKyOUrmSlZKSjlKmkpWpgZmpoY5SNkgZpiV5pTk5sbG1AA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-u5e173bnjd3fFmWYeSjlIJUNTm1cYNbxZMUHjbPOHt9BkKr7Y0vF625s28CXZA-WSgfF4KkFGgZBUdbWppaGlmqmNsZm5iYBAbq6NUDpQGSmYqWZkamJka6ihlg5Rh2pNXmpMTG1sLAA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149247320",
                 "name": "할마드 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15233FiUdpRIlKyWbt80T3k6fofBq44Y3CyYovNrS8HrZGjslHaVkJSulvBQlHaUCJavoaFNTCxNjMx1jYwsDQ4PYWB2lciUrJSUdpUwlK1MDM1MDHaVskDK42XmlOTmxsbUA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15233FiUdpRIgx-bVxg1vFkxQeNs84e30GQqvtjS8XrbmzbwJdkD5ZKB8XgqQUaBkFR1tamphYmymY2xsYWBoEBuro1QOlAZKZipZmRqYmRroKGWDlMGNzyvNyYmNrQUA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149247320",
                 "name": "시르나 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerOn4fXKOUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0SYmZgbmljpGZgbmhoaxsTpK5UpWSko6SplKVqYGZiaWOkrZIGVws_NKc3JiY2sB",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerOn4fXKOUo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjraxMTMwNxSxwhIGhrGxuoolQOlgZKZSlamBmYmljpK2SBlcOPzSnNyYmNrAQ",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149247320",
                 "name": "티그리스 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my9vmhrc9PUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0SYGJpZG5jpGppZG5uaxsTpK5UpWSko6SplKVqYGZiYWOkrZIGXIxueV5uTExtYCAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1my9vmhrc9PUo6SiVAvs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjraxMDE0shcx8gUSJrHxuoolQOlgZKZSlamBmYmFjpK2SBlyDbklebkxMbWAgA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149247320",
                 "name": "에스파 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXK5Uo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0SZGBoYmFjpGxiZmpgaxsTpK5UpWSko6SplKVqYGZibmOkrZIGVws_NKc3JiY2sB",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXK5Uo6SiVAjs2rjRveLJig8LZ5wtvpMxRebWl4vWzNm3kT7IDyyUD5vBQgo0DJKjraxMjA0MRCx8jYxMzUIDZWR6kcKA2UzFSyMjUwMzHXUcoGKYMbn1eakxMbWwsA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149247320",
                 "name": "리에드 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuv43X3kjczOpR0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio40tTM0NjXQMzU3NLS1iY3WUypWslJR0lDKVrEwNzExMdZSyQcqQjc8rzcmJja0FAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuv43X3kjczOpR0lEqAfJtXGze8WTBB4W3zhLfTZyi82tLwetmaN_Mm2AHlk4HyeSlARoGSVXS0sYWpuaGRjqG5qbmlRWysjlI5UBoomalkZWpgZmKqo5QNUoZsQ15pTk5sbC0A",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149247320",
                 "name": "소코타 섬",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXSLa-7lyjpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFRxsbmxmaWuoYmpgbGZnGxuoolStZKSnpKGUqWZkamJmY6Chlg5QhG59XmpMTG1sLAA",
-                "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXSLa-7lyjpKJUA-TavNm54s2CCwtvmCW-nz1B4taXh9bI1b-ZNsAPKJwPl81KAjAIlq-hoY2MzQ1NLHUMTcyMj09hYHaVyoDRQMlPJytTAzMRERykbpAzZhrzSnJzY2FoA",
+                "desc": "배를 타고 해당 섬에 직접 방문하여 <거점 탐험 관리자>와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
