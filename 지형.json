@@ -550,7 +550,7 @@
               {
                 "id": "npc_auto_11_1773148956604",
                 "name": "추출장",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSej1lyuu5e1637ngztUVJR6lEyUpJSUcpWclKqVBJR6lAySo6WtfIwtzcQEfX3NzQzDI2VkepHKIoU8nKxNDAwlxHKRukDM2ovNKcnNjYWgA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
