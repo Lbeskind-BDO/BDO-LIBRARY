@@ -9448,7 +9448,7 @@
               {
                 "id": "npc_auto_0_1794658017681",
                 "name": "웜홀",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/h118",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/h118|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%97%90%EB%8B%A4%EB%8B%88%EC%95%84%EC%9D%98%20%EC%83%9D%ED%83%9C(%EB%82%B4%EB%B6%80)/%EB%B3%B4%EC%9D%B4%EB%8D%B0%EC%BC%80%EC%95%84%EC%9D%98%20%EC%83%9D%ED%83%9C/%EC%9B%9C%ED%99%80_1.png",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
