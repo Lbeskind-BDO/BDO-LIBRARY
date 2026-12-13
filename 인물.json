@@ -16961,7 +16961,15 @@
             "id": "theme_1797122599283_에다니아 외부의 사람들",
             "name": "에다니아 외부의 사람들",
             "energy": "",
-            "items": []
+            "items": [
+              {
+                "id": "item_1797123145_kb847",
+                "name": "에다나의 파편",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
           },
           {
             "id": "theme_1797122599283_에다니아 내부의 사람들",
