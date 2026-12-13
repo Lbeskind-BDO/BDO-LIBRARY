@@ -2573,7 +2573,7 @@
               {
                 "id": "npc_auto_9_1773149038989",
                 "name": "위니 산장",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=PY6xisJQFER_5TL1FcQkmH0s_kh41VayEhVWLEQIkiKs2iWgEIOLqM0WKbYR8kW5N_-wyAPb4cyZWSGGgZapbDMwvmDwrudCzo8RGB8wmIIxg4miXhD6gzDknjcMPL9vLWMJAzDGMH4QDN8Yn0_wpYsXk8kTm7s0O-ilASPSbam3HemlaevUkuxzauuiK_70nsh3Tl32K3Upp4a0usojBUN2SXfM5aekl8atkG5qra56OpD7TS7XY0KuBGvX_w",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
