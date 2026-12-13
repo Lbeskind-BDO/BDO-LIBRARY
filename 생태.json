@@ -9539,7 +9539,7 @@
               {
                 "id": "npc_auto_0_1794658017682",
                 "name": "용암황소",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/p875045_856448?n=%EC%9A%A9%EC%95%94+%ED%99%A9%EC%86%8C",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
