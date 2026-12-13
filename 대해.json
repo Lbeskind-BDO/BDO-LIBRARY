@@ -613,7 +613,7 @@
               {
                 "id": "npc_auto_7_1773149247320",
                 "name": "에스파 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/에스파%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/에스파%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15fXK5Uo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0SZGBoYmFjpGxiZmpgaxsTpK5UpWSko6SplKVqYGZibmOkrZIGVws_NKc3JiY2sB",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
