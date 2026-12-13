@@ -32,7 +32,7 @@
               {
                 "id": "npc_auto_2_1773149162321",
                 "name": "시오닐 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/시오닐%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/시오닐%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1szZsZS952b3jdNENJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrXxNLIyMRYx9LS1MwwNlZHqVzJSklJRylTycrUwNTYVEcpG6QMzYa80pyc2NhaAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
