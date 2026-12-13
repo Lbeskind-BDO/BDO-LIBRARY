@@ -25,7 +25,7 @@
               {
                 "id": "npc_auto_1_1773149162321",
                 "name": "테야말 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/테야말%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/테야말%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2z5fWUqW_bFijpKJUoWSnZvG2e8Hb6DIVXGze8WTBB4dWWhtfL1tgp6SglK1kp5aUo6SgVKFlFR-uaGlkYmRvpmJuZm5jGxuoolStZKSnpKGUqWZkamBqb6Shlg5QhG59XmpMTG1sLAA",
                 "desc": "배를 타고 에페리아 해역의 테야말 섬 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
