@@ -326,7 +326,7 @@
               {
                 "id": "npc_auto_1_1773149207323",
                 "name": "인버넨 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/인버넨%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/인버넨%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetvc8HrZmtfLO5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GoLSNpOSUcpWclKKS9FSUepQMkqOlrX0NDI2Nxcx8jSyNDSIjZWR6lcyUpJSUcpU8nK1MDU0ExHKRukDtn8vNKcnNjYWgA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
