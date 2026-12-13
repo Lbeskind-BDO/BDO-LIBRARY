@@ -396,7 +396,7 @@
               {
                 "id": "npc_auto_6_1773149476035",
                 "name": "콕스 감옥",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24255",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -466,21 +466,21 @@
               {
                 "id": "npc_auto_16_1773149476035",
                 "name": "해적 감시탑",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24019",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773149476035",
                 "name": "해적 보물 상자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24086",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149476035",
                 "name": "해적 깃발",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24085",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -1383,7 +1383,7 @@
               {
                 "id": "npc_auto_8_1773149502396",
                 "name": "늪지 포건 전사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22019",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1558,14 +1558,14 @@
               {
                 "id": "npc_auto_9_1773149506678",
                 "name": "오크 버섯 화로",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24068",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149506678",
                 "name": "오크 대형 솥단지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24067",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1579,7 +1579,7 @@
               {
                 "id": "npc_auto_12_1773149506678",
                 "name": "작은 붉은 오크",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20503",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1796,7 +1796,7 @@
               {
                 "id": "npc_auto_4_1773149512010",
                 "name": "부패의 군주 크자카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23001",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1866,7 +1866,7 @@
               {
                 "id": "npc_auto_0_1773149534254",
                 "name": "잠복 중인 바위 거미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24234",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1880,14 +1880,14 @@
               {
                 "id": "npc_auto_2_1773149534254",
                 "name": "불곰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20556",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149534254",
                 "name": "뾰족 바위 거미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20554",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1985,21 +1985,21 @@
               {
                 "id": "npc_auto_17_1773149534254",
                 "name": "어린 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20185",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149534254",
                 "name": "갈색 너구리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20258",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149534254",
                 "name": "푸른 도마뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20255",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2090,7 +2090,7 @@
               {
                 "id": "npc_auto_32_1773149534254",
                 "name": "붉은 멧돼지 굴",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24103",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2146,14 +2146,14 @@
               {
                 "id": "npc_auto_0_1773149535800",
                 "name": "동굴 맹독 식물",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20555",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149535800",
                 "name": "엔트 수정 나무",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24238",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2426,7 +2426,7 @@
               {
                 "id": "npc_auto_12_1773149540974",
                 "name": "트롤 식량창고",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24205",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2545,14 +2545,14 @@
               {
                 "id": "npc_auto_4_1773149543589",
                 "name": "미친 함성 사우닐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20516",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149543589",
                 "name": "정체불명의 솥단지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24087",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2594,7 +2594,7 @@
               {
                 "id": "npc_auto_0_1773149545668",
                 "name": "사우닐 부대장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20165",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3119,7 +3119,7 @@
               {
                 "id": "npc_auto_0_1773149558344",
                 "name": "크자카의 손",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster25070",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3133,28 +3133,28 @@
               {
                 "id": "npc_auto_2_1773149558344",
                 "name": "실패한 크자카의 기운",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20563",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149558344",
                 "name": "칼페온 정예 그림자 여사제",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20197",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149558344",
                 "name": "동굴 종유석",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24239",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149558344",
                 "name": "크자카의 잔재",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24236",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3168,7 +3168,7 @@
               {
                 "id": "npc_auto_7_1773149558344",
                 "name": "칼페온 정예 그림자 기사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20196",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3399,7 +3399,7 @@
               {
                 "id": "npc_auto_1_1773149565133",
                 "name": "폐허 괴물",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22070",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3525,7 +3525,7 @@
               {
                 "id": "npc_auto_0_1773149567231",
                 "name": "석화돼 버린 인부 조각상",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24235",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3742,28 +3742,28 @@
               {
                 "id": "npc_auto_0_1773149571919",
                 "name": "칼페온 거대벌",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20351",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149571919",
                 "name": "가면올빼미 궁수",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20350",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149571919",
                 "name": "가면올빼미 전사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20349",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149571919",
                 "name": "가면올빼미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20348",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3945,28 +3945,28 @@
               {
                 "id": "npc_auto_1_1773149589060",
                 "name": "카츠바리악",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23144",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149589060",
                 "name": "가모스",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23120",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149589060",
                 "name": "리브르",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23544",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149589060",
                 "name": "어둠의 군주 벨모른",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23520",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3980,105 +3980,105 @@
               {
                 "id": "npc_auto_6_1773149589060",
                 "name": "검은 갈기",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23015",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149589060",
                 "name": "헥세 마리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23744",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149589060",
                 "name": "우르곤",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23784",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149589060",
                 "name": "로닌",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23783",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149589060",
                 "name": "미루목 파괴자 오핀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23767",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149589060",
                 "name": "무라카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23097",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149589060",
                 "name": "귄트",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23102",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149589060",
                 "name": "감시자 오핀 테트",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23754",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149589060",
                 "name": "미루목 주시자 오핀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23751",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149589060",
                 "name": "나크 브뤼시카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27161",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773149589060",
                 "name": "아히브의 그리폰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23752",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773149589060",
                 "name": "누베르",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23032",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149589060",
                 "name": "아그라칸",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23746",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149589060",
                 "name": "페리드",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23722",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773149589060",
                 "name": "비라기",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23018",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4141,14 +4141,14 @@
               {
                 "id": "npc_auto_29_1773149589060",
                 "name": "미친 과학자 조수",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23516",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_30_1773149589060",
                 "name": "켈카스",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23023",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4162,28 +4162,28 @@
               {
                 "id": "npc_auto_32_1773149589060",
                 "name": "고대 쿠툼",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23073",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_33_1773149589060",
                 "name": "모굴리스",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23745",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_34_1773149589060",
                 "name": "사우닐 공성대장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27128",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_35_1773149589060",
                 "name": "카란다",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23060",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4225,7 +4225,7 @@
               {
                 "id": "npc_auto_0_1773149598504",
                 "name": "메디아 돌멘게 알",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24251",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4246,14 +4246,14 @@
               {
                 "id": "npc_auto_3_1773149598504",
                 "name": "메디아 어린 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20220",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149598504",
                 "name": "돌꼬리 들소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20734",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4267,28 +4267,28 @@
               {
                 "id": "npc_auto_6_1773149598504",
                 "name": "풍뎅이 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20712",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149598504",
                 "name": "높은 머리 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20711",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149598504",
                 "name": "메디아 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20710",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149598504",
                 "name": "엘테",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster20724",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4428,7 +4428,7 @@
               {
                 "id": "npc_auto_0_1773149601627",
                 "name": "조잡한 나무인형",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24252",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -4666,7 +4666,7 @@
               {
                 "id": "npc_auto_12_1773149604749",
                 "name": "투구족 광산",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24230",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5261,7 +5261,7 @@
               {
                 "id": "npc_auto_11_1773149618360",
                 "name": "고대 유적 수호탑",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24254",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -5289,7 +5289,7 @@
               {
                 "id": "npc_auto_1_1773149628200",
                 "name": "사막 전갈",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21236",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5303,7 +5303,7 @@
               {
                 "id": "npc_auto_3_1773149628200",
                 "name": "라이텐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22086",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5317,14 +5317,14 @@
               {
                 "id": "npc_auto_5_1773149628200",
                 "name": "미커 도롱뇽",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21343",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149628200",
                 "name": "코코넛 부리새",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21342",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5338,42 +5338,42 @@
               {
                 "id": "npc_auto_8_1773149628200",
                 "name": "맹독 사막 전갈",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21237",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149628200",
                 "name": "발렌시아 새끼사자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21235",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149628200",
                 "name": "발렌시아 암사자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21234",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149628200",
                 "name": "돌산 박쥐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27069",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149628200",
                 "name": "부랑 박쥐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27068",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149628200",
                 "name": "키슬리브 하피 술사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27067",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5401,7 +5401,7 @@
               {
                 "id": "npc_auto_17_1773149628200",
                 "name": "사막 이구아나",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21245",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5415,14 +5415,14 @@
               {
                 "id": "npc_auto_19_1773149628200",
                 "name": "사막 여우",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21240",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773149628200",
                 "name": "발렌시아 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21239",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5436,14 +5436,14 @@
               {
                 "id": "npc_auto_22_1773149628200",
                 "name": "발렌시아 암코끼리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21218",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_23_1773149628200",
                 "name": "거대 사막 전갈",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21210",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5457,7 +5457,7 @@
               {
                 "id": "npc_auto_25_1773149628200",
                 "name": "돌산 거북용",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21152",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -5548,7 +5548,7 @@
               {
                 "id": "npc_auto_4_1773149631929",
                 "name": "카드리 수문장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21263",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5674,14 +5674,14 @@
               {
                 "id": "npc_auto_5_1773149635032",
                 "name": "테르다 투창병",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27071",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149635032",
                 "name": "테르다 보병",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27070",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5779,7 +5779,7 @@
               {
                 "id": "npc_auto_5_1773149637145",
                 "name": "석괴 와라곤 알",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster24272",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -5898,7 +5898,7 @@
               {
                 "id": "npc_auto_3_1773149640829",
                 "name": "사막 나가 수문장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21266",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5954,7 +5954,7 @@
               {
                 "id": "npc_auto_4_1773149642955",
                 "name": "사막 포건 수문장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21264",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5996,21 +5996,21 @@
               {
                 "id": "npc_auto_1_1773149645059",
                 "name": "초승달 신도",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21273",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149645059",
                 "name": "초승달 감시자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21272",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149645059",
                 "name": "초승달 수문장",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21265",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6052,7 +6052,7 @@
               {
                 "id": "npc_auto_0_1773149646611",
                 "name": "고대 문명 기원자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21213",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6066,56 +6066,56 @@
               {
                 "id": "npc_auto_2_1773149646611",
                 "name": "고대 문명 추종자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21211",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149646611",
                 "name": "데몰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21226",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149646611",
                 "name": "부르몰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21225",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149646611",
                 "name": "알텐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21224",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149646611",
                 "name": "칼텐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21223",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149646611",
                 "name": "카시우스",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21221",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149646611",
                 "name": "크레아토르",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21220",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149646611",
                 "name": "고대의 아토르",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21187",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6206,7 +6206,7 @@
               {
                 "id": "npc_auto_11_1773149648706",
                 "name": "투투카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21222",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6535,7 +6535,7 @@
               {
                 "id": "npc_auto_6_1773149666467",
                 "name": "페리나",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22088",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6549,7 +6549,7 @@
               {
                 "id": "npc_auto_8_1773149666467",
                 "name": "그리폰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22092",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6563,14 +6563,14 @@
               {
                 "id": "npc_auto_10_1773149666467",
                 "name": "벨라도나 코끼리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22089",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149666467",
                 "name": "그리폰의 알",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster25077",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6584,21 +6584,21 @@
               {
                 "id": "npc_auto_0_1773149668712",
                 "name": "수정 악어",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21672",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149668712",
                 "name": "벨로미무스",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21674",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149668712",
                 "name": "녹석 뿔소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21671",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6612,28 +6612,28 @@
               {
                 "id": "npc_auto_4_1773149668712",
                 "name": "로아뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21517",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149668712",
                 "name": "바위 가고일",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21770",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149668712",
                 "name": "새끼 바위 가고일",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21769",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149668712",
                 "name": "흑표범",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22091",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6647,14 +6647,14 @@
               {
                 "id": "npc_auto_9_1773149668712",
                 "name": "밀렵꾼",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21520",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149668712",
                 "name": "카마실비아 불곰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21518",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6675,266 +6675,266 @@
               {
                 "id": "npc_auto_1_1773149671860",
                 "name": "청금석 들소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21569",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149671860",
                 "name": "오염된 덩쿨지기",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21568",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149671860",
                 "name": "오염된 수풀지기",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21567",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149671860",
                 "name": "베라 초원게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21566",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149671860",
                 "name": "풀밭 고슴도치",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21565",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149671860",
                 "name": "바위 코뿔소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21564",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149671860",
                 "name": "카마실비아 약초 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21562",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149671860",
                 "name": "카마실비아 잡목 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21561",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149671860",
                 "name": "카마실비아 작은 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21560",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149671860",
                 "name": "카마실비아 거친 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21559",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149671860",
                 "name": "풀숲 딱정벌레",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21558",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149671860",
                 "name": "산림 박쥐",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21555",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149671860",
                 "name": "깃털 족제비",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21554",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149671860",
                 "name": "카마실비아 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21551",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149671860",
                 "name": "회색빛 여우",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21550",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_16_1773149671860",
                 "name": "카마실비아 암컷 뿔 사슴",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21586",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_17_1773149671860",
                 "name": "카마실비아 어린 뿔 사슴",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21585",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149671860",
                 "name": "카마실비아 뿔 사슴",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21584",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149671860",
                 "name": "흙모래 작은 두더지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21583",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_20_1773149671860",
                 "name": "카마실비아 어린 산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21582",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_21_1773149671860",
                 "name": "카마실비아 족제비",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21581",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_22_1773149671860",
                 "name": "청금석 나무 정령",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21580",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_23_1773149671860",
                 "name": "청금석 거미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21579",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_24_1773149671860",
                 "name": "청금조각 거미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21578",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_25_1773149671860",
                 "name": "큰 뿔 도마뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21574",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_26_1773149671860",
                 "name": "붉은 부리 포식자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21573",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_27_1773149671860",
                 "name": "라벤더 쿠쿠새",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21572",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_28_1773149671860",
                 "name": "청금비늘 이구아나",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21571",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_29_1773149671860",
                 "name": "물소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21547",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_30_1773149671860",
                 "name": "독 가시 촉수",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21543",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_31_1773149671860",
                 "name": "수풀 소라게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21542",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_32_1773149671860",
                 "name": "카마실비아 작은 도마뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21541",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_33_1773149671860",
                 "name": "큰 뿔 멧돼지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21538",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_34_1773149671860",
                 "name": "작은 벌떼",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21537",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_35_1773149671860",
                 "name": "초롱 홍학",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21536",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_36_1773149671860",
                 "name": "흙모래 두더지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21535",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_37_1773149671860",
                 "name": "수풀 거미",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21534",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_38_1773149671860",
                 "name": "밤색 너구리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21533",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6962,7 +6962,7 @@
               {
                 "id": "npc_auto_2_1773149674011",
                 "name": "만샤움 나크의 창",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster25084",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7060,7 +7060,7 @@
               {
                 "id": "npc_auto_6_1773149675625",
                 "name": "보라로",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster27141",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7333,14 +7333,14 @@
               {
                 "id": "npc_auto_5_1773149683676",
                 "name": "가이핀라시아 척살자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23970",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149683676",
                 "name": "가이핀라시아 경계자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23969",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -7396,112 +7396,112 @@
               {
                 "id": "npc_auto_0_1773149700935",
                 "name": "바위뿔 도마뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21774",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149700935",
                 "name": "뾰족돌 도마뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21773",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149700935",
                 "name": "바위 코브라",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21758",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149700935",
                 "name": "바위 전갈",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21757",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149700935",
                 "name": "마못",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21756",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149700935",
                 "name": "돌뿌리 아르마딜로",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21755",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149700935",
                 "name": "돌갑옷 돼지",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21754",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149700935",
                 "name": "야크",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21753",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149700935",
                 "name": "폭발 괴석",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21751",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149700935",
                 "name": "라마",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21750",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_10_1773149700935",
                 "name": "고원 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21772",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_11_1773149700935",
                 "name": "고원 회색 늑대",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21768",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149700935",
                 "name": "과나코",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21767",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149700935",
                 "name": "드리간 암컷 염소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21765",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149700935",
                 "name": "드리간 수컷 염소",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21760",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_15_1773149700935",
                 "name": "뾰족돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21759",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -7690,7 +7690,7 @@
               {
                 "id": "npc_auto_7_1773149706201",
                 "name": "크바리악",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21783",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7921,21 +7921,21 @@
               {
                 "id": "npc_auto_6_1773149729302",
                 "name": "아히브 마성전사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21806",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149729302",
                 "name": "아히브 단죄자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21805",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149729302",
                 "name": "아히브 칠흑 추적자",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster21804",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -8489,21 +8489,21 @@
               {
                 "id": "npc_auto_0_1773149763826",
                 "name": "옥진시니 전통 화로",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23473",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149763826",
                 "name": "옥진시니 돌무덤",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23472",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149763826",
                 "name": "옥진시니 토템",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster23471",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -8545,21 +8545,21 @@
               {
                 "id": "npc_auto_0_1773149766001",
                 "name": "설원 검은 야크",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22243",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149766001",
                 "name": "얼음꼬리 족제비",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22242",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149766001",
                 "name": "설원 야크",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22239",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -8573,35 +8573,35 @@
               {
                 "id": "npc_auto_4_1773149766001",
                 "name": "설원 마코르",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22238",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149766001",
                 "name": "설표",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22237",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149766001",
                 "name": "겨울곰",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22236",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149766001",
                 "name": "설원 일리피카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22235",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149766001",
                 "name": "서리 늑대",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster22234",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -8622,14 +8622,14 @@
               {
                 "id": "npc_auto_1_1773149767123",
                 "name": "무라스카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster61210",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149767123",
                 "name": "철갑 무라스카",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster61208",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -9007,21 +9007,21 @@
               {
                 "id": "npc_auto_3_1773149814326",
                 "name": "검은 날개",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28375",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149814326",
                 "name": "흑정령에 잠식된 검사",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28408",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149814326",
                 "name": "흑정령에 잠식된 용병",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28409",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -9112,7 +9112,7 @@
               {
                 "id": "npc_auto_0_1773149818136",
                 "name": "흑정령에 잠식된 인어",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28412",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -9168,28 +9168,28 @@
               {
                 "id": "npc_auto_0_1773149819709",
                 "name": "산호 돌멘게",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28115",
+                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149819709",
                 "name": "금잎새뱀",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28150",
+                "detailImg": "",
                 "desc": "크론성 터 인근 등지에서 사냥하여 확률적으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149819709",
                 "name": "절벽산양",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28349",
+                "detailImg": "",
                 "desc": "발레노스 산맥 인근의 절벽산양을 사냥하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149819709",
                 "name": "바위코끼리",
-                "detailImg": "https://black.inven.co.kr/dataninfo/map/#target=monster28165",
+                "detailImg": "",
                 "desc": "특정 바위 지대에서 서식하는 바위코끼리 사냥",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
