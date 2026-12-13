@@ -655,7 +655,7 @@
               {
                 "id": "npc_auto_1_1773149260063",
                 "name": "오킬루아의 눈",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/오킬루아의%20눈.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/오킬루아의%20눈.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejt9yeu5e15PnqPweuGaN10rlHSUSpSslGzebNj7avOCN8sbXu3YYKeko5SsZKVUnqGko1SgZBUdrWtoYGhuaKhjZmxoYmwUG6ujVK5kpaSko5SpZGViaWpuoaOUDVKHxfi80pycWJ1opTczlrxtWvN68Yo3U1vezJ2h8LqjQ0nH0jI2thYA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
