@@ -3938,7 +3938,7 @@
               {
                 "id": "npc_boss_0_1797203950731",
                 "name": "하둠",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer15y5u5W173bnizp-HN1JY3c2covNrW82ZRj5KOUomSlZLNq81b307vAIm_6V7wZvpaOyUdpWQlK6V8JR2lAiWr6GgLE1NLMxMdM1NjEwOT2FgdpXIlKyUlHaVMJSsTcwsDAx2lbJAyfDbllebkxMbWAgA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
