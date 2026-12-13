@@ -1920,6 +1920,13 @@
             "energy": 2,
             "items": [
               {
+                "id": "item_1797121617_yn9sj",
+                "name": "세드리오",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_olvia_0",
                 "name": "메르브",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1yyuulW17v6FHSUSoB8m3ezFvzunvFm6Y1dkCRZKBIPpAuULKKjtY1NDQ0NzHVMTS1NDawiI3VUSoHSr-Zseb1zpY3U1sUgPjNzi2veze8Xr8DqCdTycrMyNTASEcpG6Qb2aa80pyc2NhaAA",
@@ -1974,13 +1981,6 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerN_wetla97MWKKko1QC5Nu8bpr1pnvO26kzX23eo_Bq64Q3HTPsgHLJQLm0TCCjQMkqOlrX0MDS1NxIx9DEwtzSPDZWR6kcZNaMNa93tryZ2qIAxG92bnndu-H1-h1APZlKVmZGJpYGOkrZIN3IluaV5uTExtYCAA",
                 "desc": "해당 NPC와 대화하거나 친밀도를 올려 획득",
                 "icon": ""
-              },
-              {
-                "id": "item_1797121617_yn9sj",
-                "name": "세드리오",
-                "detailImg": "",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_olvia_8",
