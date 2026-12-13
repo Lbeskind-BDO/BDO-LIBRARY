@@ -9581,7 +9581,7 @@
               {
                 "id": "npc_auto_2_1773149840050",
                 "name": "발레노스 해안 어종",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVIArf97Im4iOiLtiLTroZwiLCJ0IjoiIiwiYyI6ImIiLCJwIjpbWy02NDg4NywtNjQyODddXSwidyI6Iuq4gOumrOyLnCDrp4jsnYQiLCJpIjo2MTJ9",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
