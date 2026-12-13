@@ -676,7 +676,7 @@
               {
                 "id": "npc_auto_4_1773149260063",
                 "name": "자감 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/자감%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/자감%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwptZW5R0lEqUrJRsXs_rV3jTtObNgo7X3SvslHSUkpWslNJLlXSUCpSsoqN1DY0sjEyMdMyMLEyMLWNjdZTKlayUlHSUMpWsTEwMTS11lLJB6uCm5pXm5MTG1gIA",
                 "desc": "오킬루아의 NPC 자운",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
