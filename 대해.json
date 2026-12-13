@@ -578,7 +578,7 @@
               {
                 "id": "npc_auto_2_1773149247320",
                 "name": "오리샤 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/오리샤%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/오리샤%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetPa8LZ7i5KOUomSlZLN2-YJb6fPUHi1ccObBRMUXm1peL1sjZ2SjlKykpVSXoqSjlKBklV0tImRgZGFqY6xkaGpsWFsrI5SuZKVkpKOUqaSlamBmamRjlI2SBnc7LzSnJzY2FoA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
