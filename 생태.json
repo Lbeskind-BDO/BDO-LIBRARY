@@ -1866,7 +1866,7 @@
               {
                 "id": "npc_auto_0_1773149534254",
                 "name": "잠복 중인 바위 거미",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster24234",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1880,14 +1880,14 @@
               {
                 "id": "npc_auto_2_1773149534254",
                 "name": "불곰",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20556",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149534254",
                 "name": "뾰족 바위 거미",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20554",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -1985,21 +1985,21 @@
               {
                 "id": "npc_auto_17_1773149534254",
                 "name": "어린 산양",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20185",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_18_1773149534254",
                 "name": "갈색 너구리",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20258",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_19_1773149534254",
                 "name": "푸른 도마뱀",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20255",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -2090,7 +2090,7 @@
               {
                 "id": "npc_auto_32_1773149534254",
                 "name": "붉은 멧돼지 굴",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster24103",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -3525,7 +3525,7 @@
               {
                 "id": "npc_auto_0_1773149567231",
                 "name": "석화돼 버린 인부 조각상",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster24235",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5303,7 +5303,7 @@
               {
                 "id": "npc_auto_3_1773149628200",
                 "name": "라이텐",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22087",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22350",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5338,7 +5338,7 @@
               {
                 "id": "npc_auto_8_1773149628200",
                 "name": "맹독 사막 전갈",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55588",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55589",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5359,21 +5359,21 @@
               {
                 "id": "npc_auto_11_1773149628200",
                 "name": "돌산 박쥐",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22692",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27069",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_12_1773149628200",
                 "name": "부랑 박쥐",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22691",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27068",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_13_1773149628200",
                 "name": "키슬리브 하피 술사",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22690",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22705",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -5415,7 +5415,7 @@
               {
                 "id": "npc_auto_19_1773149628200",
                 "name": "사막 여우",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55061",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55062",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6094,7 +6094,7 @@
               {
                 "id": "npc_auto_6_1773149646611",
                 "name": "칼텐",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21223",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27817",
                 "desc": "크레아토르 체력 50%를 까면 나타납니다. 최근의 무기들로 때리면 아마 한방컷 날것이니 주의하세요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6108,14 +6108,14 @@
               {
                 "id": "npc_auto_8_1773149646611",
                 "name": "크레아토르",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster26913",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster26914",
                 "desc": "최근의 무기들로 때리면 아마 한방컷 날것이니 주의하세요",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1773149646611",
                 "name": "고대의 아토르",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster45317",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster45365",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6206,7 +6206,7 @@
               {
                 "id": "npc_auto_11_1773149648706",
                 "name": "투투카",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21222",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22308",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6409,7 +6409,7 @@
               {
                 "id": "item_1797157899_s5b1z",
                 "name": "린부르크",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster26495",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster26496",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6437,63 +6437,63 @@
               {
                 "id": "npc_auto_0_1773149655028",
                 "name": "레크라샨",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21479",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21477",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149655028",
                 "name": "골드몬트 중형 전투함",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21483",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21486",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149655028",
                 "name": "골드몬트 소형 전투함",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21482",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21485",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149655028",
                 "name": "골드몬트 대형 전투함",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21484",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21487",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_4_1773149655028",
                 "name": "표류추적자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21421",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21433",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149655028",
                 "name": "나인샤크",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21437",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21449",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149655028",
                 "name": "검은무쇠이빨",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21436",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21448",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149655028",
                 "name": "헤카루",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21415",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21418",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149655028",
                 "name": "칸디둠",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21434",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21407",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -6640,21 +6640,21 @@
               {
                 "id": "npc_auto_5_1773149668712",
                 "name": "바위 가고일",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21934",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22906",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149668712",
                 "name": "새끼 바위 가고일",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21933",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22905",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149668712",
                 "name": "흑표범",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22209",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27149",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6668,7 +6668,7 @@
               {
                 "id": "npc_auto_9_1773149668712",
                 "name": "밀렵꾼",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27511",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27512",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6696,7 +6696,7 @@
               {
                 "id": "npc_auto_1_1773149671860",
                 "name": "청금석 들소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55647",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55648",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6787,7 +6787,7 @@
               {
                 "id": "npc_auto_14_1773149671860",
                 "name": "카마실비아 산양",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55607",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55608",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6836,7 +6836,7 @@
               {
                 "id": "npc_auto_21_1773149671860",
                 "name": "카마실비아 족제비",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27647",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27665",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6864,7 +6864,7 @@
               {
                 "id": "npc_auto_25_1773149671860",
                 "name": "큰 뿔 도마뱀",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster37237",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21574",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6892,7 +6892,7 @@
               {
                 "id": "npc_auto_29_1773149671860",
                 "name": "물소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55559",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55560",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -6934,7 +6934,7 @@
               {
                 "id": "npc_auto_35_1773149671860",
                 "name": "초롱 홍학",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55635",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55636",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7431,7 +7431,7 @@
               {
                 "id": "npc_auto_2_1773149700935",
                 "name": "바위 코브라",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22205",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21758",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7445,7 +7445,7 @@
               {
                 "id": "npc_auto_4_1773149700935",
                 "name": "마못",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55212",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster55213",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7466,7 +7466,7 @@
               {
                 "id": "npc_auto_7_1773149700935",
                 "name": "야크",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27634",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21753",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7480,7 +7480,7 @@
               {
                 "id": "npc_auto_9_1773149700935",
                 "name": "라마",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22223",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22224",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7508,14 +7508,14 @@
               {
                 "id": "npc_auto_13_1773149700935",
                 "name": "드리간 암컷 염소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27632",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21765",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_14_1773149700935",
                 "name": "드리간 수컷 염소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27631",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21760",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7788,7 +7788,7 @@
               {
                 "id": "npc_auto_1_1773149725673",
                 "name": "풀 코뿔소",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27669",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27684",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -7816,28 +7816,28 @@
               {
                 "id": "npc_auto_5_1773149725673",
                 "name": "칠흑 사자",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27673",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27687",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149725673",
                 "name": "신록의 암사슴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27671",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21961",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149725673",
                 "name": "신록의 수사슴",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27670",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster27685",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_8_1773149725673",
                 "name": "칠흑 늑대",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21944",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21959",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
@@ -8573,14 +8573,14 @@
               {
                 "id": "npc_auto_1_1773149766001",
                 "name": "얼음꼬리 족제비",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22242",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22233",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149766001",
                 "name": "설원 야크",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22239",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22232",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -8594,28 +8594,28 @@
               {
                 "id": "npc_auto_4_1773149766001",
                 "name": "설원 마코르",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22238",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22230",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_5_1773149766001",
                 "name": "설표",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22229",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22237",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_6_1773149766001",
                 "name": "겨울곰",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22236",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22227",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_7_1773149766001",
                 "name": "설원 일리피카",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22235",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster22226",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
@@ -9287,28 +9287,28 @@
               {
                 "id": "npc_auto_0_1773149819709",
                 "name": "산호 돌멘게",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28667",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28671",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_1_1773149819709",
                 "name": "금잎새뱀",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28665",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28669",
                 "desc": "크론성 터 인근 등지에서 사냥하여 확률적으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_2_1773149819709",
                 "name": "절벽산양",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28664",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28668",
                 "desc": "발레노스 산맥 인근의 절벽산양을 사냥하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_3_1773149819709",
                 "name": "바위코끼리",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28666",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster28670",
                 "desc": "특정 바위 지대에서 서식하는 바위코끼리 사냥",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
