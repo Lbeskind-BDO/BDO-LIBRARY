@@ -5184,7 +5184,7 @@
               {
                 "id": "npc_auto_0_1773149618360",
                 "name": "퀴멜",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster20744",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
