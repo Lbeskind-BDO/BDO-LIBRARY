@@ -16867,14 +16867,14 @@
               {
                 "id": "npc_auto_8_1797122599283",
                 "name": "바르가스",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVkApv97Im4iOiLrsJTrpbTqsIDsiqQiLCJ0IjoiPOyalOumrOyDgeyduD4iLCJjIjoiY2siLCJwIjpbWzU0NjA4OSw0ODI3MTJdXSwidyI6IiIsImkiOjQ3NzQwfQ",
                 "desc": "[대화]로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
                 "id": "npc_auto_9_1797122599283",
                 "name": "마커스",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVYAqf97Im4iOiLrp4jsu6TsiqQiLCJ0IjoiPOuyhOyEr-yDgeyduD4iLCJjIjoibXUiLCJwIjpbWzU0NDE4Myw0ODIyMTVdXSwidyI6IiIsImkiOjQ3NzM5fQ",
                 "desc": "[대화]로 획득 가능",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
