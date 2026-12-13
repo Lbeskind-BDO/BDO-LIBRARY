@@ -6421,6 +6421,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "item_1797170840_yu3ez",
+                "name": "바다악어",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773149655028",
                 "name": "레크라샨",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21477",
@@ -6480,13 +6487,6 @@
                 "id": "npc_auto_8_1773149655028",
                 "name": "칸디둠",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster21407",
-                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797170840_yu3ez",
-                "name": "바다악어",
-                "detailImg": "",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
