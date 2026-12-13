@@ -67,7 +67,7 @@
               {
                 "id": "npc_auto_0_1773149168472",
                 "name": "세르카 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/세르카%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/세르카%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjyevJc14vnKOko1SiZKVk87Z5wtvpMxRebdzwZsEEhVdbGl4vW2OnpKOUrGSllJeipKNUoGQVHa1rbGFqZmCkY2FpbmEZG6ujVK5kpaSko5SpZGVqYGpspKOUDVKGbHxeaU5ObGwtAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
