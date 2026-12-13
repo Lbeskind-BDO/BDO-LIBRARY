@@ -2104,7 +2104,7 @@
               {
                 "id": "npc_auto_9_1773149022609",
                 "name": "수도 발렌시아",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer1hzusFPW-657yZ2qLwpmWjwuvurW-a1ijpKJUoWSkp6SglK1kpFSrpKBUoWUVHGxqaGxpaGugYWVoaGhnH6oAFTAzBAiZG5jABsAoLSwMLqIA5RIWRgUlsrI5SOcTgTCUrY1NTA-NaAA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
