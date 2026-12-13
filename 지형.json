@@ -3754,6 +3754,13 @@
             "energy": 2,
             "items": [
               {
+                "id": "item_1797122055_r24rq",
+                "name": "얼어붙은 궤도",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwpu5W15PnqOko1SiZKVk82rjhjcLJrza0vB62Zo3c3fYKekoJStZKeWlKOkoFShZRUebGZqZWxrqmJiaGllaxsbqKJUrWSkp6ShlKlmZmJubGOooZYOUIZucV5qTExtbCwA",
+                "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773149112431",
                 "name": "성전 해안 정찰지",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNjydvuDW-mT3jdukNJR6lEyUrJ5tXGDW8WTHi1peH1sjVv5u6wU9JRSlayUspLUdJRKlCyio42sTQ1NbTQMTEzNLGwjI3VUSoHmdSy8c2CFoW3U7e8mdqh8GbB1DcbNrxZ3qCko5SpZGVibmZuqqOUDdKNZmdeaU5ObGwtAA",
@@ -4002,13 +4009,6 @@
                 "id": "npc_auto_35_1773149112431",
                 "name": "하킨자 성전",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2849X2Ha87Wt50LVF4M6_1zbylClYKb2ZteL1mj5KOUglQCZBKBlKFQLpAySo62tTU0MLURMfEwsTcwjA2VkepHCj7duqMt00r3syboPCmZeObBS1AxZlKVmaGRmamOkrZIG1YlOSV5uTE6kQrve5veTO74c3cGQqvexpebWiAysTWAgA",
-                "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797122055_r24rq",
-                "name": "얼어붙은 궤도",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwpu5W15PnqOko1SiZKVk82rjhjcLJrza0vB62Zo3c3fYKekoJStZKeWlKOkoFShZRUebGZqZWxrqmJiaGllaxsbqKJUrWSkp6ShlKlmZmJubGOooZYOUIZucV5qTExtbCwA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
