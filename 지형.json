@@ -1355,7 +1355,7 @@
               {
                 "id": "npc_auto_24_1773148984696",
                 "name": "버려진 수도원",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AWYAmf97Im4iOiLrsJTtmLgg6528642w66as7LmY7JikIiwidCI6IjzrrLTsl60g6rSA66asPiIsImMiOiJ0ciIsInAiOltbLTM2OTk0OCwtMTc0NzA1XV0sInciOiIiLCJpIjo0MjEwM30",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
