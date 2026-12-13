@@ -3966,7 +3966,7 @@
               {
                 "id": "npc_boss_4_1797203950731",
                 "name": "아그리스",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejO15e2UltcL57zu73gzd4bCq209bxb1KOkolShZKdm8nbny1Q6w-JvuBW-mr7VT0lFKVrJSylfSUSpQsoqONjS0MDGwMNAxN7c0NjOLjdVRKleyUlLSUcpUsjIxN7e01FHKBqnDaU9eaU5ObGwtAA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
