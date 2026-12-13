@@ -319,7 +319,7 @@
               {
                 "id": "npc_auto_0_1773149207323",
                 "name": "레마 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/레마%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/레마%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=jc0xCsIwGMXxq4Q3f0Ji2qYG8SIlky5iKQqKgwiCi2MHxS6CCDo5VO1Qr9S0d5A6upj5_Xj_FRJo2P2hfmfMvgp7LUGYQ6PfbNPmmLHqkdfnlFXFxt7uAxCG0EhGIEyho6jjKxkqkr0gkNwYwhIaIIyhPR4ISZi07DeRLOK41bPvWJ8ye8mZfe6arGSCK_F9IME5J05dQ3-NcDDSwXgOxncwgYNRDiY0Zv0B",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
