@@ -9161,6 +9161,104 @@
             ]
           },
           {
+            "id": "theme_1797161294370",
+            "name": "테네브라움의 생태",
+            "energy": "",
+            "items": [
+              {
+                "id": "npc_auto_0_1797161294370",
+                "name": "흑정령에 잠식된 후예",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_1_1797161294370",
+                "name": "흑정령에 잠식된 소서러",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_2_1797161294370",
+                "name": "선지자의 잔재",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_3_1797161294370",
+                "name": "감시자의 잔재",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_4_1797161294370",
+                "name": "설계자의 잔재",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_5_1797161294370",
+                "name": "만티코어",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
+          },
+          {
+            "id": "theme_1797161294371",
+            "name": "제피로스의 생태",
+            "energy": "",
+            "items": [
+              {
+                "id": "npc_auto_0_1797161294371",
+                "name": "흑정령에 잠식된 아처",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_1_1797161294371",
+                "name": "테베",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_2_1797161294371",
+                "name": "메티스",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_3_1797161294371",
+                "name": "벨제부브",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_4_1797161294371",
+                "name": "제피로스 그림자 기사",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "npc_auto_5_1797161294371",
+                "name": "제피로스 그림자 사제",
+                "detailImg": "",
+                "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              }
+            ]
+          },
+          {
             "id": "theme_1773149846_에다니아 외부의 생물들",
             "name": "에다니아 외부의 생물들",
             "energy": "",
