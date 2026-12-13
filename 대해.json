@@ -39,7 +39,7 @@
               {
                 "id": "npc_auto_3_1773149162321",
                 "name": "모드릭 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/모드릭%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/모드릭%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet274_WyNW9mLFHSUSpRslKyeds84e30GQqvNm54s2CCwqstDa-XrbFT0lFKVrJSyktR0lEqULKKjtY1MTMzMLHUsbQwNTOKjdVRKleyUlLSUcpUsjI1MDU20VHKBilDNj6vNCcnNrYWAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
