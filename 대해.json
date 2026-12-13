@@ -494,7 +494,7 @@
               {
                 "id": "npc_auto_3_1773149229372",
                 "name": "푸자라 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/푸자라%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/푸자라%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer10y5uWHa-7e5R0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio41MTU2NDHWMLCxNLY1jY3WUypWslJR0lDKVrEwNTCzNdJSyQcqQjc8rzcmJja0FAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
