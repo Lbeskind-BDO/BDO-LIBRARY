@@ -3987,7 +3987,7 @@
               {
                 "id": "npc_boss_7_1797203950731",
                 "name": "루살카",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet09421Pz-vlHa8XdLyZO0Phzcypbxb1KOkolShZKdm83rT37dQtYPFZU940d9gp6SglK1kp5SvpKBUoWUVHmxpZWBhY6JgbmZkZGcbG6iiVK1kpKekoZSpZmZibG5jrKGWDlOG0Jq80Jyc2thYA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
