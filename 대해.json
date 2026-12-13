@@ -18,7 +18,7 @@
               {
                 "id": "npc_auto_0_1773149162321",
                 "name": "라메다 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/라메다%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/라메다%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerV5yZt5M14v6HjTtURJR6lEyUrJ5m3zhLfTZyi82rjhzYIJCq-2NLxetsZOSUcpWclKKS9FSUepQMkqOlrX1NDYxNRSx9DUxNDINDZWR6lcyUpJSUcpU8nK1MDU2FxHKRukDs2KvNKcnNjYWgA",
                 "desc": "배를 타고 에페리아 해역의 라메다 섬 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
