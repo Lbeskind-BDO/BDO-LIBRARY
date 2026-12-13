@@ -298,7 +298,7 @@
               {
                 "id": "npc_auto_7_1773149195590",
                 "name": "에프데 룬 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/에프데%20룬%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/에프데%20룬%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu05M2MJUo6SiVKVko2b5snvJ0-Q-HVxg1vFkxQeLWl4fWyNXZKOkrJSlZKeSlKOkoFSlbR0RbmRoY6hmYmlhaGsbE6SuVKVkpKOkqZSlamBqaGljpK2SBFcJPzSnNyYmNrAQ",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
