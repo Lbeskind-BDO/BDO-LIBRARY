@@ -3952,7 +3952,7 @@
               {
                 "id": "npc_boss_2_1797203950731",
                 "name": "엘리언",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer2849WGhjdzt7yZ2vJm7gyFV9t63izqUdJRKlGyUrJ5vWHjm6l7QOJvuhe8mb7WTklHKVnJSilfSUepQMkqOtrS1NzIxFjH3MDI2NQyNlZHqVzJSklJRylTycrE3NzSTEcpG6QMpzV5pTk5sbG1AA",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
