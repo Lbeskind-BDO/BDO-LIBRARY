@@ -620,7 +620,7 @@
               {
                 "id": "npc_auto_8_1773149247320",
                 "name": "리에드 섬",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/리에드%20섬.png",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/대해%20위치/리에드%20섬.png|https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejuv43X3kjczOpR0lEqUrJRs3jZPeDt9hsKrjRveLJig8GpLw-tla-yUdJSSlayU8lKUdJQKlKyio40tTM0NjXQMzU3NLS1iY3WUypWslJR0lDKVrEwNzExMdZSyQcqQjc8rzcmJja0FAA",
                 "desc": "배를 타고 해당 섬에 직접 방문하여 거점 관리자와 대화",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
