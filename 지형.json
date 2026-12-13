@@ -557,7 +557,7 @@
               {
                 "id": "npc_auto_12_1773148956604",
                 "name": "글리시 마을",
-                "detailImg": "",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=Zc0xCsIwFAbgq5R_foUEtZEgXqRkECexFAfFQYQiHQKuiiIWioNx6FCcOvREzesdRBw9wMe3QwqN_pT70vbnqy9avtUgrKEx4UvdNZZtyYdqCsIcGrMEhBV0HIdSRUpQKKWKRgNjCFtodE3mnxUf74F3loschAX0UIqxJCy_7n9LN0liKAbXj-79YpcHvzngomWXgSIhjNl_AA",
                 "desc": "[탐험] 해당 위치 근처로 이동이나 <탐험 거점 관리자>와 대화 후 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
