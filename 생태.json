@@ -8047,7 +8047,7 @@
               {
                 "id": "npc_auto_4_1773149739415",
                 "name": "매혹하는 무지개 여우",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%EB%A7%A4%ED%98%B9%ED%95%98%EB%8A%94%20%EB%AC%B4%EC%A7%80%EA%B0%9C%20%EC%97%AC%EC%9A%B0.jpg|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%EB%A7%A4%ED%98%B9%ED%95%98%EB%8A%94%20%EB%AC%B4%EC%A7%80%EA%B0%9C%20%EC%97%AC%EC%9A%B0_1.jpg|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%EB%A7%A4%ED%98%B9%ED%95%98%EB%8A%94%20%EB%AC%B4%EC%A7%80%EA%B0%9C%20%EC%97%AC%EC%9A%B0_2.png|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%ED%9D%AC%EA%B7%80%20%EC%88%98%EB%A0%B5%20%EB%8F%84%EA%B0%90/%EB%A7%A4%ED%98%B9%ED%95%98%EB%8A%94%20%EB%AC%B4%EC%A7%80%EA%B0%9C%20%EC%97%AC%EC%9A%B0_3.jpg",
                 "desc": "해당 몬스터를 수렵하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
