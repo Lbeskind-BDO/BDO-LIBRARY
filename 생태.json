@@ -4519,7 +4519,7 @@
               {
                 "id": "npc_auto_37_1773149589060",
                 "name": "우둔한 나무 정령",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster29166,23709,23006,23743,23056,25516,8546,28925,23991,23910,23922,23179,23178,23509,20022|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9A%B0%EB%91%94%ED%95%9C%20%EB%82%98%EB%AC%B4%20%EC%A0%95%EB%A0%B9.webp",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#x=-61650&z=-1200&zoom=7",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
