@@ -4512,7 +4512,7 @@
               {
                 "id": "npc_auto_36_1773149589060",
                 "name": "빨간코",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=monster29164,20013,23739,23701,25501,23061,28923,27426,27107,26166,23984,23919,23930,23901,23177,23176,23161,23501,20854|https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EB%B9%A8%EA%B0%84%EC%BD%94.webp",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#x=-64376&z=53858&zoom=7",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
