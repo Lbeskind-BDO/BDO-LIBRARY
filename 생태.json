@@ -4106,7 +4106,7 @@
               {
                 "id": "npc_boss_24_1797203950731",
                 "name": "이무기",
-                "detailImg": "",
+                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9D%B4%EB%AC%B4%EA%B8%B0.webp",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
