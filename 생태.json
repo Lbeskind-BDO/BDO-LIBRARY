@@ -4120,7 +4120,7 @@
               {
                 "id": "npc_boss_26_1797203950731",
                 "name": "달벌현감 장익순",
-                "detailImg": "https://raw.githubusercontent.com/Lbeskind-BDO/BDO-LIBRARY/main/%EC%83%9D%ED%83%9C%20%3E%20%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EC%9A%B0%EB%91%90%EB%A8%B8%EB%A6%AC/%EB%8B%AC%EB%B2%8C%ED%98%84%EA%B0%90%20%EC%9E%A5%EC%9D%B5%EC%88%9C.webp",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/#target=node1781",
                 "desc": "해당 몬스터를 사냥하여 무작위 확률로 지식 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
