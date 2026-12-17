@@ -13442,6 +13442,13 @@
             "energy": 1,
             "items": [
               {
+                "id": "item_1797512488_zs7ru",
+                "name": "사샤",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05k3zEiUdpRIlKyWb15ta3rSsf9Pc-GbuDjslHaVkJSul3FIlHaUCJavoaEMzSwtzCx1dYwsLC3PL2FgdpXIlKyUlHaVMJSsTc3Nj01oA",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148218983",
                 "name": "울라간",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNrx-u5e15taFHSUSoB8m3ezFv4duaUN82Nb-busAMKJgMF0_OAjAIlq-hoIwNjc2MDHV0TI2MjQ7PYWB2lcpAh0ye8mbtH4fXyjjdzWxSAajOVrEwNLM0MdJSyQbqQbckrzcmJja0FAA",
@@ -13627,13 +13634,6 @@
                 "id": "npc_auto_26_1773148218983",
                 "name": "자르갈",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNvwuulW15t6FDSUSoB8m1eL-94tXXNqw0tb5Y3vNqxwQ4ongwULy4BMgqUrKKjDc2MLEyMdHSNLY0sTM1iY3WUykHmTJ_wZu4eBaDuN3NbFIBqM5WsTA0sTAx0lLJBupAtyivNyYmNrQUA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797512488_zs7ru",
-                "name": "사샤",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO05k3zEiUdpRIlKyWb15ta3rSsf9Pc-GbuDjslHaVkJSul3FIlHaUCJavoaEMzSwtzCx1dYwsLC3PL2FgdpXIlKyUlHaVMJSsTc3Nj01oA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
