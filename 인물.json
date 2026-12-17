@@ -14553,6 +14553,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet204s2sjUo6SiVAjs2rDQ2vtq5509z4Zu4OO6BgMlAwrRTIKFCyio7WNTQ2tLC0NNAxNDSyMDQ3iI3VUSqHmPG2f43C6zVbXk9eovB6ecebuS1APZlKVibmRkZGOkrZIN1wq_JKc3JiY2sB",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797514027_42tqe",
+                "name": "달래",
+                "detailImg": "",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
