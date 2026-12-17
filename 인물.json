@@ -730,6 +730,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "item_1797511539_7oq08",
+                "name": "티미",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu94fX6HUo6SiVKVko2rze1vGlZ_6a58c3cHXZKOkrJQBW5pUo6SgVKVtHRJqYmlmY6uiYGpgYWsbE6SuVKVkpKOkqZSlYm5uZGlrUA",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773147737429",
                 "name": "카린",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-tlG5R0lEqAHJs38xa-nTnlTXPjm7k77ICCyUDB9Dwgo0DJKjrawtLEVEfX0MTQwiw2VkepHCj5duqMN3O3vO7dAVSTqWRlYmpsYqyjlA1SDTc6rzQnJza2FgA",
@@ -846,13 +853,6 @@
                 "name": "도라 폰티",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nruHoW3_Rvedm9Q0lEqAYrZvOmY8WbB1DfNjW_m7rADCiYDBZOLgIwCJavoaGMzIwtTHV1jcyND49hYHaVyoOzbqTPezN3yuncHUFGmkpWJoYGhkY5SNkg5uhV5pTk5sTrRSm9aFrxePvfV5j0Kb5Z3vO1Y82buDIXXPQ1AW5V0jIwNYmNrAQ",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797511539_7oq08",
-                "name": "티미",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetu94fX6HUo6SiVKVko2rze1vGlZ_6a58c3cHXZKOkrJQBW5pUo6SgVKVtHRJqYmlmY6uiYGpgYWsbE6SuVKVkpKOkqZSlYm5uZGlrUA",
-                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
