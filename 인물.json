@@ -210,6 +210,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVMArP97Im4iOiLrp4jrpqzslYgiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWzczNTksNzE0NjhdXSwidyI6IiIsImkiOjQ3NzEwfQ",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797511752_6y4uv",
+                "name": "루루",
+                "detailImg": "",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
