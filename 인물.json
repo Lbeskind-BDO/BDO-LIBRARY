@@ -10341,6 +10341,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "item_1797512095_b6ysz",
+                "name": "이실린",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVgAp_97Im4iOiLsnbTsi6TrprAiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWy01MDE0MjAsLTQ1NzU4M11dLCJ3IjoiIiwiaSI6NDc3MTN9",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148110574",
                 "name": "마이나",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28483cLa-bZijpKJUA-Tav12x5M32twqstDa-XrbEDiiYDRUuKgIwCJavoaF1TQzNjM2MdXRMDI1Mj09hYHaVyoIJX23e8nrsHYkymkpWJqampoY5SNkgHshV5pTk5sbG1AA",
@@ -10442,13 +10449,6 @@
                 "id": "npc_auto_14_1773148110574",
                 "name": "카라",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-u5e5R0lEqAHJs389a8XtzzprnxzdwddkDBZKBgeh6QUaBkFR2ta2pgZmhpqqNrYmpkYmESG6ujVA5U8Gr7DqARr5tmANVlKlmZmJqaGOooZYN0wI3PK83JiY2tBQA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797512095_b6ysz",
-                "name": "이실린",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVgAp_97Im4iOiLsnbTsi6TrprAiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWy01MDE0MjAsLTQ1NzU4M11dLCJ3IjoiIiwiaSI6NDc3MTN9",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
