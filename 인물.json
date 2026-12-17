@@ -128,6 +128,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "item_1797511758_asbq5",
+                "name": "벨라",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVEArv97Im4iOiLrsqjrnbwiLCJ0IjoiPOqzvOydvOyDgeyduD4iLCJjIjoiZnIiLCJwIjpbWzE1MjU0LDc2NjkzXV0sInciOiIiLCJpIjo0NzcxOX0",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773147709680",
                 "name": "에르닐",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN9wuulW153T1DSUSoB8m3ebNj7avOCN8sbXu3YYAcUTAYKlmcAGQVKVtHRFiaWBjoWRpbmxrGxOkrlQLnXm1a8XrbmzdQWhdfLO97MbQGqzFSyMjEwMDHRUcoG6UG2I680Jyc2thYA",
@@ -215,13 +222,6 @@
                 "id": "npc_auto_12_1773147709680",
                 "name": "산토 만지",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO04W3bAoXXy3veLG9Q0lEqAYrZvJk38c301lcbJrzub321pcEOKJ4MFM8H0gVKVtHRhkZmhuY65iYmJkaxsTpK5UC515tWvF625s3UFqBRHW_mtgCVZipZmRgYGFroKGWDNKFblVeakxOrE630avOC1zumvF62QeHNotY3Czcq6RgbGMTG1gIA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797511758_asbq5",
-                "name": "벨라",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVEArv97Im4iOiLrsqjrnbwiLCJ0IjoiPOqzvOydvOyDgeyduD4iLCJjIjoiZnIiLCJwIjpbWzE1MjU0LDc2NjkzXV0sInciOiIiLCJpIjo0NzcxOX0",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
