@@ -16291,6 +16291,13 @@
             "energy": "",
             "items": [
               {
+                "id": "item_1797513877_628rm",
+                "name": "혜원",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVYAqf97Im4iOiLtmJzsm5AiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWy0xNDgxNTMwLDEzMzgzODBdXSwidyI6IiIsImkiOjQ3NzE2fQ",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148330180",
                 "name": "도롱",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nrhRiUdpRIgx-ZN89w3LQveNDe-mbvDDiiYDBRMywQyCpSsoqN1DU3MzY0MDXQMjU1MzI0NYmN1lMqBKt7MWfhm4YZXGze8XrYGqDZTycrE3NTEXEcpG6QLbkVeaU5ObGwtAA",
@@ -16406,13 +16413,6 @@
                 "id": "npc_auto_16_1773148330180",
                 "name": "원영",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejN7wpsZjUo6SiVAjs2beRPfTG99tWHC6_7WV1sa7IDiyUDxfCBdoGQVHa1raGJuamJmoGNobGJkZmEQG6ujVA4yZc7CNws3vNq44fWyNUC1mUpWIHUWOkrZIF1wS_JKc3JiY2sB",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797513877_628rm",
-                "name": "혜원",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVYAqf97Im4iOiLtmJzsm5AiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWy0xNDgxNTMwLDEzMzgzODBdXSwidyI6IiIsImkiOjQ3NzE2fQ",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
