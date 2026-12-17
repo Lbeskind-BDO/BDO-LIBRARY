@@ -3670,6 +3670,13 @@
             "energy": 2,
             "items": [
               {
+                "id": "item_1797511838_f6fby",
+                "name": "자바르",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVYAqf97Im4iOiLsnpDrsJTrpbQiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWzM1NTE0MCwtNzExODRdXSwidyI6IiIsImkiOjQ3NzEyfQ",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773147894571",
                 "name": "루시 벤쿰",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer14xZvuOQqvNy15s3-Dko5SCVDM5tXGDa_nzXjT1vNm3lI7oGAyUDC1AsgoULKKjjY2MzGxMNbRNbewMLaMjdVRKgdKv5na87Z7w-vWHa83TAEqzFSyMjExMDbVUcoGaUG3Jq80JydWByjcuuf1sjVvFjS-mbtD4c2Cltfda97Mm6CkY2hkAJJ-s7zhTfdchTfNIHklHWNzg9jYWgA",
@@ -3750,13 +3757,6 @@
                 "id": "npc_auto_11_1773147894571",
                 "name": "네루다 셴",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5PXiFa-7lyi8ad2ipKNUAhSzeb1yyuspU95MbVF4M33D26krFd40N76Zu-PtrJ4385baAVUlA1Wl5wEZBUpW0dHGppYGBmY6umaGlkamsbE6SuVA6TdTe952b3jduuP1hilAhZlKViYmBobmOkrZIC3o9uaV5uTE6kQDde15vbznzdwZCm_mtLydMVFJx8zAIDa2FgA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797511838_f6fby",
-                "name": "자바르",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVYAqf97Im4iOiLsnpDrsJTrpbQiLCJ0IjoiPOyVvey0iOyDgeyduD4iLCJjIjoiaGIiLCJwIjpbWzM1NTE0MCwtNzExODRdXSwidyI6IiIsImkiOjQ3NzEyfQ",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
