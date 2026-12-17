@@ -11557,6 +11557,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNww-ulW94sXfNmaouSjlIJUMjmzbw1rxf3vGlufDN3hx1QMBkomJ4HZBQoWUVH6xqamRsbGejomhmamJhaxsbqKJWDDJqx5PXkOa_n7n3TPQdiVqaSlYm5gbGhjlI2SB-aVXmlOTmxsbUA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797512183_a0ypi",
+                "name": "바레르",
+                "detailImg": "",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
