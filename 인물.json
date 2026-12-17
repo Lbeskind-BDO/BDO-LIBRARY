@@ -15416,6 +15416,13 @@
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
               {
+                "id": "item_1797511943_1r8ul",
+                "name": "키야트",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVcAqP97Im4iOiLtgqTslbztirgiLCJ0IjoiPOqzvOydvOyDgeyduD4iLCJjIjoiZnIiLCJwIjpbWzM2MDc4OSwtMzIxNzgyXV0sInciOiIiLCJpIjo0NzcyNn0",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148303473",
                 "name": "우르게닐",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejNrw-ulW15t6nndPUFJR6kEKGTzaseGNx0LXm2d8GpLgx1QMBkoWJwNZBQoWUVHG5tamJpZ6OgaG1qaWJrFxuoolQPlX6_Z8mZZx6sNDUDTgCozlaxMzE0MTHWUskF60KzJK83JiY2tBQA",
@@ -15720,13 +15727,6 @@
                 "id": "npc_auto_43_1773148303473",
                 "name": "네토",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5G3bAiUdpRIgx-ZN6xaF15u3vNrR-aa50Q4omgwUzQfSBUpW0dFGFoZmBoY6ukYWRmZGxrGxOkrlIBPWbHmzrOPVhobXS7cAVWYqWZmYG5ub6Shlg_TALcgrzcmJja0FAA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797511943_1r8ul",
-                "name": "키야트",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVcAqP97Im4iOiLtgqTslbztirgiLCJ0IjoiPOqzvOydvOyDgeyduD4iLCJjIjoiZnIiLCJwIjpbWzM2MDc4OSwtMzIxNzgyXV0sInciOiIiLCJpIjo0NzcyNn0",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
