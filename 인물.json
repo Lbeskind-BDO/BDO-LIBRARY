@@ -840,6 +840,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet3f8nruHoW3_Rvedm9Q0lEqAYrZvOmY8WbB1DfNjW_m7rADCiYDBZOLgIwCJavoaGMzIwtTHV1jcyND49hYHaVyoOzbqTPezN3yuncHUFGmkpWJoYGhkY5SNkg5uhV5pTk5sTrRSm9aFrxePvfV5j0Kb5Z3vO1Y82buDIXXPQ1AW5V0jIwNYmNrAQ",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797511533_ng5i5",
+                "name": "에드먼드",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
