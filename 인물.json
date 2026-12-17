@@ -15708,6 +15708,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSet2y5G3bAiUdpRIgx-ZN6xaF15u3vNrR-aa50Q4omgwUzQfSBUpW0dFGFoZmBoY6ukYWRmZGxrGxOkrlIBPWbHmzrOPVhobXS7cAVWYqWZmYG5ub6Shlg_TALcgrzcmJja0FAA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797511933_elm16",
+                "name": "브룸",
+                "detailImg": "",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
