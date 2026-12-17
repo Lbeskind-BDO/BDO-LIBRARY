@@ -10437,6 +10437,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-u5e5R0lEqAHJs389a8XtzzprnxzdwddkDBZKBgeh6QUaBkFR2ta2pgZmhpqqNrYmpkYmESG6ujVA5U8Gr7DqARr5tmANVlKlmZmJqaGOooZYN0wI3PK83JiY2tBQA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797512091_5l1es",
+                "name": "푸푸니니",
+                "detailImg": "",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
