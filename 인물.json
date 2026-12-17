@@ -10334,6 +10334,13 @@
             "energy": 1,
             "items": [
               {
+                "id": "item_1797512091_5l1es",
+                "name": "푸푸니니",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx9uJO153d7zu7lDSUSpRslKyeb2p5U3L-jfNjW_m7rBT0lFKBqrLLVXSUSpQsoqO1jU1NDC3NNHRNTE1MzA3iI3VUSpXslJS0lHKVLIyMTc3NqoFAA",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148110574",
                 "name": "마이나",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSer28483cLa-bZijpKJUA-Tav12x5M32twqstDa-XrbEDiiYDRUuKgIwCJavoaF1TQzNjM2MdXRMDI1Mj09hYHaVyoIJX23e8nrsHYkymkpWJqampoY5SNkgHshV5pTk5sbG1AA",
@@ -10435,13 +10442,6 @@
                 "id": "npc_auto_14_1773148110574",
                 "name": "카라",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNzy-u5e5R0lEqAHJs389a8XtzzprnxzdwddkDBZKBgeh6QUaBkFR2ta2pgZmhpqqNrYmpkYmESG6ujVA5U8Gr7DqARr5tmANVlKlmZmJqaGOooZYN0wI3PK83JiY2tBQA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797512091_5l1es",
-                "name": "푸푸니니",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSejtxx9uJO153d7zu7lDSUSpRslKyeb2p5U3L-jfNjW_m7rBT0lFKBqrLLVXSUSpQsoqO1jU1NDC3NNHRNTE1MzA3iI3VUSpXslJS0lHKVLIyMTc3NqoFAA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               },
