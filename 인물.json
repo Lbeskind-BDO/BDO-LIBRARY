@@ -203,6 +203,13 @@
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSetO04W3bAoXXy3veLG9Q0lEqAYrZvJk38c301lcbJrzub321pcEOKJ4MFM8H0gVKVtHRhkZmhuY65iYmJkaxsTpK5UC515tWvF625s3UFqBRHW_mtgCVZipZmRgYGFroKGWDNKFblVeakxOrE630avOC1zumvF62QeHNotY3Czcq6RgbGMTG1gIA",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
+                "id": "item_1797511726_w6dzf",
+                "name": "마리안",
+                "detailImg": "",
+                "desc": "관련 퀘스트를 진행하거나 숨겨진 단서(물건)를 조사하여 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
             ]
           },
