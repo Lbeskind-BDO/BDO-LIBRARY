@@ -11447,6 +11447,13 @@
             "energy": 2,
             "items": [
               {
+                "id": "item_1797512183_a0ypi",
+                "name": "바레르",
+                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVgAp_97Im4iOiLrsJTroIjrpbQiLCJ0IjoiPOuyhOyEr-yDgeyduD4iLCJjIjoibXUiLCJwIjpbWy0xNjk5OTAsLTYxNDUyNF1dLCJ3IjoiIiwiaSI6NDc3MzR9",
+                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
+                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
+              },
+              {
                 "id": "npc_auto_0_1773148161099",
                 "name": "펜투아",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSets3523HmjdTW5R0lEqAfJvXG1a-mbbl1dY1b5ob38zdYQcUTwaKJxYBGQVKVtHRuoZmRoZG5jq6ZkYGRkbGsbE6SuVABW9mLHk9ec7ruXvfdM-BGJepZGVibmhkqaOUDdKHbFVeaU5ObGwtAA",
@@ -11555,13 +11562,6 @@
                 "id": "npc_auto_15_1773148161099",
                 "name": "조르쥬아",
                 "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=q1bKU7JSerNww-ulW94sXfNmaouSjlIJUMjmzbw1rxf3vGlufDN3hx1QMBkomJ4HZBQoWUVH6xqamRsbGejomhmamJhaxsbqKJWDDJqx5PXkOa_n7n3TPQdiVqaSlYm5gbGhjlI2SB-aVXmlOTmxsbUA",
-                "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
-                "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
-              },
-              {
-                "id": "item_1797512183_a0ypi",
-                "name": "바레르",
-                "detailImg": "https://lbeskind-bdo.github.io/BDOMAP/?np=AVgAp_97Im4iOiLrsJTroIjrpbQiLCJ0IjoiPOuyhOyEr-yDgeyduD4iLCJjIjoibXUiLCJwIjpbWy0xNjk5OTAsLTYxNDUyNF1dLCJ3IjoiIiwiaSI6NDc3MzR9",
                 "desc": "해당 NPC와 대화하거나 퀘스트 진행으로 획득",
                 "icon": "https://black.inven.co.kr/dataninfo/map/images/icon_knowledge.png"
               }
